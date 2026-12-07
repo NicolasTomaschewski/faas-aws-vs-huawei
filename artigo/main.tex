@@ -3,7 +3,7 @@
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[brazil]{babel}
+\usepackage[brazilian]{babel}
 \usepackage{graphicx}
 \graphicspath{{figuras/}{./}}
 \usepackage{booktabs}
@@ -56,6 +56,19 @@ Os n\'umeros do SeBS s\~ao de 2020--21. Desde ent\~ao a AWS passou a cobrar por 
 \textbf{Quest\~ao de pesquisa:} quais fatores mais influenciam o desempenho e o custo de uma aplica\c{c}\~ao FaaS em diferentes provedores?
 
 As contribui\c{c}\~oes s\~ao: (i) uma compara\c{c}\~ao reprodut\'ivel entre AWS Lambda e Huawei FunctionGraph com cargas do SeBS; (ii) uma medida do peso relativo de provedor e mem\'oria sobre tempo, \textit{cold start} e custo; e (iii) uma an\'alise do efeito da granularidade de cobran\c{c}a sobre fun\c{c}\~oes curtas.
+
+%=====================================================================
+\section{Fundamenta\c{c}\~ao e trabalhos relacionados}
+%=====================================================================
+
+\subsection{Ciclo de vida de uma fun\c{c}\~ao}
+Em FaaS, o desenvolvedor publica apenas o c\'odigo de uma fun\c{c}\~ao, e a plataforma cria, escala e destr\'oi os ambientes de execu\c{c}\~ao conforme a demanda. Quando uma requisi\c{c}\~ao chega e n\~ao h\'a ambiente ocioso, a plataforma precisa alocar um cont\^einer ou micro-VM, carregar o \textit{runtime}, baixar o pacote da fun\c{c}\~ao e importar suas depend\^encias antes de executar o c\'odigo. Essa invoca\c{c}\~ao \'e chamada de \textit{cold}, e o atraso adicional \'e o \textit{cold start}. Se um ambiente j\'a inicializado est\'a dispon\'ivel, a invoca\c{c}\~ao \'e \textit{warm} e paga apenas o tempo de execu\c{c}\~ao. O \textit{cold start} depende do tamanho do pacote, da linguagem e da pol\'itica de cada provedor para manter ambientes ociosos, que n\~ao \'e documentada~\cite{scheuner2020}.
+
+\subsection{Aloca\c{c}\~ao de recursos e cobran\c{c}a}
+Nos dois provedores estudados, o usu\'ario configura apenas a mem\'oria, e a CPU \'e alocada de forma proporcional a ela. Assim, dobrar a mem\'oria pode reduzir o tempo de fun\c{c}\~oes limitadas por CPU, mas n\~ao afeta fun\c{c}\~oes que esperam por rede ou que j\'a s\~ao curtas. A cobran\c{c}a combina um valor fixo por requisi\c{c}\~ao e um valor por GB-s, isto \'e, mem\'oria configurada multiplicada pelo tempo cobrado~\cite{awspricing,huaweipricing}. Por isso, mais mem\'oria s\'o reduz o custo quando o ganho de tempo supera o aumento do pre\c{c}o por segundo, e a granularidade com que o tempo \'e arredondado passa a importar em fun\c{c}\~oes de poucos milissegundos.
+
+\subsection{Trabalhos relacionados}
+Scheuner e Leitner~\cite{scheuner2020} revisaram 112 estudos acad\^emicos e da literatura cinzenta sobre desempenho de FaaS. Eles mostram que a maioria usa micro-benchmarks, que poucos descrevem o ambiente com detalhe suficiente para reprodu\c{c}\~ao e que provedores fora do trio AWS, Azure e Google quase n\~ao s\~ao avaliados. Papadopoulos \textit{et al.}~\cite{papadopoulos2019} prop\~oem oito princ\'ipios para avalia\c{c}\~oes reprodut\'iveis em nuvem, como repetir experimentos, descrever o ambiente, publicar artefatos e reportar distribui\c{c}\~oes com testes estat\'isticos, e s\~ao usados aqui como lista de verifica\c{c}\~ao. Figiela \textit{et al.}~\cite{figiela2018} compararam quatro provedores com cargas de CPU e mostraram que o desempenho varia entre eles e conforme a mem\'oria configurada. Copik \textit{et al.}~\cite{copik2021sebs} propuseram o SeBS, com aplica\c{c}\~oes representativas de categorias como web, multim\'idia e computa\c{c}\~ao cient\'ifica, e um experimento \textit{perf-cost} que mede tempo e custo em modos \textit{cold} e \textit{warm}. Este trabalho reutiliza esse experimento e o estende a um provedor que n\~ao fez parte daquela avalia\c{c}\~ao.
 
 %=====================================================================
 \section{Hip\'oteses}
@@ -126,6 +139,11 @@ Coleta & 06/12/2026 & 06/12/2026, 10:06--12:45 UTC \\
 \end{tabularx}
 \end{table}
 
+\subsection{Cargas e procedimento}
+Os tr\^es benchmarks usam o c\'odigo Python do SeBS sem altera\c{c}\~oes. O \bench{dynamic-html} gera uma p\'agina HTML a partir de um \textit{template} com 1.000 n\'umeros aleat\'orios. O \bench{graph-pagerank} cria um grafo aleat\'orio de 10.000 v\'ertices (semente 42) com a biblioteca igraph e calcula o PageRank. O \bench{thumbnailer} baixa uma imagem do armazenamento de objetos do provedor (S3 ou OBS), gera uma miniatura de 200\vezes200 pixels com a biblioteca Pillow e grava o resultado. As entradas s\~ao iguais nos dois provedores, exceto a imagem do \bench{thumbnailer}.
+
+Cada execu\c{c}\~ao independente percorre os 12 cen\'arios de um provedor (3 benchmarks \vezes{} 2 mem\'orias \vezes{} 2 modos). No modo \textit{warm}, as fun\c{c}\~oes s\~ao aquecidas e depois invocadas em lotes concorrentes; no modo \textit{cold}, a configura\c{c}\~ao da fun\c{c}\~ao \'e alterada antes de cada lote, o que obriga a plataforma a criar ambientes novos. O tipo de cada invoca\c{c}\~ao (\textit{cold} ou \textit{warm}) \'e confirmado pela pr\'opria fun\c{c}\~ao, que informa se o ambiente acabou de ser criado. Ao final, as fun\c{c}\~oes e os demais recursos foram removidos com os comandos de limpeza de cada ferramenta.
+
 \subsection{Limpeza dos dados}
 \begin{itemize}
 \item A taxa de erros foi calculada antes de qualquer filtro.
@@ -171,7 +189,7 @@ O resultado depende da carga (Tabela~\ref{tab:warm} e Fig.~\ref{fig:warm}): a Hu
 
 \begin{table}[t]
 \centering
-\caption{Tempo de execu\c{c}\~ao \textit{warm} (m\'edia das medianas, ms)}
+\caption{Tempo de execu\c{c}\~ao warm (m\'edia das medianas, ms)}
 \label{tab:warm}
 \begin{tabular}{@{}llrrr@{}}
 \toprule
@@ -198,7 +216,7 @@ O \textit{cold start} da AWS foi menor nos 4 pares compar\'aveis (\bench{dynamic
 
 \begin{table}[t]
 \centering
-\caption{\textit{Cold start} estimado (ms, m\'edia $\pm$ IC 95\%)}
+\caption{Cold start estimado (ms, m\'edia $\pm$ IC 95\%)}
 \label{tab:cold}
 \begin{tabular}{@{}llrr@{}}
 \toprule
@@ -273,6 +291,36 @@ Benchmark & M\'etrica & Mem\'oria & Provedor \\
 \end{tabular}
 \end{table}
 
+\subsection{Variabilidade}
+A mediana n\~ao mostra a dispers\~ao. A Tabela~\ref{tab:var} traz, para o modo \textit{warm}, a mediana de todas as invoca\c{c}\~oes, o p95 e o coeficiente de varia\c{c}\~ao m\'edio por execu\c{c}\~ao. Na AWS, o CV ficou entre 0,06 e 0,12 em todos os cen\'arios, exceto o \bench{dynamic-html} com 512\,MB, em que poucos milissegundos de diferen\c{c}a j\'a pesam muito na raz\~ao. Na Huawei, o \bench{dynamic-html} foi est\'avel, mas o \bench{pagerank} e o \bench{thumbnailer} tiveram CV entre 0,69 e 1,26, e o p95 do \bench{pagerank} chegou a 2,3 vezes (512\,MB) e 5,0 vezes (1024\,MB) a mediana. Na AWS, essa raz\~ao n\~ao passou de 1,4 nesses dois benchmarks.
+
+\begin{table}[t]
+\centering
+\caption{Dispers\~ao do tempo de execu\c{c}\~ao warm (ms)}
+\label{tab:var}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{AWS} & \multicolumn{3}{c}{Huawei} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Bench. & Mem. & Med. & p95 & CV & Med. & p95 & CV \\
+\midrule
+\multirow{2}{*}{\bench{dyn.}} & 512 & 2,8 & 4,4 & 0,49 & 1,9 & 2,4 & 0,12 \\
+ & 1024 & 2,7 & 3,1 & 0,10 & 1,4 & 1,8 & 0,10 \\
+\midrule
+\multirow{2}{*}{\bench{pager.}} & 512 & 257,1 & 343,0 & 0,12 & 845,3 & 1.958,6 & 0,73 \\
+ & 1024 & 120,0 & 133,4 & 0,06 & 286,2 & 1.442,4 & 1,26 \\
+\midrule
+\multirow{2}{*}{\bench{thumb.}\textsuperscript{a}} & 512 & 292,8 & 320,8 & 0,06 & 66,2 & 231,4 & 0,69 \\
+ & 1024 & 190,3 & 211,1 & 0,09 & 61,7 & 273,7 & 0,96 \\
+\bottomrule
+\multicolumn{8}{@{}l}{\footnotesize \textsuperscript{a}Entradas diferentes; n\~ao comparar entre provedores.}
+\end{tabular}
+\end{table}
+
+\subsection{\bench{Thumbnailer} dentro de cada provedor}
+Como as imagens de entrada diferem, o \bench{thumbnailer} s\'o mostra o efeito da mem\'oria dentro de cada provedor. Na AWS, passar de 512 para 1024\,MB reduziu a execu\c{c}\~ao \textit{warm} de 292,8 para 190,3\,ms ($-$35\%) e o \textit{cold start} de 2.093 para 1.104\,ms ($-$47\%), a maior redu\c{c}\~ao entre os benchmarks. Mesmo assim, o custo \textit{warm} subiu de US\$~2,68 para US\$~3,17 por milh\~ao, porque o tempo caiu menos que o dobro. Na Huawei, a execu\c{c}\~ao \textit{warm} praticamente n\~ao mudou (66,2 e 61,7\,ms), o custo \textit{warm} quase dobrou (US\$~1,00 para US\$~1,92, cobran\c{c}a por 1\,ms), e o \textit{cold start} com 1024\,MB teve IC largo demais para uma conclus\~ao. A fun\c{c}\~ao depende de rede e de armazenamento, o que limita o ganho de CPU extra.
+
 \subsection{Confiabilidade e lat\^encia ponta a ponta}
 A AWS n\~ao teve nenhum erro em 3.600 invoca\c{c}\~oes. A Huawei teve 2 erros e 92 invoca\c{c}\~oes do tipo errado em 1.980 (4,7\% descartadas); o pior caso foi o \bench{pagerank} \textit{warm} com 1024\,MB, com 15,6\% descartadas.
 
@@ -291,6 +339,10 @@ N\~ao h\'a um provedor melhor em tudo: a escolha depende do perfil da carga. Par
 \textbf{H3 (refutada).} Com pre\c{c}os de tabela quase id\^enticos, o custo segue o tempo cobrado, e o tempo depende mais do provedor que da mem\'oria.
 
 \textbf{Granularidade de cobran\c{c}a.} Ela decide o custo de fun\c{c}\~oes curtas: com arredondamento para 100\,ms, uma fun\c{c}\~ao de 2\,ms paga 50 vezes o tempo que usa, o que confirma o alerta de~\cite{copik2021sebs} sobre pagar por recurso ocioso.
+
+\textbf{Previsibilidade.} Al\'em de mais lenta no \bench{pagerank}, a Huawei foi muito menos previs\'ivel: no \bench{pagerank}, o p95 chegou a 5 vezes a mediana, contra no m\'aximo 1,4 vez na AWS. Para quem precisa cumprir um tempo de resposta, isso pesa tanto quanto a mediana, porque o dimensionamento costuma ser feito pelo p95 ou p99.
+
+\textbf{Implica\c{c}\~oes pr\'aticas.} Tr\^es recomenda\c{c}\~oes saem dos resultados. Primeiro, medir a pr\'opria carga antes de escolher a mem\'oria: no \bench{pagerank} da AWS, 1024\,MB foi mais r\'apido e mais barato que 512\,MB, mas no \bench{thumbnailer} o mesmo aumento encareceu a execu\c{c}\~ao. Segundo, para fun\c{c}\~oes de poucos milissegundos, verificar a granularidade de cobran\c{c}a, que pode pesar mais que o pre\c{c}o por GB-s. Terceiro, comparar provedores pelo p95, e n\~ao s\'o pela mediana.
 
 \textbf{Confiabilidade.} Os descartes da Huawei (4,7\%) mostram que for\c{c}ar e isolar o \textit{cold start} foi menos control\'avel l\'a do que na AWS com o SeBS.
 
