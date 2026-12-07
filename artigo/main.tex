@@ -5,6 +5,7 @@
 \usepackage[T1]{fontenc}
 \usepackage[brazil]{babel}
 \usepackage{graphicx}
+\graphicspath{{figuras/}{./}}
 \usepackage{booktabs}
 \usepackage{tabularx}
 \usepackage{multirow}
@@ -187,7 +188,7 @@ Benchmark & Mem. & AWS & Huawei & Huawei/AWS \\
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=\textwidth]{figuras/fig_exec_warm.png}
+\includegraphics[width=\textwidth]{fig_exec_warm.png}
 \caption{Distribui\c{c}\~ao do tempo de execu\c{c}\~ao \textit{warm} (escala logar\'itmica). O \bench{thumbnailer} usou entradas diferentes e n\~ao deve ser comparado entre provedores.}
 \label{fig:warm}
 \end{figure*}
@@ -218,7 +219,7 @@ Benchmark & Mem. & AWS & Huawei \\
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=\textwidth]{figuras/fig_cold_start.png}
+\includegraphics[width=\textwidth]{fig_cold_start.png}
 \caption{\textit{Cold start} estimado (mediana \textit{cold} $-$ mediana \textit{warm} vista pelo cliente), com IC 95\% entre as 5 execu\c{c}\~oes.}
 \label{fig:cold}
 \end{figure*}
