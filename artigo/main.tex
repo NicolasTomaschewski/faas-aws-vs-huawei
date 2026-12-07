@@ -1,0 +1,340 @@
+\documentclass[conference,a4paper]{IEEEtran}
+% Compilar com pdfLaTeX + BibTeX (Overleaf: Menu > Compiler = pdfLaTeX)
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{url}
+\usepackage{cite}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\bench}[1]{\texttt{#1}}
+\newcommand{\vezes}{$\times$}
+
+\begin{document}
+
+\title{Desempenho e Custo em FaaS: AWS Lambda \textit{versus} Huawei FunctionGraph com a Su\'ite SeBS}
+
+% TODO: completar afilia\c{c}\~ao e e-mails dos autores
+\author{
+\IEEEauthorblockN{N\'icolas Tomaschewski Lopes}
+\IEEEauthorblockA{\textit{Programa de P\'os-Gradua\c{c}\~ao (preencher)}\\
+\textit{Universidade (preencher)}\\
+Cidade, Pa\'is\\
+email@preencher}
+\and
+\IEEEauthorblockN{Pedro Henrique Souza Tolentino}
+\IEEEauthorblockA{\textit{Programa de P\'os-Gradua\c{c}\~ao (preencher)}\\
+\textit{Universidade (preencher)}\\
+Cidade, Pa\'is\\
+email@preencher}
+}
+
+\maketitle
+
+\begin{abstract}
+O provedor influencia mais o desempenho e o custo de uma fun\c{c}\~ao FaaS do que a mem\'oria configurada. Comparamos o AWS Lambda e o Huawei FunctionGraph com tr\^es benchmarks do SeBS (\bench{dynamic-html}, \bench{graph-pagerank} e \bench{thumbnailer}), duas mem\'orias (512 e 1024\,MB) e dois modos (\textit{cold} e \textit{warm}), em 5 execu\c{c}\~oes independentes e 5.580 invoca\c{c}\~oes. Na execu\c{c}\~ao \textit{warm}, a Huawei foi mais r\'apida na fun\c{c}\~ao leve (1,4--2,0\,ms contra 2,8\,ms), e a AWS foi 2,4--3,3 vezes mais r\'apida no \bench{pagerank}, limitado por CPU. A AWS teve \textit{cold start} menor e previs\'ivel, que sempre caiu com mais mem\'oria (27--47\%); na Huawei isso s\'o ocorreu no \bench{pagerank}. Com pre\c{c}os de tabela praticamente iguais, o custo por milh\~ao de requisi\c{c}\~oes acompanhou o tempo cobrado, e o \bench{pagerank} custou cerca de 4 vezes mais na Huawei. A hip\'otese de que a mem\'oria pesa mais no custo do que o provedor foi refutada.
+\end{abstract}
+
+\begin{IEEEkeywords}
+serverless, FaaS, AWS Lambda, Huawei FunctionGraph, cold start, SeBS, custo
+\end{IEEEkeywords}
+
+%=====================================================================
+\section{Introdu\c{c}\~ao}
+%=====================================================================
+A literatura sobre desempenho de \textit{Function-as-a-Service} (FaaS) se concentra na AWS: 88\% dos 112 estudos revisados por Scheuner e Leitner~\cite{scheuner2020} avaliam o Lambda, e provedores fora do trio AWS, Azure e Google quase n\~ao aparecem. A mesma revis\~ao aponta excesso de micro-benchmarks e baixa reprodutibilidade, e adota os oito princ\'ipios de Papadopoulos \textit{et al.}~\cite{papadopoulos2019} como r\'egua metodol\'ogica.
+
+A su\'ite SeBS~\cite{copik2021sebs} responde a essas cr\'iticas com cargas realistas e uma ferramenta que implanta e invoca fun\c{c}\~oes de forma automatizada. Seus resultados colocam a AWS \`a frente no modo \textit{warm} e mostram que mais mem\'oria reduz o \textit{cold start} no Lambda, mas n\~ao em todos os provedores. Figiela \textit{et al.}~\cite{figiela2018} j\'a haviam mostrado que o desempenho de fun\c{c}\~oes \'e heterog\^eneo entre provedores.
+
+Os n\'umeros do SeBS s\~ao de 2020--21. Desde ent\~ao a AWS passou a cobrar por 1\,ms e, em 2025, a cobrar a fase INIT. Por isso os resultados precisavam ser medidos de novo, e este trabalho o faz comparando o Lambda com o Huawei FunctionGraph, uma plataforma pouco estudada.
+
+\textbf{Quest\~ao de pesquisa:} quais fatores mais influenciam o desempenho e o custo de uma aplica\c{c}\~ao FaaS em diferentes provedores?
+
+As contribui\c{c}\~oes s\~ao: (i) uma compara\c{c}\~ao reprodut\'ivel entre AWS Lambda e Huawei FunctionGraph com cargas do SeBS; (ii) uma medida do peso relativo de provedor e mem\'oria sobre tempo, \textit{cold start} e custo; e (iii) uma an\'alise do efeito da granularidade de cobran\c{c}a sobre fun\c{c}\~oes curtas.
+
+%=====================================================================
+\section{Hip\'oteses}
+%=====================================================================
+As hip\'oteses H1 e H2 v\^em dos resultados do SeBS~\cite{copik2021sebs}; H3 vem da s\'intese das refer\^encias~\cite{scheuner2020,copik2021sebs}. A Tabela~\ref{tab:hip} resume o resultado de cada uma, discutido na Se\c{c}\~ao~\ref{sec:disc}.
+
+\begin{table}[t]
+\centering
+\caption{Hip\'oteses e resultado}
+\label{tab:hip}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\columnwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+ & Enunciado & Resultado \\
+\midrule
+H1 & O AWS Lambda tem o menor tempo de execu\c{c}\~ao \textit{warm} & Misto: refutada no \bench{dynamic-html}, confirmada no \bench{graph-pagerank} \\
+H2 & Mais mem\'oria reduz o \textit{cold start} & Confirmada nos 3 benchmarks na AWS; na Huawei, s\'o no \bench{graph-pagerank} \\
+H3 & O custo por requisi\c{c}\~ao varia mais com a mem\'oria do que com o provedor & Refutada nos 2 benchmarks compar\'aveis, \textit{cold} e \textit{warm} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%=====================================================================
+\section{Metodologia}
+%=====================================================================
+O experimento cruza 2 provedores \vezes{} 3 benchmarks \vezes{} 2 mem\'orias \vezes{} 2 modos, com 5 execu\c{c}\~oes independentes por cen\'ario. O \textit{baseline} \'e a AWS com 512\,MB.
+
+\textbf{Vari\'aveis independentes:} provedor, benchmark, mem\'oria (512 e 1024\,MB) e modo (\textit{cold} ou \textit{warm}).
+\textbf{Vari\'aveis dependentes:} tempo de execu\c{c}\~ao, lat\^encia ponta a ponta, \textit{cold start}, taxa de erros e custo por 1 milh\~ao de requisi\c{c}\~oes.
+
+\subsection{Benchmarks e ambiente}
+A Tabela~\ref{tab:bench} lista os benchmarks e a Tabela~\ref{tab:setup} descreve o ambiente de cada provedor. O \bench{thumbnailer} usou imagens de entrada diferentes em cada provedor e, por isso, s\'o \'e analisado dentro de cada um.
+
+\begin{table}[t]
+\centering
+\caption{Benchmarks do SeBS utilizados}
+\label{tab:bench}
+\begin{tabularx}{\columnwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Benchmark & Perfil & Compara\c{c}\~ao entre provedores \\
+\midrule
+\bench{110.dynamic-html} & Web, leve & Sim \\
+\bench{501.graph-pagerank} & Cient\'ifico, CPU & Sim \\
+\bench{210.thumbnailer} & Multim\'idia & N\~ao (entradas diferentes) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Configura\c{c}\~ao experimental}
+\label{tab:setup}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}p{1.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Item & AWS Lambda & Huawei FunctionGraph \\
+\midrule
+Regi\~ao & us-east-1 & sa-brazil-1 (LA-Sao Paulo1) \\
+Ferramenta & SeBS 1.2.1~\cite{sebsrepo}, experimento \textit{perf-cost} & Scripts pr\'oprios com o mesmo c\'odigo dos benchmarks \\
+Runtime & Python 3.10, x86-64 & Python 3.10, x86-64\textsuperscript{*} \\
+Invoca\c{c}\~ao & Function URL (HTTP) & API de invoca\c{c}\~ao \\
+\textit{Warm}/exec. & 60 (concorr\^encia 10) & 55 (concorr\^encia 10, 2 lotes de aquecimento descartados) \\
+\textit{Cold}/exec. & 60 & 11 (concorr\^encia 1, \textit{cold} for\c{c}ado alterando a configura\c{c}\~ao) \\
+Invoca\c{c}\~oes & 3.600 & 1.980 \\
+Coleta & 06/12/2026 & 06/12/2026, 10:06--12:45 UTC \\
+\bottomrule
+\multicolumn{3}{@{}p{\columnwidth}@{}}{\footnotesize \textsuperscript{*}Inferido do script de empacotamento, que compila as depend\^encias para Python 3.10 (manylinux2014\_x86\_64).}
+\end{tabularx}
+\end{table}
+
+\subsection{Limpeza dos dados}
+\begin{itemize}
+\item A taxa de erros foi calculada antes de qualquer filtro.
+\item Foram descartadas invoca\c{c}\~oes com erro ou do tipo errado (\textit{cold} que veio \textit{warm}, e vice-versa), como faz o SeBS, restando 5.487 v\'alidas de 5.580.
+\item O tempo de execu\c{c}\~ao s\'o foi comparado entre provedores no modo \textit{warm}: no \textit{cold}, o c\'odigo de medi\c{c}\~ao do SeBS na AWS cronometra a importa\c{c}\~ao da fun\c{c}\~ao, e o da Huawei n\~ao.
+\item O \textit{cold start} foi estimado, por provedor e execu\c{c}\~ao, como
+\begin{equation}
+\mathit{CS} = \tilde{t}^{\,\mathrm{cliente}}_{\mathrm{cold}} - \tilde{t}^{\,\mathrm{cliente}}_{\mathrm{warm}},
+\end{equation}
+em que $\tilde{t}$ \'e a mediana do tempo visto pelo cliente. Rede e regi\~ao aparecem nos dois termos e se cancelam.
+\end{itemize}
+
+\subsection{An\'alise estat\'istica}
+Por execu\c{c}\~ao foram calculados mediana, p95 e coeficiente de varia\c{c}\~ao (CV). Entre as 5 execu\c{c}\~oes, reporta-se a m\'edia das medianas com intervalo de confian\c{c}a de 95\% (t de Student). AWS e Huawei foram comparadas com o teste de Wilcoxon \textit{rank-sum} (Mann-Whitney U) bicaudal, com corre\c{c}\~ao de Holm. O tamanho do efeito \'e a raz\~ao entre medianas, e o peso de cada fator \'e a varia\c{c}\~ao causada pela mem\'oria contra a varia\c{c}\~ao causada pelo provedor.
+
+\subsection{Modelo de custo}
+O custo por requisi\c{c}\~ao \'e
+\begin{equation}
+C = p_{\mathrm{req}} + p_{\mathrm{GB\text{-}s}} \cdot \frac{M}{1024} \cdot \frac{t_{\mathrm{cobrado}}}{1000},
+\end{equation}
+com $M$ em MB e $t_{\mathrm{cobrado}}$ em ms. O \textit{free tier} foi ignorado. A Tabela~\ref{tab:precos} traz os pre\c{c}os~\cite{awspricing,huaweipricing}. Como a granularidade de cobran\c{c}a da Huawei \'e incerta, o custo foi calculado com arredondamento de 1\,ms e de 100\,ms.
+
+\begin{table}[t]
+\centering
+\caption{Pre\c{c}os de tabela (US\$)}
+\label{tab:precos}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xccc@{}}
+\toprule
+Provedor & Por 1M req. & Por GB-s & Granul. \\
+\midrule
+AWS (us-east-1, x86) & 0,20 & 0,0000166667 & 1\,ms \\
+Huawei (LA-Sao Paulo1) & 0,20 & 0,00001667 & 1 ou 100\,ms \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%=====================================================================
+\section{Resultados}
+%=====================================================================
+
+\subsection{Tempo de execu\c{c}\~ao \textit{warm}}
+O resultado depende da carga (Tabela~\ref{tab:warm} e Fig.~\ref{fig:warm}): a Huawei foi mais r\'apida na fun\c{c}\~ao leve, e a AWS no \bench{pagerank}, limitado por CPU. Todas as diferen\c{c}as s\~ao significativas ($p < 10^{-14}$ ap\'os corre\c{c}\~ao de Holm). Na AWS, dobrar a mem\'oria reduziu o \bench{pagerank} em 2,1 vezes, porque a CPU alocada \'e proporcional \`a mem\'oria. No \bench{dynamic-html}, a diferen\c{c}a de cerca de 1\,ms some diante da lat\^encia de rede, de centenas de milissegundos.
+
+\begin{table}[t]
+\centering
+\caption{Tempo de execu\c{c}\~ao \textit{warm} (m\'edia das medianas, ms)}
+\label{tab:warm}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Benchmark & Mem. & AWS & Huawei & Huawei/AWS \\
+\midrule
+\multirow{2}{*}{\bench{dynamic-html}} & 512 & 2,8 & 2,0 & 0,72 \\
+ & 1024 & 2,8 & 1,4 & 0,50 \\
+\midrule
+\multirow{2}{*}{\bench{graph-pagerank}} & 512 & 256,7 & 846,5 & 3,30 \\
+ & 1024 & 120,0 & 286,6 & 2,39 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figuras/fig_exec_warm.png}
+\caption{Distribui\c{c}\~ao do tempo de execu\c{c}\~ao \textit{warm} (escala logar\'itmica). O \bench{thumbnailer} usou entradas diferentes e n\~ao deve ser comparado entre provedores.}
+\label{fig:warm}
+\end{figure*}
+
+\subsection{\textit{Cold start}}
+O \textit{cold start} da AWS foi menor nos 4 pares compar\'aveis (\bench{dynamic-html} e \bench{pagerank}, nas duas mem\'orias) e sempre caiu com 1024\,MB (Tabela~\ref{tab:cold} e Fig.~\ref{fig:cold}). Na Huawei, o valor de 6.153\,ms no \bench{dynamic-html} com 1024\,MB destoa dos demais e foi tratado como anomalia, e o IC do \bench{thumbnailer} com 1024\,MB \'e muito largo ($\pm$1.562\,ms).
+
+\begin{table}[t]
+\centering
+\caption{\textit{Cold start} estimado (ms, m\'edia $\pm$ IC 95\%)}
+\label{tab:cold}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Benchmark & Mem. & AWS & Huawei \\
+\midrule
+\multirow{2}{*}{\bench{dynamic-html}} & 512 & 439 $\pm$ 85 & 511 $\pm$ 52 \\
+ & 1024 & 320 $\pm$ 24 & 6.153 $\pm$ 509\textsuperscript{a} \\
+\midrule
+\multirow{2}{*}{\bench{graph-pagerank}} & 512 & 647 $\pm$ 12 & 1.780 $\pm$ 348 \\
+ & 1024 & 422 $\pm$ 9 & 1.025 $\pm$ 236 \\
+\midrule
+\multirow{2}{*}{\bench{thumbnailer}\textsuperscript{b}} & 512 & 2.093 $\pm$ 26 & 1.069 $\pm$ 52 \\
+ & 1024 & 1.104 $\pm$ 20 & 1.999 $\pm$ 1.562 \\
+\bottomrule
+\multicolumn{4}{@{}l}{\footnotesize \textsuperscript{a}Tratado como anomalia. \textsuperscript{b}Entradas diferentes; s\'o vale dentro do provedor.}
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figuras/fig_cold_start.png}
+\caption{\textit{Cold start} estimado (mediana \textit{cold} $-$ mediana \textit{warm} vista pelo cliente), com IC 95\% entre as 5 execu\c{c}\~oes.}
+\label{fig:cold}
+\end{figure*}
+
+\subsection{Custo por 1 milh\~ao de requisi\c{c}\~oes}
+O \bench{pagerank} custou cerca de 4 vezes mais na Huawei (Tabela~\ref{tab:custo}). No \bench{dynamic-html} o custo empata se a Huawei cobrar por 1\,ms, mas ela fica de 4 a 7 vezes mais cara no modo \textit{warm} se arredondar para 100\,ms. Na AWS, o \bench{pagerank} com 1024\,MB saiu mais barato que com 512\,MB: a execu\c{c}\~ao mais r\'apida compensou o dobro da mem\'oria, como Copik \textit{et al.}~\cite{copik2021sebs} observaram em \bench{image-recognition}.
+
+\begin{table}[t]
+\centering
+\caption{Custo por 1 milh\~ao de requisi\c{c}\~oes (US\$)}
+\label{tab:custo}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+ & & & & \multicolumn{2}{c}{Huawei} \\
+\cmidrule(l){5-6}
+Benchmark & Mem. & Modo & AWS & 1\,ms & 100\,ms \\
+\midrule
+\multirow{4}{*}{\bench{dyn.-html}} & 512 & warm & 0,26 & 0,23 & 1,03 \\
+ & 1024 & warm & 0,28 & 0,24 & 1,87 \\
+ & 512 & cold & 2,38 & 1,46 & 1,85 \\
+ & 1024 & cold & 2,21 & 2,25 & 3,50 \\
+\midrule
+\multirow{4}{*}{\bench{pagerank}} & 512 & warm & 2,57 & 9,19 & 9,60 \\
+ & 1024 & warm & 2,15 & 8,99 & 9,81 \\
+ & 512 & cold & 6,15 & 30,33 & 30,71 \\
+ & 1024 & cold & 5,58 & 26,22 & 27,14 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Peso dos fatores}
+O provedor causou mais varia\c{c}\~ao que a mem\'oria em todas as m\'etricas compar\'aveis (Tabela~\ref{tab:fatores}).
+
+\begin{table}[t]
+\centering
+\caption{Varia\c{c}\~ao causada por cada fator (raz\~ao m\'ax./m\'in.)}
+\label{tab:fatores}
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Benchmark & M\'etrica & Mem\'oria & Provedor \\
+\midrule
+\multirow{3}{*}{\bench{dyn.-html}} & Execu\c{c}\~ao \textit{warm} & 1,23\vezes & 1,69\vezes \\
+ & \textit{Cold start} & 6,70\vezes & 10,18\vezes \\
+ & Custo cold / warm & 1,31\vezes{} / 1,08\vezes & 1,32\vezes{} / 1,14\vezes \\
+\midrule
+\multirow{3}{*}{\bench{pagerank}} & Execu\c{c}\~ao \textit{warm} & 2,55\vezes & 2,84\vezes \\
+ & \textit{Cold start} & 1,64\vezes & 2,59\vezes \\
+ & Custo cold / warm & 1,13\vezes{} / 1,11\vezes & 4,81\vezes{} / 3,88\vezes \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Confiabilidade e lat\^encia ponta a ponta}
+A AWS n\~ao teve nenhum erro em 3.600 invoca\c{c}\~oes. A Huawei teve 2 erros e 92 invoca\c{c}\~oes do tipo errado em 1.980 (4,7\% descartadas); o pior caso foi o \bench{pagerank} \textit{warm} com 1024\,MB, com 15,6\% descartadas.
+
+A mediana \textit{warm} vista pelo cliente ficou entre 645 e 818\,ms na AWS (us-east-1). Na Huawei (S\~ao Paulo), ficou entre 240 e 354\,ms no \bench{dynamic-html} e no \bench{thumbnailer}, e entre 782 e 1.048\,ms no \bench{pagerank}. Essa m\'etrica \'e apenas descritiva, porque reflete sobretudo a dist\^ancia at\'e cada regi\~ao.
+
+%=====================================================================
+\section{Discuss\~ao}
+\label{sec:disc}
+%=====================================================================
+N\~ao h\'a um provedor melhor em tudo: a escolha depende do perfil da carga. Para fun\c{c}\~oes leves, as plataformas praticamente empatam em tempo e custo. Para fun\c{c}\~oes limitadas por CPU, a AWS foi mais r\'apida e cerca de 4 vezes mais barata.
+
+\textbf{H1 (misto).} Copik \textit{et al.}~\cite{copik2021sebs} relataram a AWS \`a frente em todos os benchmarks \textit{warm}. Aqui isso se repetiu no \bench{pagerank}, mas n\~ao no \bench{dynamic-html}. A vantagem da Huawei, de cerca de 1\,ms, n\~ao tem efeito pr\'atico diante da lat\^encia de rede.
+
+\textbf{H2 (confirmada na AWS, parcial na Huawei).} Na AWS, mais mem\'oria reduziu o \textit{cold start} em todos os benchmarks, como em~\cite{copik2021sebs}. Na Huawei, o efeito foi irregular, o que refor\c{c}a a conclus\~ao de~\cite{copik2021sebs}: mais mem\'oria n\~ao reduz o \textit{cold start} em todos os provedores.
+
+\textbf{H3 (refutada).} Com pre\c{c}os de tabela quase id\^enticos, o custo segue o tempo cobrado, e o tempo depende mais do provedor que da mem\'oria.
+
+\textbf{Granularidade de cobran\c{c}a.} Ela decide o custo de fun\c{c}\~oes curtas: com arredondamento para 100\,ms, uma fun\c{c}\~ao de 2\,ms paga 50 vezes o tempo que usa, o que confirma o alerta de~\cite{copik2021sebs} sobre pagar por recurso ocioso.
+
+\textbf{Confiabilidade.} Os descartes da Huawei (4,7\%) mostram que for\c{c}ar e isolar o \textit{cold start} foi menos control\'avel l\'a do que na AWS com o SeBS.
+
+\textbf{Princ\'ipios de reprodutibilidade.} Em rela\c{c}\~ao a~\cite{papadopoulos2019}, o trabalho atende P1 (5 execu\c{c}\~oes e IC 95\%), P2 (tr\^es perfis de carga e duas mem\'orias), P3 e P4 (ambiente descrito; scripts e dados publicados), P5 e P6 (mediana, p95, CV e Wilcoxon), P7 (unidades) e, em parte, P8 (custo calculado, mas n\~ao conferido com a fatura).
+
+%=====================================================================
+\section{Amea\c{c}as \`a validade}
+%=====================================================================
+As maiores amea\c{c}as s\~ao as diferen\c{c}as de ambiente entre os provedores. Elas foram tratadas restringindo as compara\c{c}\~oes, sem coletar novos dados (Tabela~\ref{tab:ameacas}).
+
+\begin{table*}[t]
+\centering
+\caption{Amea\c{c}as \`a validade e tratamento}
+\label{tab:ameacas}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Amea\c{c}a & Efeito & Tratamento \\
+\midrule
+Regi\~oes diferentes (us-east-1 \vezes{} S\~ao Paulo) & A lat\^encia ponta a ponta mistura rede e plataforma & Lat\^encia apenas descritiva; \textit{cold start} calculado como diferen\c{c}a \textit{cold} $-$ \textit{warm} \\
+C\'odigo de medi\c{c}\~ao diferente no \textit{cold} & O tempo \textit{cold} da AWS inclui a importa\c{c}\~ao da fun\c{c}\~ao & Tempo de execu\c{c}\~ao comparado s\'o no \textit{warm} \\
+Entradas diferentes no \bench{thumbnailer} & As imagens processadas n\~ao s\~ao as mesmas & \bench{thumbnailer} fora da compara\c{c}\~ao entre provedores \\
+Amostras \textit{cold} desiguais (60 \vezes{} 11 por execu\c{c}\~ao) & Medianas da Huawei menos est\'aveis & IC 95\% reportado; 6.153\,ms tratado como anomalia \\
+Caminhos de invoca\c{c}\~ao diferentes (Function URL \vezes{} API) & \textit{Overhead} de entrada diferente & Absorvido no termo \textit{warm} do \textit{cold start} \\
+Coleta em um \'unico dia, concorr\^encia fixa em 10 & Sem varia\c{c}\~ao temporal nem teste de escalabilidade & Declarado como limita\c{c}\~ao \\
+Cobran\c{c}a da fase INIT pela AWS desde 2025 & Custo \textit{cold} da AWS pode estar subestimado & Declarado; fatura n\~ao conferida \\
+Granularidade de cobran\c{c}a da Huawei incerta & Custo de fun\c{c}\~oes curtas muda de 4 a 7 vezes & Dois cen\'arios calculados (1 e 100\,ms) \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+%=====================================================================
+\section{Conclus\~ao}
+%=====================================================================
+Respondendo \`a quest\~ao de pesquisa: o fator que mais influenciou desempenho e custo foi o provedor, combinado com o perfil da carga; a mem\'oria veio depois. Em fun\c{c}\~oes limitadas por CPU, a AWS foi de 2,4 a 3,3 vezes mais r\'apida e cerca de 4 vezes mais barata. Em fun\c{c}\~oes leves, os dois empatam, desde que a cobran\c{c}a seja por milissegundo. O \textit{cold start} da AWS foi menor e caiu sempre com mais mem\'oria; o da Huawei foi irregular.
+
+Como trabalhos futuros: repetir o experimento na mesma regi\~ao ou a partir de uma m\'aquina na nuvem, para isolar a rede; usar as mesmas entradas no \bench{thumbnailer} e o mesmo c\'odigo de medi\c{c}\~ao no \textit{cold}; variar a concorr\^encia e coletar em dias diferentes; conferir o custo calculado com as faturas reais; e incluir uma fun\c{c}\~ao limitada por E/S com armazenamento, como o \bench{uploader} do SeBS.
+
+\section*{Artefatos}
+Configura\c{c}\~ao do SeBS, scripts de implanta\c{c}\~ao e coleta dos dois provedores, dados brutos (\texttt{aws.csv}, \texttt{huawei.csv}) e o script de an\'alise conjunta (\texttt{analisar\_conjunto.py}) est\~ao dispon\'iveis em: \url{https://github.com/NicolasTomaschewski/faas-aws-vs-huawei}.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

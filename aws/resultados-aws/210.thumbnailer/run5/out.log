@@ -1,0 +1,24 @@
+15:07:56,24 INFO SeBS-5ed4: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run5
+15:07:57,248 INFO AWS.Resources-6ec0: Using cached resources for AWS
+15:07:57,249 INFO AWS.Config-b5aa: Using cached config for AWS
+15:07:57,306 INFO AWS-e978: Using existing resource name: c4dbd6f8.
+15:07:57,324 INFO Experiment.PerfCost-8d82: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run5/perf-cost/warm_results_1024.json
+15:07:58,37 INFO AWS.Resources-df27: Using cached resources for AWS
+15:07:58,37 INFO AWS.Config-993a: Using cached config for AWS
+15:07:58,920 INFO AWS-e978: Waiting for AWS query to complete ...
+15:08:00,343 INFO AWS-e978: Received 70 entries, found results for 60 out of 60 invocations
+15:08:00,351 INFO Experiment.PerfCost-8d82: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run5/perf-cost/cold_results_1024.json
+15:08:01,35 INFO AWS.Resources-d7d7: Using cached resources for AWS
+15:08:01,35 INFO AWS.Config-2c69: Using cached config for AWS
+15:08:01,253 INFO AWS-e978: Waiting for AWS query to complete ...
+15:08:02,678 INFO AWS-e978: Received 66 entries, found results for 56 out of 60 invocations
+15:08:02,688 INFO Experiment.PerfCost-8d82: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run5/perf-cost/warm_results_512.json
+15:08:03,392 INFO AWS.Resources-b120: Using cached resources for AWS
+15:08:03,392 INFO AWS.Config-78da: Using cached config for AWS
+15:08:03,615 INFO AWS-e978: Waiting for AWS query to complete ...
+15:08:05,6 INFO AWS-e978: Received 70 entries, found results for 60 out of 60 invocations
+15:08:05,14 INFO Experiment.PerfCost-8d82: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run5/perf-cost/cold_results_512.json
+15:08:05,715 INFO AWS.Resources-50dd: Using cached resources for AWS
+15:08:05,716 INFO AWS.Config-faa0: Using cached config for AWS
+15:08:05,935 INFO AWS-e978: Waiting for AWS query to complete ...
+15:08:07,310 INFO AWS-e978: Received 70 entries, found results for 60 out of 60 invocations

@@ -1,0 +1,80 @@
+5580 invocacoes lidas, 5487 validas (93 descartadas)
+
+QUALIDADE (resumo por provedor)
+          invocacoes  com_erro  tipo_errado  validas
+provider                                            
+aws             3600         0            0     3600
+huawei          1980         2           92     1887 
+
+TESTES AWS x HUAWEI (exec_time)
+         benchmark  memory_mb mode  mediana_aws_ms  mediana_huawei_ms  razao_huawei_sobre_aws  p_holm  significativo_5%
+  110.dynamic-html        512 warm          2.7620             1.9980                  0.7234     0.0              True
+  110.dynamic-html       1024 warm          2.7630             1.3770                  0.4984     0.0              True
+501.graph-pagerank        512 warm        256.7440           846.4655                  3.2969     0.0              True
+501.graph-pagerank       1024 warm        119.9625           286.6205                  2.3893     0.0              True 
+
+COLD START (ms)
+provider          benchmark  memory_mb  execucoes  cold_start_ms  cold_start_ic95_ms
+     aws   110.dynamic-html        512          5          438.6                84.7
+     aws   110.dynamic-html       1024          5          320.4                24.0
+     aws    210.thumbnailer        512          5         2092.7                26.1
+     aws    210.thumbnailer       1024          5         1103.6                20.0
+     aws 501.graph-pagerank        512          5          647.1                12.4
+     aws 501.graph-pagerank       1024          5          422.1                 8.7
+  huawei   110.dynamic-html        512          5          511.4                52.1
+  huawei   110.dynamic-html       1024          5         6152.6               509.3
+  huawei    210.thumbnailer        512          5         1068.5                51.7
+  huawei    210.thumbnailer       1024          5         1998.6              1562.5
+  huawei 501.graph-pagerank        512          5         1780.0               348.1
+  huawei 501.graph-pagerank       1024          5         1024.7               235.9 
+
+FATORES
+         benchmark        metrica  efeito_memoria_x  efeito_provedor_x fator_dominante
+  110.dynamic-html exec_time warm              1.23               1.69        provedor
+  110.dynamic-html     cold start              6.70              10.18        provedor
+501.graph-pagerank exec_time warm              2.55               2.84        provedor
+501.graph-pagerank     cold start              1.64               2.59        provedor 
+
+CUSTO POR 1 MILHAO DE REQUISICOES (US$)
+provider          benchmark  memory_mb mode  billing_ms_medio  usd_por_milhao  usd_por_milhao_arred_100ms
+     aws   110.dynamic-html        512 cold            261.74            2.38                        2.38
+     aws   110.dynamic-html        512 warm              6.70            0.26                        0.26
+     aws   110.dynamic-html       1024 cold            120.76            2.21                        2.21
+     aws   110.dynamic-html       1024 warm              4.72            0.28                        0.28
+     aws    210.thumbnailer        512 cold           2176.14           18.33                       18.33
+     aws    210.thumbnailer        512 warm            297.14            2.68                        2.68
+     aws    210.thumbnailer       1024 cold           1065.09           17.95                       17.95
+     aws    210.thumbnailer       1024 warm            178.47            3.17                        3.17
+     aws 501.graph-pagerank        512 cold            714.30            6.15                        6.15
+     aws 501.graph-pagerank        512 warm            284.23            2.57                        2.57
+     aws 501.graph-pagerank       1024 cold            322.91            5.58                        5.58
+     aws 501.graph-pagerank       1024 warm            117.09            2.15                        2.15
+  huawei   110.dynamic-html        512 cold            151.11            1.46                        1.85
+  huawei   110.dynamic-html        512 warm              3.32            0.23                        1.03
+  huawei   110.dynamic-html       1024 cold            122.98            2.25                        3.50
+  huawei   110.dynamic-html       1024 warm              2.55            0.24                        1.87
+  huawei    210.thumbnailer        512 cold            442.33            3.89                        4.32
+  huawei    210.thumbnailer        512 warm             95.67            1.00                        1.36
+  huawei    210.thumbnailer       1024 cold            478.63            8.18                        9.12
+  huawei    210.thumbnailer       1024 warm            103.31            1.92                        2.66
+  huawei 501.graph-pagerank        512 cold           3615.04           30.33                       30.71
+  huawei 501.graph-pagerank        512 warm           1078.24            9.19                        9.60
+  huawei 501.graph-pagerank       1024 cold           1560.69           26.22                       27.14
+  huawei 501.graph-pagerank       1024 warm            527.22            8.99                        9.81 
+
+HIPOTESES
+hipotese          benchmark memory_mb                                              evidencia                       veredito
+      H1   110.dynamic-html       512     mediana AWS 2.8 ms x Huawei 2.0 ms; p_holm=3.1e-83                       refutada
+      H1   110.dynamic-html      1024       mediana AWS 2.8 ms x Huawei 1.4 ms; p_holm=4e-94                       refutada
+      H1 501.graph-pagerank       512 mediana AWS 256.7 ms x Huawei 846.5 ms; p_holm=3.9e-87                     confirmada
+      H1 501.graph-pagerank      1024 mediana AWS 120.0 ms x Huawei 286.6 ms; p_holm=3.8e-15                     confirmada
+      H2   110.dynamic-html 512->1024        aws: cold start 439 -> 320 ms (+27% de reducao)     memoria reduz o cold start
+      H2    210.thumbnailer 512->1024      aws: cold start 2093 -> 1104 ms (+47% de reducao)     memoria reduz o cold start
+      H2 501.graph-pagerank 512->1024        aws: cold start 647 -> 422 ms (+35% de reducao)     memoria reduz o cold start
+      H2   110.dynamic-html 512->1024  huawei: cold start 511 -> 6153 ms (-1103% de reducao) memoria nao reduz o cold start
+      H2    210.thumbnailer 512->1024   huawei: cold start 1069 -> 1999 ms (-87% de reducao) memoria nao reduz o cold start
+      H2 501.graph-pagerank 512->1024   huawei: cold start 1780 -> 1025 ms (+42% de reducao)     memoria reduz o cold start
+      H3   110.dynamic-html      cold         variacao por memoria 1.31x; por provedor 1.32x                       refutada
+      H3   110.dynamic-html      warm         variacao por memoria 1.08x; por provedor 1.14x                       refutada
+      H3 501.graph-pagerank      cold         variacao por memoria 1.13x; por provedor 4.81x                       refutada
+      H3 501.graph-pagerank      warm         variacao por memoria 1.11x; por provedor 3.88x                       refutada

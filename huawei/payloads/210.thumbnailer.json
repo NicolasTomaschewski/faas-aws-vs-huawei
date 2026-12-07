@@ -1,0 +1,12 @@
+{
+  "object": {
+    "key": "faas-diargam.jpg",
+    "width": 200,
+    "height": 200
+  },
+  "bucket": {
+    "bucket": "sebs-experiment",
+    "input": "input",
+    "output": "output"
+  }
+}

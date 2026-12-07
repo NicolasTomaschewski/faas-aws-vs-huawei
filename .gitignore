@@ -1,0 +1,22 @@
+# credenciais e ambiente
+aws.env
+*.env
+.env*
+*accessKeys*.csv
+credentials*
+
+# gerados
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+build/
+
+# LaTeX
+artigo/*.aux
+artigo/*.log
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+artigo/main.pdf

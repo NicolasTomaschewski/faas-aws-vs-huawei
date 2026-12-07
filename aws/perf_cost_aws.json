@@ -1,0 +1,28 @@
+{
+  "experiments": {
+    "deployment": "aws",
+    "update_code": false,
+    "update_storage": false,
+    "download_results": false,
+    "architecture": "x64",
+    "system_variant": "package",
+    "runtime": { "language": "python", "version": "3.10" },
+    "type": "perf-cost",
+    "perf-cost": {
+      "benchmark": "110.dynamic-html",
+      "experiments": ["cold", "warm"],
+      "input-size": "small",
+      "repetitions": 55,
+      "concurrent-invocations": 10,
+      "memory-sizes": [512, 1024]
+    }
+  },
+  "deployment": {
+    "name": "aws",
+    "aws": {
+      "region": "us-east-1",
+      "lambda-role": "",
+      "resources": { "use-function-url": true, "function-url-auth-type": "NONE" }
+    }
+  }
+}

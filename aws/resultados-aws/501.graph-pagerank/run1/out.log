@@ -1,0 +1,24 @@
+12:46:06,228 INFO SeBS-4a9b: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run1
+12:46:07,280 INFO AWS.Resources-9fb4: Using cached resources for AWS
+12:46:07,280 INFO AWS.Config-ecb8: Using cached config for AWS
+12:46:07,336 INFO AWS-1103: Using existing resource name: c4dbd6f8.
+12:46:07,353 INFO Experiment.PerfCost-0cb0: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run1/perf-cost/warm_results_1024.json
+12:46:08,24 INFO AWS.Resources-de99: Using cached resources for AWS
+12:46:08,24 INFO AWS.Config-c7b6: Using cached config for AWS
+12:46:08,816 INFO AWS-1103: Waiting for AWS query to complete ...
+12:46:10,192 INFO AWS-1103: Received 60 entries, found results for 50 out of 60 invocations
+12:46:10,201 INFO Experiment.PerfCost-0cb0: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run1/perf-cost/cold_results_1024.json
+12:46:10,890 INFO AWS.Resources-569f: Using cached resources for AWS
+12:46:10,890 INFO AWS.Config-c5cf: Using cached config for AWS
+12:46:11,103 INFO AWS-1103: Waiting for AWS query to complete ...
+12:46:12,474 INFO AWS-1103: Received 66 entries, found results for 56 out of 60 invocations
+12:46:12,487 INFO Experiment.PerfCost-0cb0: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run1/perf-cost/warm_results_512.json
+12:46:13,125 INFO AWS.Resources-cd6b: Using cached resources for AWS
+12:46:13,125 INFO AWS.Config-e6cb: Using cached config for AWS
+12:46:13,345 INFO AWS-1103: Waiting for AWS query to complete ...
+12:46:14,741 INFO AWS-1103: Received 70 entries, found results for 60 out of 60 invocations
+12:46:14,747 INFO Experiment.PerfCost-0cb0: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run1/perf-cost/cold_results_512.json
+12:46:15,404 INFO AWS.Resources-59b8: Using cached resources for AWS
+12:46:15,405 INFO AWS.Config-5ac6: Using cached config for AWS
+12:46:15,644 INFO AWS-1103: Waiting for AWS query to complete ...
+12:46:17,24 INFO AWS-1103: Received 70 entries, found results for 60 out of 60 invocations

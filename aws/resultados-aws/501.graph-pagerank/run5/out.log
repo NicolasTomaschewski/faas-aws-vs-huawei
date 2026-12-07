@@ -1,0 +1,24 @@
+15:01:15,824 INFO SeBS-5f3d: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run5
+15:01:16,891 INFO AWS.Resources-3f72: Using cached resources for AWS
+15:01:16,891 INFO AWS.Config-37f1: Using cached config for AWS
+15:01:16,946 INFO AWS-149d: Using existing resource name: c4dbd6f8.
+15:01:16,964 INFO Experiment.PerfCost-cf4f: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run5/perf-cost/warm_results_1024.json
+15:01:17,637 INFO AWS.Resources-4013: Using cached resources for AWS
+15:01:17,638 INFO AWS.Config-22cd: Using cached config for AWS
+15:01:18,419 INFO AWS-149d: Waiting for AWS query to complete ...
+15:01:19,842 INFO AWS-149d: Received 60 entries, found results for 50 out of 60 invocations
+15:01:19,852 INFO Experiment.PerfCost-cf4f: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run5/perf-cost/cold_results_1024.json
+15:01:20,555 INFO AWS.Resources-d442: Using cached resources for AWS
+15:01:20,555 INFO AWS.Config-2371: Using cached config for AWS
+15:01:20,782 INFO AWS-149d: Waiting for AWS query to complete ...
+15:01:22,183 INFO AWS-149d: Received 66 entries, found results for 56 out of 60 invocations
+15:01:22,191 INFO Experiment.PerfCost-cf4f: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run5/perf-cost/warm_results_512.json
+15:01:22,898 INFO AWS.Resources-c0ce: Using cached resources for AWS
+15:01:22,898 INFO AWS.Config-6343: Using cached config for AWS
+15:01:23,128 INFO AWS-149d: Waiting for AWS query to complete ...
+15:01:24,505 INFO AWS-149d: Received 70 entries, found results for 60 out of 60 invocations
+15:01:24,516 INFO Experiment.PerfCost-cf4f: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run5/perf-cost/cold_results_512.json
+15:01:25,192 INFO AWS.Resources-251e: Using cached resources for AWS
+15:01:25,192 INFO AWS.Config-da50: Using cached config for AWS
+15:01:25,422 INFO AWS-149d: Waiting for AWS query to complete ...
+15:01:26,799 INFO AWS-149d: Received 70 entries, found results for 60 out of 60 invocations

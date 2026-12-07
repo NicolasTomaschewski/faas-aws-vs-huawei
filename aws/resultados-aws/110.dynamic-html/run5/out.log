@@ -1,0 +1,24 @@
+14:54:59,30 INFO SeBS-ff2d: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run5
+14:55:00,106 INFO AWS.Resources-4884: Using cached resources for AWS
+14:55:00,106 INFO AWS.Config-c279: Using cached config for AWS
+14:55:00,165 INFO AWS-2914: Using existing resource name: c4dbd6f8.
+14:55:00,183 INFO Experiment.PerfCost-70f6: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run5/perf-cost/warm_results_1024.json
+14:55:00,836 INFO AWS.Resources-9bb7: Using cached resources for AWS
+14:55:00,836 INFO AWS.Config-a881: Using cached config for AWS
+14:55:01,629 INFO AWS-2914: Waiting for AWS query to complete ...
+14:55:03,26 INFO AWS-2914: Received 60 entries, found results for 50 out of 60 invocations
+14:55:03,36 INFO Experiment.PerfCost-70f6: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run5/perf-cost/cold_results_1024.json
+14:55:03,718 INFO AWS.Resources-3f42: Using cached resources for AWS
+14:55:03,718 INFO AWS.Config-5eb5: Using cached config for AWS
+14:55:03,960 INFO AWS-2914: Waiting for AWS query to complete ...
+14:55:05,377 INFO AWS-2914: Received 69 entries, found results for 59 out of 60 invocations
+14:55:05,384 INFO Experiment.PerfCost-70f6: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run5/perf-cost/warm_results_512.json
+14:55:06,67 INFO AWS.Resources-a705: Using cached resources for AWS
+14:55:06,67 INFO AWS.Config-5fd6: Using cached config for AWS
+14:55:06,305 INFO AWS-2914: Waiting for AWS query to complete ...
+14:55:07,703 INFO AWS-2914: Received 70 entries, found results for 60 out of 60 invocations
+14:55:07,708 INFO Experiment.PerfCost-70f6: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run5/perf-cost/cold_results_512.json
+14:55:08,379 INFO AWS.Resources-1c52: Using cached resources for AWS
+14:55:08,383 INFO AWS.Config-f1e1: Using cached config for AWS
+14:55:08,617 INFO AWS-2914: Waiting for AWS query to complete ...
+14:55:10,45 INFO AWS-2914: Received 70 entries, found results for 60 out of 60 invocations

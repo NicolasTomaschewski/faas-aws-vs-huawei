@@ -1,0 +1,3026 @@
+{
+  "_invocations": {
+    "sebs_c4dbd6f8_210_python_3_10_x64": {
+      "01703701-3436-4b81-941d-1791c665f0bb": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578767.437505",
+          "cold_start_var": "",
+          "container_id": "e78e6ff7",
+          "end": "1796578769.682076",
+          "is_cold": true,
+          "request_id": "01703701-3436-4b81-941d-1791c665f0bb",
+          "result": {
+            "measurement": {
+              "compute_time": 220314.0,
+              "download_size": 2191330,
+              "download_time": 180666.0,
+              "upload_size": 3532,
+              "upload_time": 68975.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.91b2b3c8.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "01703701-3436-4b81-941d-1791c665f0bb",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2244571,
+          "client": 2975653,
+          "client_begin": "2026-12-06 14:39:26.579366",
+          "client_end": "2026-12-06 14:39:29.555019",
+          "http_first_byte_return": 2.975455,
+          "http_startup": 0.338267,
+          "initialization": 0
+        }
+      },
+      "0602bb80-ace8-4ee9-9b60-aa077af9cba7": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578830.321567",
+          "cold_start_var": "",
+          "container_id": "b0098982",
+          "end": "1796578832.498279",
+          "is_cold": true,
+          "request_id": "0602bb80-ace8-4ee9-9b60-aa077af9cba7",
+          "result": {
+            "measurement": {
+              "compute_time": 222384.0,
+              "download_size": 2191330,
+              "download_time": 180081.0,
+              "upload_size": 3532,
+              "upload_time": 55213.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.51a34e7b.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "0602bb80-ace8-4ee9-9b60-aa077af9cba7",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2176712,
+          "client": 2929477,
+          "client_begin": "2026-12-06 14:40:29.447294",
+          "client_end": "2026-12-06 14:40:32.376771",
+          "http_first_byte_return": 2.927945,
+          "http_startup": 0.35163,
+          "initialization": 0
+        }
+      },
+      "106c2e2e-d625-4569-a44c-95b6c1d10463": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578799.077924",
+          "cold_start_var": "",
+          "container_id": "906777a3",
+          "end": "1796578801.313941",
+          "is_cold": true,
+          "request_id": "106c2e2e-d625-4569-a44c-95b6c1d10463",
+          "result": {
+            "measurement": {
+              "compute_time": 235526.0,
+              "download_size": 2191330,
+              "download_time": 182737.0,
+              "upload_size": 3532,
+              "upload_time": 36793.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.9eb79202.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "106c2e2e-d625-4569-a44c-95b6c1d10463",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2236017,
+          "client": 2995567,
+          "client_begin": "2026-12-06 14:39:58.200755",
+          "client_end": "2026-12-06 14:40:01.196322",
+          "http_first_byte_return": 2.995341,
+          "http_startup": 0.354943,
+          "initialization": 0
+        }
+      },
+      "10f59aaf-e23b-45d0-8d69-00b49fc3ddfb": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578799.047562",
+          "cold_start_var": "",
+          "container_id": "860c917d",
+          "end": "1796578801.103904",
+          "is_cold": true,
+          "request_id": "10f59aaf-e23b-45d0-8d69-00b49fc3ddfb",
+          "result": {
+            "measurement": {
+              "compute_time": 207054.0,
+              "download_size": 2191330,
+              "download_time": 158510.0,
+              "upload_size": 3532,
+              "upload_time": 64207.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.bcc3e6d1.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "10f59aaf-e23b-45d0-8d69-00b49fc3ddfb",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2056342,
+          "client": 2780515,
+          "client_begin": "2026-12-06 14:39:58.200528",
+          "client_end": "2026-12-06 14:40:00.981043",
+          "http_first_byte_return": 2.780279,
+          "http_startup": 0.336148,
+          "initialization": 0
+        }
+      },
+      "149ce098-1a71-439c-914b-5b1c09964d6b": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578830.404942",
+          "cold_start_var": "",
+          "container_id": "fc1a3a57",
+          "end": "1796578832.620137",
+          "is_cold": true,
+          "request_id": "149ce098-1a71-439c-914b-5b1c09964d6b",
+          "result": {
+            "measurement": {
+              "compute_time": 219917.0,
+              "download_size": 2191330,
+              "download_time": 180963.0,
+              "upload_size": 3532,
+              "upload_time": 60543.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.23434681.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "149ce098-1a71-439c-914b-5b1c09964d6b",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2215195,
+          "client": 3054083,
+          "client_begin": "2026-12-06 14:40:29.448284",
+          "client_end": "2026-12-06 14:40:32.502367",
+          "http_first_byte_return": 3.052481,
+          "http_startup": 0.367291,
+          "initialization": 0
+        }
+      },
+      "1f3b0179-6e16-4040-b887-29f4eff23f23": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578814.650524",
+          "cold_start_var": "",
+          "container_id": "cd988c0e",
+          "end": "1796578816.743091",
+          "is_cold": true,
+          "request_id": "1f3b0179-6e16-4040-b887-29f4eff23f23",
+          "result": {
+            "measurement": {
+              "compute_time": 238899.0,
+              "download_size": 2191330,
+              "download_time": 159419.0,
+              "upload_size": 3532,
+              "upload_time": 40001.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.2b5e29c7.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "1f3b0179-6e16-4040-b887-29f4eff23f23",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2092567,
+          "client": 2855836,
+          "client_begin": "2026-12-06 14:40:13.763749",
+          "client_end": "2026-12-06 14:40:16.619585",
+          "http_first_byte_return": 2.855629,
+          "http_startup": 0.354514,
+          "initialization": 0
+        }
+      },
+      "281f5c24-3f39-4568-aabd-85ea57e76bfb": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578783.545352",
+          "cold_start_var": "",
+          "container_id": "18245570",
+          "end": "1796578785.760951",
+          "is_cold": true,
+          "request_id": "281f5c24-3f39-4568-aabd-85ea57e76bfb",
+          "result": {
+            "measurement": {
+              "compute_time": 236365.0,
+              "download_size": 2191330,
+              "download_time": 163375.0,
+              "upload_size": 3532,
+              "upload_time": 60223.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.2323188a.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "281f5c24-3f39-4568-aabd-85ea57e76bfb",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2215599,
+          "client": 3048013,
+          "client_begin": "2026-12-06 14:39:42.588183",
+          "client_end": "2026-12-06 14:39:45.636196",
+          "http_first_byte_return": 3.047739,
+          "http_startup": 0.350809,
+          "initialization": 0
+        }
+      },
+      "31e73f76-99dc-4d29-9884-24ca61d30337": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578751.646322",
+          "cold_start_var": "",
+          "container_id": "b15f638e",
+          "end": "1796578753.735574",
+          "is_cold": true,
+          "request_id": "31e73f76-99dc-4d29-9884-24ca61d30337",
+          "result": {
+            "measurement": {
+              "compute_time": 217754.0,
+              "download_size": 2191330,
+              "download_time": 182475.0,
+              "upload_size": 3532,
+              "upload_time": 109078.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.9f8150de.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "31e73f76-99dc-4d29-9884-24ca61d30337",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2089252,
+          "client": 2909479,
+          "client_begin": "2026-12-06 14:39:10.697633",
+          "client_end": "2026-12-06 14:39:13.607112",
+          "http_first_byte_return": 2.909229,
+          "http_startup": 0.348153,
+          "initialization": 0
+        }
+      },
+      "39de85ee-0cbb-4e63-ac8b-63cc34641b75": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578783.453418",
+          "cold_start_var": "",
+          "container_id": "c3b762af",
+          "end": "1796578785.485375",
+          "is_cold": true,
+          "request_id": "39de85ee-0cbb-4e63-ac8b-63cc34641b75",
+          "result": {
+            "measurement": {
+              "compute_time": 221537.0,
+              "download_size": 2191330,
+              "download_time": 161825.0,
+              "upload_size": 3532,
+              "upload_time": 54425.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.48a8b101.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "39de85ee-0cbb-4e63-ac8b-63cc34641b75",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2031957,
+          "client": 2775133,
+          "client_begin": "2026-12-06 14:39:42.586957",
+          "client_end": "2026-12-06 14:39:45.362090",
+          "http_first_byte_return": 2.774787,
+          "http_startup": 0.343425,
+          "initialization": 0
+        }
+      },
+      "3f96c000-6e04-458c-ab75-8f214b4f2ee0": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578767.557135",
+          "cold_start_var": "",
+          "container_id": "a25a2996",
+          "end": "1796578770.024504",
+          "is_cold": true,
+          "request_id": "3f96c000-6e04-458c-ab75-8f214b4f2ee0",
+          "result": {
+            "measurement": {
+              "compute_time": 205916.0,
+              "download_size": 2191330,
+              "download_time": 178687.0,
+              "upload_size": 3532,
+              "upload_time": 64851.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.9cfa6043.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "3f96c000-6e04-458c-ab75-8f214b4f2ee0",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2467369,
+          "client": 3318694,
+          "client_begin": "2026-12-06 14:39:26.579062",
+          "client_end": "2026-12-06 14:39:29.897756",
+          "http_first_byte_return": 3.318472,
+          "http_startup": 0.347289,
+          "initialization": 0
+        }
+      },
+      "4019d79c-2aea-44e0-84fc-7301427f9ec9": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578799.098963",
+          "cold_start_var": "",
+          "container_id": "6c18bb01",
+          "end": "1796578801.297111",
+          "is_cold": true,
+          "request_id": "4019d79c-2aea-44e0-84fc-7301427f9ec9",
+          "result": {
+            "measurement": {
+              "compute_time": 235974.0,
+              "download_size": 2191330,
+              "download_time": 183817.0,
+              "upload_size": 3532,
+              "upload_time": 40263.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.dcae5553.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "4019d79c-2aea-44e0-84fc-7301427f9ec9",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2198148,
+          "client": 2966319,
+          "client_begin": "2026-12-06 14:39:58.201210",
+          "client_end": "2026-12-06 14:40:01.167529",
+          "http_first_byte_return": 2.965352,
+          "http_startup": 0.347937,
+          "initialization": 0
+        }
+      },
+      "44a0065e-f830-41ac-9397-88c0383ad084": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578830.300836",
+          "cold_start_var": "",
+          "container_id": "5e60d3eb",
+          "end": "1796578832.631997",
+          "is_cold": true,
+          "request_id": "44a0065e-f830-41ac-9397-88c0383ad084",
+          "result": {
+            "measurement": {
+              "compute_time": 242281.0,
+              "download_size": 2191330,
+              "download_time": 178696.0,
+              "upload_size": 3532,
+              "upload_time": 71988.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.ea0655ce.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "44a0065e-f830-41ac-9397-88c0383ad084",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2331161,
+          "client": 3053926,
+          "client_begin": "2026-12-06 14:40:29.448080",
+          "client_end": "2026-12-06 14:40:32.502006",
+          "http_first_byte_return": 3.053685,
+          "http_startup": 0.335648,
+          "initialization": 0
+        }
+      },
+      "44be9cfa-800f-48c5-9cb7-3015de907648": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578830.323560",
+          "cold_start_var": "",
+          "container_id": "8fbeee4a",
+          "end": "1796578832.504998",
+          "is_cold": true,
+          "request_id": "44be9cfa-800f-48c5-9cb7-3015de907648",
+          "result": {
+            "measurement": {
+              "compute_time": 238669.0,
+              "download_size": 2191330,
+              "download_time": 180516.0,
+              "upload_size": 3532,
+              "upload_time": 37382.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.f2146893.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "44be9cfa-800f-48c5-9cb7-3015de907648",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2181438,
+          "client": 2931884,
+          "client_begin": "2026-12-06 14:40:29.448500",
+          "client_end": "2026-12-06 14:40:32.380384",
+          "http_first_byte_return": 2.931653,
+          "http_startup": 0.350381,
+          "initialization": 0
+        }
+      },
+      "47f613f8-3b34-4057-b468-89af358526de": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578814.634063",
+          "cold_start_var": "",
+          "container_id": "8bdb27ce",
+          "end": "1796578816.853078",
+          "is_cold": true,
+          "request_id": "47f613f8-3b34-4057-b468-89af358526de",
+          "result": {
+            "measurement": {
+              "compute_time": 224602.0,
+              "download_size": 2191330,
+              "download_time": 179785.0,
+              "upload_size": 3532,
+              "upload_time": 69704.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.9b09e5a6.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "47f613f8-3b34-4057-b468-89af358526de",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2219015,
+          "client": 2963505,
+          "client_begin": "2026-12-06 14:40:13.762673",
+          "client_end": "2026-12-06 14:40:16.726178",
+          "http_first_byte_return": 2.963188,
+          "http_startup": 0.347024,
+          "initialization": 0
+        }
+      },
+      "4e7f5dd1-1a8b-45a1-a7e1-ba1450132dc1": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578751.536032",
+          "cold_start_var": "",
+          "container_id": "c4bbb927",
+          "end": "1796578753.620218",
+          "is_cold": true,
+          "request_id": "4e7f5dd1-1a8b-45a1-a7e1-ba1450132dc1",
+          "result": {
+            "measurement": {
+              "compute_time": 221186.0,
+              "download_size": 2191330,
+              "download_time": 161603.0,
+              "upload_size": 3532,
+              "upload_time": 47806.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.9496a93f.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "4e7f5dd1-1a8b-45a1-a7e1-ba1450132dc1",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2084186,
+          "client": 2791421,
+          "client_begin": "2026-12-06 14:39:10.697821",
+          "client_end": "2026-12-06 14:39:13.489242",
+          "http_first_byte_return": 2.791237,
+          "http_startup": 0.329953,
+          "initialization": 0
+        }
+      },
+      "4fa30198-f401-424b-b08c-28fc0acdfb08": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578814.666802",
+          "cold_start_var": "",
+          "container_id": "ffc1e57f",
+          "end": "1796578816.764335",
+          "is_cold": true,
+          "request_id": "4fa30198-f401-424b-b08c-28fc0acdfb08",
+          "result": {
+            "measurement": {
+              "compute_time": 218517.0,
+              "download_size": 2191330,
+              "download_time": 180136.0,
+              "upload_size": 3532,
+              "upload_time": 50482.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.68a0a735.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "4fa30198-f401-424b-b08c-28fc0acdfb08",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2097533,
+          "client": 2872463,
+          "client_begin": "2026-12-06 14:40:13.763592",
+          "client_end": "2026-12-06 14:40:16.636055",
+          "http_first_byte_return": 2.872207,
+          "http_startup": 0.348988,
+          "initialization": 0
+        }
+      },
+      "5d757643-34fb-465f-8ebe-36583c2cec9c": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578783.420405",
+          "cold_start_var": "",
+          "container_id": "b7f814f0",
+          "end": "1796578785.545197",
+          "is_cold": true,
+          "request_id": "5d757643-34fb-465f-8ebe-36583c2cec9c",
+          "result": {
+            "measurement": {
+              "compute_time": 227159.0,
+              "download_size": 2191330,
+              "download_time": 178771.0,
+              "upload_size": 3532,
+              "upload_time": 62607.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.5f9ee410.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "5d757643-34fb-465f-8ebe-36583c2cec9c",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2124792,
+          "client": 2830885,
+          "client_begin": "2026-12-06 14:39:42.586176",
+          "client_end": "2026-12-06 14:39:45.417061",
+          "http_first_byte_return": 2.830565,
+          "http_startup": 0.340321,
+          "initialization": 0
+        }
+      },
+      "5f191a41-83d2-46e2-a599-8765e0119b44": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578799.083032",
+          "cold_start_var": "",
+          "container_id": "0b90ffcb",
+          "end": "1796578801.321836",
+          "is_cold": true,
+          "request_id": "5f191a41-83d2-46e2-a599-8765e0119b44",
+          "result": {
+            "measurement": {
+              "compute_time": 239785.0,
+              "download_size": 2191330,
+              "download_time": 197911.0,
+              "upload_size": 3532,
+              "upload_time": 42506.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.a76b8ddb.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "5f191a41-83d2-46e2-a599-8765e0119b44",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2238804,
+          "client": 2995736,
+          "client_begin": "2026-12-06 14:39:58.200886",
+          "client_end": "2026-12-06 14:40:01.196622",
+          "http_first_byte_return": 2.995234,
+          "http_startup": 0.348188,
+          "initialization": 0
+        }
+      },
+      "680f7d0c-92fa-4994-bf6b-cd4accbc44d4": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578783.458589",
+          "cold_start_var": "",
+          "container_id": "b0d5c5bb",
+          "end": "1796578785.561786",
+          "is_cold": true,
+          "request_id": "680f7d0c-92fa-4994-bf6b-cd4accbc44d4",
+          "result": {
+            "measurement": {
+              "compute_time": 219732.0,
+              "download_size": 2191330,
+              "download_time": 159587.0,
+              "upload_size": 3532,
+              "upload_time": 56999.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.4e09f6b1.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "680f7d0c-92fa-4994-bf6b-cd4accbc44d4",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2103197,
+          "client": 2851454,
+          "client_begin": "2026-12-06 14:39:42.587283",
+          "client_end": "2026-12-06 14:39:45.438737",
+          "http_first_byte_return": 2.851161,
+          "http_startup": 0.349776,
+          "initialization": 0
+        }
+      },
+      "69e3d00f-179a-43f7-8dc3-635c7bd08259": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578799.065960",
+          "cold_start_var": "",
+          "container_id": "2bbaaa9a",
+          "end": "1796578801.326911",
+          "is_cold": true,
+          "request_id": "69e3d00f-179a-43f7-8dc3-635c7bd08259",
+          "result": {
+            "measurement": {
+              "compute_time": 225443.0,
+              "download_size": 2191330,
+              "download_time": 179101.0,
+              "upload_size": 3532,
+              "upload_time": 68625.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.1a4c950d.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "69e3d00f-179a-43f7-8dc3-635c7bd08259",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2260951,
+          "client": 3002188,
+          "client_begin": "2026-12-06 14:39:58.201116",
+          "client_end": "2026-12-06 14:40:01.203304",
+          "http_first_byte_return": 2.998542,
+          "http_startup": 0.340523,
+          "initialization": 0
+        }
+      },
+      "70090aa4-c6a2-435e-a08e-72b98bc0d0c5": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578830.324799",
+          "cold_start_var": "",
+          "container_id": "e11d51e7",
+          "end": "1796578832.383876",
+          "is_cold": true,
+          "request_id": "70090aa4-c6a2-435e-a08e-72b98bc0d0c5",
+          "result": {
+            "measurement": {
+              "compute_time": 220345.0,
+              "download_size": 2191330,
+              "download_time": 142927.0,
+              "upload_size": 3532,
+              "upload_time": 55405.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.265e99c0.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "70090aa4-c6a2-435e-a08e-72b98bc0d0c5",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2059077,
+          "client": 2807291,
+          "client_begin": "2026-12-06 14:40:29.447801",
+          "client_end": "2026-12-06 14:40:32.255092",
+          "http_first_byte_return": 2.805568,
+          "http_startup": 0.337408,
+          "initialization": 0
+        }
+      },
+      "72e810c1-754c-4d15-92c3-0bf4330768cf": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578830.301519",
+          "cold_start_var": "",
+          "container_id": "116a5187",
+          "end": "1796578832.462442",
+          "is_cold": true,
+          "request_id": "72e810c1-754c-4d15-92c3-0bf4330768cf",
+          "result": {
+            "measurement": {
+              "compute_time": 223975.0,
+              "download_size": 2191330,
+              "download_time": 160210.0,
+              "upload_size": 3532,
+              "upload_time": 56840.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.ca774f30.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "72e810c1-754c-4d15-92c3-0bf4330768cf",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2160923,
+          "client": 2887030,
+          "client_begin": "2026-12-06 14:40:29.449067",
+          "client_end": "2026-12-06 14:40:32.336097",
+          "http_first_byte_return": 2.886789,
+          "http_startup": 0.345796,
+          "initialization": 0
+        }
+      },
+      "73d92753-1553-44f4-a349-608aee52c4fe": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578814.636453",
+          "cold_start_var": "",
+          "container_id": "5075bec9",
+          "end": "1796578816.785641",
+          "is_cold": true,
+          "request_id": "73d92753-1553-44f4-a349-608aee52c4fe",
+          "result": {
+            "measurement": {
+              "compute_time": 237491.0,
+              "download_size": 2191330,
+              "download_time": 163739.0,
+              "upload_size": 3532,
+              "upload_time": 53486.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.d3ccda72.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "73d92753-1553-44f4-a349-608aee52c4fe",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2149188,
+          "client": 2898890,
+          "client_begin": "2026-12-06 14:40:13.762337",
+          "client_end": "2026-12-06 14:40:16.661227",
+          "http_first_byte_return": 2.898668,
+          "http_startup": 0.353105,
+          "initialization": 0
+        }
+      },
+      "7afe49cc-558f-46a6-af10-2aceecff1a0a": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578751.560664",
+          "cold_start_var": "",
+          "container_id": "02a4d563",
+          "end": "1796578753.821471",
+          "is_cold": true,
+          "request_id": "7afe49cc-558f-46a6-af10-2aceecff1a0a",
+          "result": {
+            "measurement": {
+              "compute_time": 239316.0,
+              "download_size": 2191330,
+              "download_time": 180848.0,
+              "upload_size": 3532,
+              "upload_time": 40104.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.19691fa1.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "7afe49cc-558f-46a6-af10-2aceecff1a0a",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2260807,
+          "client": 2995963,
+          "client_begin": "2026-12-06 14:39:10.697942",
+          "client_end": "2026-12-06 14:39:13.693905",
+          "http_first_byte_return": 2.995752,
+          "http_startup": 0.34132,
+          "initialization": 0
+        }
+      },
+      "7bf9865a-e1f7-453b-9576-c0ecb8949268": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578814.638864",
+          "cold_start_var": "",
+          "container_id": "636e3103",
+          "end": "1796578816.910654",
+          "is_cold": true,
+          "request_id": "7bf9865a-e1f7-453b-9576-c0ecb8949268",
+          "result": {
+            "measurement": {
+              "compute_time": 258838.0,
+              "download_size": 2191330,
+              "download_time": 219508.0,
+              "upload_size": 3532,
+              "upload_time": 60403.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.e462159d.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "7bf9865a-e1f7-453b-9576-c0ecb8949268",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2271790,
+          "client": 3026219,
+          "client_begin": "2026-12-06 14:40:13.761799",
+          "client_end": "2026-12-06 14:40:16.788018",
+          "http_first_byte_return": 3.022247,
+          "http_startup": 0.362107,
+          "initialization": 0
+        }
+      },
+      "7ec5dfcd-cf28-4880-bf0d-85ee6eff2c75": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578751.579690",
+          "cold_start_var": "",
+          "container_id": "d40ecf5a",
+          "end": "1796578753.744059",
+          "is_cold": true,
+          "request_id": "7ec5dfcd-cf28-4880-bf0d-85ee6eff2c75",
+          "result": {
+            "measurement": {
+              "compute_time": 207003.0,
+              "download_size": 2191330,
+              "download_time": 177706.0,
+              "upload_size": 3532,
+              "upload_time": 64234.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.785d51ac.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "7ec5dfcd-cf28-4880-bf0d-85ee6eff2c75",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2164369,
+          "client": 2921069,
+          "client_begin": "2026-12-06 14:39:10.698766",
+          "client_end": "2026-12-06 14:39:13.619835",
+          "http_first_byte_return": 2.920008,
+          "http_startup": 0.34698,
+          "initialization": 0
+        }
+      },
+      "8961e2c8-517e-4787-a8d3-7fc29c37c910": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578783.464862",
+          "cold_start_var": "",
+          "container_id": "a8054fbb",
+          "end": "1796578785.593857",
+          "is_cold": true,
+          "request_id": "8961e2c8-517e-4787-a8d3-7fc29c37c910",
+          "result": {
+            "measurement": {
+              "compute_time": 241227.0,
+              "download_size": 2191330,
+              "download_time": 178433.0,
+              "upload_size": 3532,
+              "upload_time": 43365.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.fe0e9082.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "8961e2c8-517e-4787-a8d3-7fc29c37c910",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2128995,
+          "client": 2877311,
+          "client_begin": "2026-12-06 14:39:42.587547",
+          "client_end": "2026-12-06 14:39:45.464858",
+          "http_first_byte_return": 2.876976,
+          "http_startup": 0.349542,
+          "initialization": 0
+        }
+      },
+      "96998c62-91f4-413d-b642-f4aad87daf06": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578814.635018",
+          "cold_start_var": "",
+          "container_id": "96b07da6",
+          "end": "1796578816.794586",
+          "is_cold": true,
+          "request_id": "96998c62-91f4-413d-b642-f4aad87daf06",
+          "result": {
+            "measurement": {
+              "compute_time": 221233.0,
+              "download_size": 2191330,
+              "download_time": 161893.0,
+              "upload_size": 3532,
+              "upload_time": 58720.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.2947c5ab.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "96998c62-91f4-413d-b642-f4aad87daf06",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2159568,
+          "client": 2906326,
+          "client_begin": "2026-12-06 14:40:13.762077",
+          "client_end": "2026-12-06 14:40:16.668403",
+          "http_first_byte_return": 2.906066,
+          "http_startup": 0.350935,
+          "initialization": 0
+        }
+      },
+      "97e2ee29-3841-4611-822b-f043c86fc9b3": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578767.481259",
+          "cold_start_var": "",
+          "container_id": "27c41135",
+          "end": "1796578769.619368",
+          "is_cold": true,
+          "request_id": "97e2ee29-3841-4611-822b-f043c86fc9b3",
+          "result": {
+            "measurement": {
+              "compute_time": 207032.0,
+              "download_size": 2191330,
+              "download_time": 158413.0,
+              "upload_size": 3532,
+              "upload_time": 66940.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.27ea88ce.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "97e2ee29-3841-4611-822b-f043c86fc9b3",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2138109,
+          "client": 2915969,
+          "client_begin": "2026-12-06 14:39:26.577283",
+          "client_end": "2026-12-06 14:39:29.493252",
+          "http_first_byte_return": 2.915676,
+          "http_startup": 0.334819,
+          "initialization": 0
+        }
+      },
+      "9960e045-0c80-4a0d-bd9f-5b2e15624fd7": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578767.454816",
+          "cold_start_var": "",
+          "container_id": "27bf22a0",
+          "end": "1796578769.601903",
+          "is_cold": true,
+          "request_id": "9960e045-0c80-4a0d-bd9f-5b2e15624fd7",
+          "result": {
+            "measurement": {
+              "compute_time": 225263.0,
+              "download_size": 2191330,
+              "download_time": 178432.0,
+              "upload_size": 3532,
+              "upload_time": 53771.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.90f70fe6.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "9960e045-0c80-4a0d-bd9f-5b2e15624fd7",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2147087,
+          "client": 2902650,
+          "client_begin": "2026-12-06 14:39:26.577867",
+          "client_end": "2026-12-06 14:39:29.480517",
+          "http_first_byte_return": 2.902474,
+          "http_startup": 0.349102,
+          "initialization": 0
+        }
+      },
+      "9bf5f0af-9d0c-4cdd-b9c6-c3eed11281b0": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578783.436183",
+          "cold_start_var": "",
+          "container_id": "237c144e",
+          "end": "1796578785.521508",
+          "is_cold": true,
+          "request_id": "9bf5f0af-9d0c-4cdd-b9c6-c3eed11281b0",
+          "result": {
+            "measurement": {
+              "compute_time": 206669.0,
+              "download_size": 2191330,
+              "download_time": 158365.0,
+              "upload_size": 3532,
+              "upload_time": 66503.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.94724f67.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "9bf5f0af-9d0c-4cdd-b9c6-c3eed11281b0",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2085325,
+          "client": 2807697,
+          "client_begin": "2026-12-06 14:39:42.586521",
+          "client_end": "2026-12-06 14:39:45.394218",
+          "http_first_byte_return": 2.807285,
+          "http_startup": 0.339896,
+          "initialization": 0
+        }
+      },
+      "9d7aeae9-86f0-49c8-9a1c-93a6c63cb93d": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578751.536646",
+          "cold_start_var": "",
+          "container_id": "e0b0c116",
+          "end": "1796578753.727151",
+          "is_cold": true,
+          "request_id": "9d7aeae9-86f0-49c8-9a1c-93a6c63cb93d",
+          "result": {
+            "measurement": {
+              "compute_time": 219277.0,
+              "download_size": 2191330,
+              "download_time": 180391.0,
+              "upload_size": 3532,
+              "upload_time": 62315.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.f4f53a47.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "9d7aeae9-86f0-49c8-9a1c-93a6c63cb93d",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2190505,
+          "client": 2902996,
+          "client_begin": "2026-12-06 14:39:10.698132",
+          "client_end": "2026-12-06 14:39:13.601128",
+          "http_first_byte_return": 2.902782,
+          "http_startup": 0.334465,
+          "initialization": 0
+        }
+      },
+      "9e8f4253-beef-4acf-a4cf-e81ee424cd51": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578799.076725",
+          "cold_start_var": "",
+          "container_id": "83bdbbec",
+          "end": "1796578801.091711",
+          "is_cold": true,
+          "request_id": "9e8f4253-beef-4acf-a4cf-e81ee424cd51",
+          "result": {
+            "measurement": {
+              "compute_time": 205090.0,
+              "download_size": 2191330,
+              "download_time": 158496.0,
+              "upload_size": 3532,
+              "upload_time": 65343.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.8e2ff818.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "9e8f4253-beef-4acf-a4cf-e81ee424cd51",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2014986,
+          "client": 2780033,
+          "client_begin": "2026-12-06 14:39:58.201308",
+          "client_end": "2026-12-06 14:40:00.981341",
+          "http_first_byte_return": 2.779449,
+          "http_startup": 0.366224,
+          "initialization": 0
+        }
+      },
+      "a104e479-4776-46fc-b65f-9a755beacf45": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578767.474232",
+          "cold_start_var": "",
+          "container_id": "f40a5a65",
+          "end": "1796578769.629973",
+          "is_cold": true,
+          "request_id": "a104e479-4776-46fc-b65f-9a755beacf45",
+          "result": {
+            "measurement": {
+              "compute_time": 219650.0,
+              "download_size": 2191330,
+              "download_time": 178743.0,
+              "upload_size": 3532,
+              "upload_time": 55434.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.4abf0379.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "a104e479-4776-46fc-b65f-9a755beacf45",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2155741,
+          "client": 2935425,
+          "client_begin": "2026-12-06 14:39:26.577719",
+          "client_end": "2026-12-06 14:39:29.513144",
+          "http_first_byte_return": 2.933264,
+          "http_startup": 0.355201,
+          "initialization": 0
+        }
+      },
+      "a345cb16-4301-4b98-ab00-9caee6fb15a7": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578751.559798",
+          "cold_start_var": "",
+          "container_id": "7452c538",
+          "end": "1796578753.660485",
+          "is_cold": true,
+          "request_id": "a345cb16-4301-4b98-ab00-9caee6fb15a7",
+          "result": {
+            "measurement": {
+              "compute_time": 222151.0,
+              "download_size": 2191330,
+              "download_time": 160391.0,
+              "upload_size": 3532,
+              "upload_time": 51483.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.3d44af1a.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "a345cb16-4301-4b98-ab00-9caee6fb15a7",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2100687,
+          "client": 2834376,
+          "client_begin": "2026-12-06 14:39:10.698481",
+          "client_end": "2026-12-06 14:39:13.532857",
+          "http_first_byte_return": 2.834145,
+          "http_startup": 0.343361,
+          "initialization": 0
+        }
+      },
+      "a385e30c-2ccb-4d05-a1d9-dd6a25b34f06": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578767.418243",
+          "cold_start_var": "",
+          "container_id": "a92858b3",
+          "end": "1796578769.662384",
+          "is_cold": true,
+          "request_id": "a385e30c-2ccb-4d05-a1d9-dd6a25b34f06",
+          "result": {
+            "measurement": {
+              "compute_time": 240130.0,
+              "download_size": 2191330,
+              "download_time": 178702.0,
+              "upload_size": 3532,
+              "upload_time": 61321.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.bf05fc22.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "a385e30c-2ccb-4d05-a1d9-dd6a25b34f06",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2244141,
+          "client": 2957191,
+          "client_begin": "2026-12-06 14:39:26.577972",
+          "client_end": "2026-12-06 14:39:29.535163",
+          "http_first_byte_return": 2.956492,
+          "http_startup": 0.332461,
+          "initialization": 0
+        }
+      },
+      "abd7b5ca-600e-466d-ba02-3c42ff113fad": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578814.667697",
+          "cold_start_var": "",
+          "container_id": "4094c26d",
+          "end": "1796578816.885754",
+          "is_cold": true,
+          "request_id": "abd7b5ca-600e-466d-ba02-3c42ff113fad",
+          "result": {
+            "measurement": {
+              "compute_time": 224398.0,
+              "download_size": 2191330,
+              "download_time": 159873.0,
+              "upload_size": 3532,
+              "upload_time": 56058.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.9808205a.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "abd7b5ca-600e-466d-ba02-3c42ff113fad",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2218057,
+          "client": 2999586,
+          "client_begin": "2026-12-06 14:40:13.761484",
+          "client_end": "2026-12-06 14:40:16.761070",
+          "http_first_byte_return": 2.999327,
+          "http_startup": 0.354231,
+          "initialization": 0
+        }
+      },
+      "acd40224-d71b-43f9-8431-95673e8e0754": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578767.440888",
+          "cold_start_var": "",
+          "container_id": "6cd3ad06",
+          "end": "1796578769.622613",
+          "is_cold": true,
+          "request_id": "acd40224-d71b-43f9-8431-95673e8e0754",
+          "result": {
+            "measurement": {
+              "compute_time": 225197.0,
+              "download_size": 2191330,
+              "download_time": 178421.0,
+              "upload_size": 3532,
+              "upload_time": 53624.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.23f8ff6c.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "acd40224-d71b-43f9-8431-95673e8e0754",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2181725,
+          "client": 2917586,
+          "client_begin": "2026-12-06 14:39:26.579204",
+          "client_end": "2026-12-06 14:39:29.496790",
+          "http_first_byte_return": 2.917341,
+          "http_startup": 0.338277,
+          "initialization": 0
+        }
+      },
+      "b0615624-e144-4885-a4a4-c3ec6b04b120": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578830.322460",
+          "cold_start_var": "",
+          "container_id": "a62a489f",
+          "end": "1796578832.503952",
+          "is_cold": true,
+          "request_id": "b0615624-e144-4885-a4a4-c3ec6b04b120",
+          "result": {
+            "measurement": {
+              "compute_time": 224112.0,
+              "download_size": 2191330,
+              "download_time": 178409.0,
+              "upload_size": 3532,
+              "upload_time": 53958.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.fac76c70.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "b0615624-e144-4885-a4a4-c3ec6b04b120",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2181492,
+          "client": 2926989,
+          "client_begin": "2026-12-06 14:40:29.447500",
+          "client_end": "2026-12-06 14:40:32.374489",
+          "http_first_byte_return": 2.926725,
+          "http_startup": 0.347489,
+          "initialization": 0
+        }
+      },
+      "b40138a2-5dfe-42bd-a19b-cc966dbd1bd1": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578783.451558",
+          "cold_start_var": "",
+          "container_id": "89074292",
+          "end": "1796578785.611453",
+          "is_cold": true,
+          "request_id": "b40138a2-5dfe-42bd-a19b-cc966dbd1bd1",
+          "result": {
+            "measurement": {
+              "compute_time": 223049.0,
+              "download_size": 2191330,
+              "download_time": 177063.0,
+              "upload_size": 3532,
+              "upload_time": 53135.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.c8c562eb.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "b40138a2-5dfe-42bd-a19b-cc966dbd1bd1",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2159895,
+          "client": 2898036,
+          "client_begin": "2026-12-06 14:39:42.585797",
+          "client_end": "2026-12-06 14:39:45.483833",
+          "http_first_byte_return": 2.897722,
+          "http_startup": 0.333419,
+          "initialization": 0
+        }
+      },
+      "b4f2df78-0ac3-4042-8555-f031a855d585": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578751.611027",
+          "cold_start_var": "",
+          "container_id": "e8a52dd7",
+          "end": "1796578754.126467",
+          "is_cold": true,
+          "request_id": "b4f2df78-0ac3-4042-8555-f031a855d585",
+          "result": {
+            "measurement": {
+              "compute_time": 240674.0,
+              "download_size": 2191330,
+              "download_time": 175453.0,
+              "upload_size": 3532,
+              "upload_time": 40010.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.7f10ae95.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "b4f2df78-0ac3-4042-8555-f031a855d585",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2515440,
+          "client": 3300747,
+          "client_begin": "2026-12-06 14:39:10.699159",
+          "client_end": "2026-12-06 14:39:13.999906",
+          "http_first_byte_return": 3.300539,
+          "http_startup": 0.351163,
+          "initialization": 0
+        }
+      },
+      "b50f42bf-3d60-4949-81d5-56339f0a9c2f": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578799.058553",
+          "cold_start_var": "",
+          "container_id": "a475bfe7",
+          "end": "1796578801.233102",
+          "is_cold": true,
+          "request_id": "b50f42bf-3d60-4949-81d5-56339f0a9c2f",
+          "result": {
+            "measurement": {
+              "compute_time": 225670.0,
+              "download_size": 2191330,
+              "download_time": 158381.0,
+              "upload_size": 3532,
+              "upload_time": 55405.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.f49c552b.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "b50f42bf-3d60-4949-81d5-56339f0a9c2f",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2174549,
+          "client": 2907989,
+          "client_begin": "2026-12-06 14:39:58.200412",
+          "client_end": "2026-12-06 14:40:01.108401",
+          "http_first_byte_return": 2.907798,
+          "http_startup": 0.33625,
+          "initialization": 0
+        }
+      },
+      "b7fd51a4-b1cb-41ad-ad3d-6186099ef60c": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578799.093780",
+          "cold_start_var": "",
+          "container_id": "7a9c1132",
+          "end": "1796578801.298388",
+          "is_cold": true,
+          "request_id": "b7fd51a4-b1cb-41ad-ad3d-6186099ef60c",
+          "result": {
+            "measurement": {
+              "compute_time": 225180.0,
+              "download_size": 2191330,
+              "download_time": 178520.0,
+              "upload_size": 3532,
+              "upload_time": 60832.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.6336b351.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "b7fd51a4-b1cb-41ad-ad3d-6186099ef60c",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2204608,
+          "client": 2981402,
+          "client_begin": "2026-12-06 14:39:58.201012",
+          "client_end": "2026-12-06 14:40:01.182414",
+          "http_first_byte_return": 2.97969,
+          "http_startup": 0.366547,
+          "initialization": 0
+        }
+      },
+      "b9dcdddd-05bc-4626-8a34-70bd607e7c73": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578830.338658",
+          "cold_start_var": "",
+          "container_id": "def7bf73",
+          "end": "1796578832.568805",
+          "is_cold": true,
+          "request_id": "b9dcdddd-05bc-4626-8a34-70bd607e7c73",
+          "result": {
+            "measurement": {
+              "compute_time": 243784.0,
+              "download_size": 2191330,
+              "download_time": 178252.0,
+              "upload_size": 3532,
+              "upload_time": 54789.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.cabe5a03.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "b9dcdddd-05bc-4626-8a34-70bd607e7c73",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2230147,
+          "client": 2995146,
+          "client_begin": "2026-12-06 14:40:29.449244",
+          "client_end": "2026-12-06 14:40:32.444390",
+          "http_first_byte_return": 2.99495,
+          "http_startup": 0.344714,
+          "initialization": 0
+        }
+      },
+      "be0d7ba9-9eb9-44e6-b666-8f36dde58305": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578783.463035",
+          "cold_start_var": "",
+          "container_id": "38bbff5c",
+          "end": "1796578785.641159",
+          "is_cold": true,
+          "request_id": "be0d7ba9-9eb9-44e6-b666-8f36dde58305",
+          "result": {
+            "measurement": {
+              "compute_time": 220350.0,
+              "download_size": 2191330,
+              "download_time": 178509.0,
+              "upload_size": 3532,
+              "upload_time": 57843.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.c39da62c.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "be0d7ba9-9eb9-44e6-b666-8f36dde58305",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2178124,
+          "client": 2926009,
+          "client_begin": "2026-12-06 14:39:42.587903",
+          "client_end": "2026-12-06 14:39:45.513912",
+          "http_first_byte_return": 2.925714,
+          "http_startup": 0.341128,
+          "initialization": 0
+        }
+      },
+      "cce93b37-f63e-405a-9a01-cad9291c345f": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578783.471889",
+          "cold_start_var": "",
+          "container_id": "03016023",
+          "end": "1796578785.758902",
+          "is_cold": true,
+          "request_id": "cce93b37-f63e-405a-9a01-cad9291c345f",
+          "result": {
+            "measurement": {
+              "compute_time": 239839.0,
+              "download_size": 2191330,
+              "download_time": 178912.0,
+              "upload_size": 3532,
+              "upload_time": 60438.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.7274ee74.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "cce93b37-f63e-405a-9a01-cad9291c345f",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2287013,
+          "client": 3048172,
+          "client_begin": "2026-12-06 14:39:42.585482",
+          "client_end": "2026-12-06 14:39:45.633654",
+          "http_first_byte_return": 3.04782,
+          "http_startup": 0.351572,
+          "initialization": 0
+        }
+      },
+      "cd378de9-e24f-4e79-852d-0ab951dae560": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578814.632612",
+          "cold_start_var": "",
+          "container_id": "e4f6ed10",
+          "end": "1796578816.738006",
+          "is_cold": true,
+          "request_id": "cd378de9-e24f-4e79-852d-0ab951dae560",
+          "result": {
+            "measurement": {
+              "compute_time": 219927.0,
+              "download_size": 2191330,
+              "download_time": 158987.0,
+              "upload_size": 3532,
+              "upload_time": 55358.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.f9303500.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "cd378de9-e24f-4e79-852d-0ab951dae560",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2105394,
+          "client": 2845742,
+          "client_begin": "2026-12-06 14:40:13.763390",
+          "client_end": "2026-12-06 14:40:16.609132",
+          "http_first_byte_return": 2.845255,
+          "http_startup": 0.338557,
+          "initialization": 0
+        }
+      },
+      "cfa447c9-0cb9-435f-8757-46a9f59d03e9": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578799.068638",
+          "cold_start_var": "",
+          "container_id": "25f372d8",
+          "end": "1796578801.182914",
+          "is_cold": true,
+          "request_id": "cfa447c9-0cb9-435f-8757-46a9f59d03e9",
+          "result": {
+            "measurement": {
+              "compute_time": 238795.0,
+              "download_size": 2191330,
+              "download_time": 162516.0,
+              "upload_size": 3532,
+              "upload_time": 47311.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.59109ae0.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "cfa447c9-0cb9-435f-8757-46a9f59d03e9",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2114276,
+          "client": 2859785,
+          "client_begin": "2026-12-06 14:39:58.200070",
+          "client_end": "2026-12-06 14:40:01.059855",
+          "http_first_byte_return": 2.859527,
+          "http_startup": 0.33647,
+          "initialization": 0
+        }
+      },
+      "d08b82b7-70f4-409e-a099-7bcd71066be8": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578751.672831",
+          "cold_start_var": "",
+          "container_id": "0969663b",
+          "end": "1796578753.805257",
+          "is_cold": true,
+          "request_id": "d08b82b7-70f4-409e-a099-7bcd71066be8",
+          "result": {
+            "measurement": {
+              "compute_time": 219997.0,
+              "download_size": 2191330,
+              "download_time": 176757.0,
+              "upload_size": 3532,
+              "upload_time": 57108.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.3c5b038c.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "d08b82b7-70f4-409e-a099-7bcd71066be8",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2132426,
+          "client": 2977723,
+          "client_begin": "2026-12-06 14:39:10.698922",
+          "client_end": "2026-12-06 14:39:13.676645",
+          "http_first_byte_return": 2.976893,
+          "http_startup": 0.343946,
+          "initialization": 0
+        }
+      },
+      "d7756d4b-65c0-4db8-b308-144dec8a8f16": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578751.567746",
+          "cold_start_var": "",
+          "container_id": "17b220b4",
+          "end": "1796578753.614195",
+          "is_cold": true,
+          "request_id": "d7756d4b-65c0-4db8-b308-144dec8a8f16",
+          "result": {
+            "measurement": {
+              "compute_time": 222706.0,
+              "download_size": 2191330,
+              "download_time": 178574.0,
+              "upload_size": 3532,
+              "upload_time": 52694.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.d0aa27c8.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "d7756d4b-65c0-4db8-b308-144dec8a8f16",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2046449,
+          "client": 2788032,
+          "client_begin": "2026-12-06 14:39:10.698640",
+          "client_end": "2026-12-06 14:39:13.486672",
+          "http_first_byte_return": 2.787849,
+          "http_startup": 0.340889,
+          "initialization": 0
+        }
+      },
+      "dc37fb23-8c04-4c0d-b4d0-b933e54e6c60": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578767.469879",
+          "cold_start_var": "",
+          "container_id": "81c3ae5c",
+          "end": "1796578769.581305",
+          "is_cold": true,
+          "request_id": "dc37fb23-8c04-4c0d-b4d0-b933e54e6c60",
+          "result": {
+            "measurement": {
+              "compute_time": 223007.0,
+              "download_size": 2191330,
+              "download_time": 181173.0,
+              "upload_size": 3532,
+              "upload_time": 55635.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.aad886c1.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "dc37fb23-8c04-4c0d-b4d0-b933e54e6c60",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2111426,
+          "client": 2885274,
+          "client_begin": "2026-12-06 14:39:26.578144",
+          "client_end": "2026-12-06 14:39:29.463418",
+          "http_first_byte_return": 2.885056,
+          "http_startup": 0.354816,
+          "initialization": 0
+        }
+      },
+      "e16e11f0-419a-4e90-9929-65f136bd4aca": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578799.043346",
+          "cold_start_var": "",
+          "container_id": "a74345e7",
+          "end": "1796578801.099471",
+          "is_cold": true,
+          "request_id": "e16e11f0-419a-4e90-9929-65f136bd4aca",
+          "result": {
+            "measurement": {
+              "compute_time": 223725.0,
+              "download_size": 2191330,
+              "download_time": 160799.0,
+              "upload_size": 3532,
+              "upload_time": 67865.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.60e51b4a.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "e16e11f0-419a-4e90-9929-65f136bd4aca",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2056125,
+          "client": 2781324,
+          "client_begin": "2026-12-06 14:39:58.200253",
+          "client_end": "2026-12-06 14:40:00.981577",
+          "http_first_byte_return": 2.780489,
+          "http_startup": 0.330104,
+          "initialization": 0
+        }
+      },
+      "e557b62f-194f-4aa7-b863-e296e8be79cf": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578767.436863",
+          "cold_start_var": "",
+          "container_id": "b1bbceb3",
+          "end": "1796578769.577406",
+          "is_cold": true,
+          "request_id": "e557b62f-194f-4aa7-b863-e296e8be79cf",
+          "result": {
+            "measurement": {
+              "compute_time": 222258.0,
+              "download_size": 2191330,
+              "download_time": 179952.0,
+              "upload_size": 3532,
+              "upload_time": 55752.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.bd94a3df.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "e557b62f-194f-4aa7-b863-e296e8be79cf",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2140543,
+          "client": 2869970,
+          "client_begin": "2026-12-06 14:39:26.577535",
+          "client_end": "2026-12-06 14:39:29.447505",
+          "http_first_byte_return": 2.869753,
+          "http_startup": 0.323799,
+          "initialization": 0
+        }
+      },
+      "e6634cc2-9c51-4a7e-a8e6-a09646970619": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578830.332657",
+          "cold_start_var": "",
+          "container_id": "afaf7b4d",
+          "end": "1796578832.383145",
+          "is_cold": true,
+          "request_id": "e6634cc2-9c51-4a7e-a8e6-a09646970619",
+          "result": {
+            "measurement": {
+              "compute_time": 223312.0,
+              "download_size": 2191330,
+              "download_time": 159358.0,
+              "upload_size": 3532,
+              "upload_time": 56537.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.553f5fbb.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "e6634cc2-9c51-4a7e-a8e6-a09646970619",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2050488,
+          "client": 2825148,
+          "client_begin": "2026-12-06 14:40:29.447073",
+          "client_end": "2026-12-06 14:40:32.272221",
+          "http_first_byte_return": 2.824788,
+          "http_startup": 0.368386,
+          "initialization": 0
+        }
+      },
+      "eb3d81a5-c28e-4145-a9b4-38d227bf6779": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578814.665122",
+          "cold_start_var": "",
+          "container_id": "7551395f",
+          "end": "1796578816.779583",
+          "is_cold": true,
+          "request_id": "eb3d81a5-c28e-4145-a9b4-38d227bf6779",
+          "result": {
+            "measurement": {
+              "compute_time": 206278.0,
+              "download_size": 2191330,
+              "download_time": 158518.0,
+              "upload_size": 3532,
+              "upload_time": 68345.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.0343b492.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "eb3d81a5-c28e-4145-a9b4-38d227bf6779",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2114461,
+          "client": 2885085,
+          "client_begin": "2026-12-06 14:40:13.763206",
+          "client_end": "2026-12-06 14:40:16.648291",
+          "http_first_byte_return": 2.884902,
+          "http_startup": 0.34667,
+          "initialization": 0
+        }
+      },
+      "f33f9b0c-6ea5-4ad9-934b-6382250a39c1": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578814.636138",
+          "cold_start_var": "",
+          "container_id": "5aef30a2",
+          "end": "1796578816.733263",
+          "is_cold": true,
+          "request_id": "f33f9b0c-6ea5-4ad9-934b-6382250a39c1",
+          "result": {
+            "measurement": {
+              "compute_time": 205799.0,
+              "download_size": 2191330,
+              "download_time": 159327.0,
+              "upload_size": 3532,
+              "upload_time": 67302.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.42efbfb8.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "f33f9b0c-6ea5-4ad9-934b-6382250a39c1",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2097125,
+          "client": 2845861,
+          "client_begin": "2026-12-06 14:40:13.763010",
+          "client_end": "2026-12-06 14:40:16.608871",
+          "http_first_byte_return": 2.84561,
+          "http_startup": 0.352504,
+          "initialization": 0
+        }
+      },
+      "f7c091a5-50bb-415a-acac-916b106c4fb5": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578830.313968",
+          "cold_start_var": "",
+          "container_id": "de7f0b60",
+          "end": "1796578832.395043",
+          "is_cold": true,
+          "request_id": "f7c091a5-50bb-415a-acac-916b106c4fb5",
+          "result": {
+            "measurement": {
+              "compute_time": 218238.0,
+              "download_size": 2191330,
+              "download_time": 158721.0,
+              "upload_size": 3532,
+              "upload_time": 53163.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.5cf4b0cd.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "f7c091a5-50bb-415a-acac-916b106c4fb5",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2081075,
+          "client": 2821300,
+          "client_begin": "2026-12-06 14:40:29.448718",
+          "client_end": "2026-12-06 14:40:32.270018",
+          "http_first_byte_return": 2.820442,
+          "http_startup": 0.343239,
+          "initialization": 0
+        }
+      },
+      "f91b8745-e116-4274-9234-74a51dfe63f1": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578783.465061",
+          "cold_start_var": "",
+          "container_id": "4dd04204",
+          "end": "1796578785.689162",
+          "is_cold": true,
+          "request_id": "f91b8745-e116-4274-9234-74a51dfe63f1",
+          "result": {
+            "measurement": {
+              "compute_time": 239424.0,
+              "download_size": 2191330,
+              "download_time": 176699.0,
+              "upload_size": 3532,
+              "upload_time": 77589.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.b90aa419.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "f91b8745-e116-4274-9234-74a51dfe63f1",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2224101,
+          "client": 2976058,
+          "client_begin": "2026-12-06 14:39:42.584816",
+          "client_end": "2026-12-06 14:39:45.560874",
+          "http_first_byte_return": 2.974599,
+          "http_startup": 0.348486,
+          "initialization": 0
+        }
+      },
+      "f9b7b172-790a-40c7-8e0d-b2e5390ac500": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578767.450461",
+          "cold_start_var": "",
+          "container_id": "79f685e3",
+          "end": "1796578769.667136",
+          "is_cold": true,
+          "request_id": "f9b7b172-790a-40c7-8e0d-b2e5390ac500",
+          "result": {
+            "measurement": {
+              "compute_time": 224088.0,
+              "download_size": 2191330,
+              "download_time": 178509.0,
+              "upload_size": 3532,
+              "upload_time": 52218.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.51c3528a.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "f9b7b172-790a-40c7-8e0d-b2e5390ac500",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2216675,
+          "client": 2959287,
+          "client_begin": "2026-12-06 14:39:26.578898",
+          "client_end": "2026-12-06 14:39:29.538185",
+          "http_first_byte_return": 2.958111,
+          "http_startup": 0.337809,
+          "initialization": 0
+        }
+      },
+      "fac5d613-ac40-49fc-8f05-55dcdbb235e7": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796578751.571908",
+          "cold_start_var": "",
+          "container_id": "7f20b30a",
+          "end": "1796578753.679803",
+          "is_cold": true,
+          "request_id": "fac5d613-ac40-49fc-8f05-55dcdbb235e7",
+          "result": {
+            "measurement": {
+              "compute_time": 223959.0,
+              "download_size": 2191330,
+              "download_time": 174896.0,
+              "upload_size": 3532,
+              "upload_time": 53299.0
+            },
+            "result": {
+              "bucket": "sebs-benchmarks-c4dbd6f8",
+              "key": "210.thumbnailer-0-output/6_astronomy-desktop-wallpaper-evening-1624438.cb7b6afc.jpg"
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "fac5d613-ac40-49fc-8f05-55dcdbb235e7",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 2107895,
+          "client": 2854758,
+          "client_begin": "2026-12-06 14:39:10.699291",
+          "client_end": "2026-12-06 14:39:13.554049",
+          "http_first_byte_return": 2.854535,
+          "http_startup": 0.342568,
+          "initialization": 0
+        }
+      }
+    }
+  },
+  "_metrics": {},
+  "begin_time": 1796578727.392175,
+  "config": {
+    "deployment": {
+      "credentials": {
+        "account_id": "000000000000"
+      },
+      "name": "aws",
+      "region": "us-east-1",
+      "resources": {
+        "benchmarks": "sebs-benchmarks-c4dbd6f8",
+        "container_repository": null,
+        "docker": {
+          "registry": null,
+          "username": null
+        },
+        "function-url-auth-type": "NONE",
+        "function-urls": {
+          "sebs_c4dbd6f8_110_python_3_10_x64": {
+            "auth_type": "NONE",
+            "function_name": "sebs_c4dbd6f8_110_python_3_10_x64",
+            "url": "https://REMOVIDO.lambda-url.us-east-1.on.aws/"
+          },
+          "sebs_c4dbd6f8_210_python_3_10_x64": {
+            "auth_type": "NONE",
+            "function_name": "sebs_c4dbd6f8_210_python_3_10_x64",
+            "url": "https://REMOVIDO.lambda-url.us-east-1.on.aws/"
+          },
+          "sebs_c4dbd6f8_501_python_3_10_x64": {
+            "auth_type": "NONE",
+            "function_name": "sebs_c4dbd6f8_501_python_3_10_x64",
+            "url": "https://REMOVIDO.lambda-url.us-east-1.on.aws/"
+          }
+        },
+        "http-apis": {},
+        "lambda-role": "arn:aws:iam::000000000000:role/sebs-lambda-role",
+        "resources_id": "c4dbd6f8",
+        "use-function-url": true
+      }
+    },
+    "experiments": {
+      "architecture": "x64",
+      "download_results": false,
+      "experiments": {
+        "perf-cost": {
+          "benchmark": "210.thumbnailer",
+          "concurrent-invocations": 10,
+          "experiments": [
+            "cold",
+            "warm"
+          ],
+          "input-size": "small",
+          "memory-sizes": [
+            512,
+            1024
+          ],
+          "repetitions": 55
+        }
+      },
+      "flags": {},
+      "runtime": {
+        "language": "python",
+        "language-variant": "default",
+        "version": "3.10"
+      },
+      "system_variant": "package",
+      "update_code": false,
+      "update_storage": false
+    }
+  },
+  "end_time": 1796578837.505771,
+  "result_bucket": null,
+  "statistics": {
+    "cold_count": 60,
+    "failures": [],
+    "failures_count": 0,
+    "incorrect": [],
+    "incorrect_count": 0,
+    "samples_generated": 60
+  }
+}

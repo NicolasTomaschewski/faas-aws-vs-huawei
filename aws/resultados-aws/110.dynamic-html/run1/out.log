@@ -1,0 +1,24 @@
+12:39:03,689 INFO SeBS-00be: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run1
+12:39:04,803 INFO AWS.Resources-7d6c: Using cached resources for AWS
+12:39:04,804 INFO AWS.Config-48d0: Using cached config for AWS
+12:39:04,867 INFO AWS-0a63: Using existing resource name: c4dbd6f8.
+12:39:04,889 INFO Experiment.PerfCost-4433: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run1/perf-cost/warm_results_1024.json
+12:39:05,610 INFO AWS.Resources-ccc0: Using cached resources for AWS
+12:39:05,610 INFO AWS.Config-8625: Using cached config for AWS
+12:39:06,381 INFO AWS-0a63: Waiting for AWS query to complete ...
+12:39:07,772 INFO AWS-0a63: Received 66 entries, found results for 56 out of 60 invocations
+12:39:07,779 INFO Experiment.PerfCost-4433: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run1/perf-cost/cold_results_1024.json
+12:39:08,497 INFO AWS.Resources-d73e: Using cached resources for AWS
+12:39:08,497 INFO AWS.Config-0082: Using cached config for AWS
+12:39:08,725 INFO AWS-0a63: Waiting for AWS query to complete ...
+12:39:10,91 INFO AWS-0a63: Received 69 entries, found results for 59 out of 60 invocations
+12:39:10,95 INFO Experiment.PerfCost-4433: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run1/perf-cost/warm_results_512.json
+12:39:10,815 INFO AWS.Resources-eb98: Using cached resources for AWS
+12:39:10,815 INFO AWS.Config-b4e9: Using cached config for AWS
+12:39:11,34 INFO AWS-0a63: Waiting for AWS query to complete ...
+12:39:12,400 INFO AWS-0a63: Received 70 entries, found results for 60 out of 60 invocations
+12:39:12,407 INFO Experiment.PerfCost-4433: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run1/perf-cost/cold_results_512.json
+12:39:13,95 INFO AWS.Resources-ebcc: Using cached resources for AWS
+12:39:13,100 INFO AWS.Config-9b8c: Using cached config for AWS
+12:39:13,313 INFO AWS-0a63: Waiting for AWS query to complete ...
+12:39:14,696 INFO AWS-0a63: Received 70 entries, found results for 60 out of 60 invocations

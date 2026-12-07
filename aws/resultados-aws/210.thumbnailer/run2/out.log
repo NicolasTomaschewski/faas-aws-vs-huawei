@@ -1,0 +1,24 @@
+13:22:57,901 INFO SeBS-7db4: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run2
+13:22:58,937 INFO AWS.Resources-70c1: Using cached resources for AWS
+13:22:58,937 INFO AWS.Config-a6b7: Using cached config for AWS
+13:22:58,995 INFO AWS-d325: Using existing resource name: c4dbd6f8.
+13:22:59,24 INFO Experiment.PerfCost-c2f3: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run2/perf-cost/warm_results_1024.json
+13:22:59,725 INFO AWS.Resources-b4b7: Using cached resources for AWS
+13:22:59,726 INFO AWS.Config-5e2a: Using cached config for AWS
+13:23:00,493 INFO AWS-d325: Waiting for AWS query to complete ...
+13:23:01,946 INFO AWS-d325: Received 61 entries, found results for 51 out of 60 invocations
+13:23:01,957 INFO Experiment.PerfCost-c2f3: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run2/perf-cost/cold_results_1024.json
+13:23:02,688 INFO AWS.Resources-d3cf: Using cached resources for AWS
+13:23:02,688 INFO AWS.Config-6b96: Using cached config for AWS
+13:23:02,909 INFO AWS-d325: Waiting for AWS query to complete ...
+13:23:04,294 INFO AWS-d325: Received 70 entries, found results for 60 out of 60 invocations
+13:23:04,304 INFO Experiment.PerfCost-c2f3: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run2/perf-cost/warm_results_512.json
+13:23:04,983 INFO AWS.Resources-5f86: Using cached resources for AWS
+13:23:04,983 INFO AWS.Config-5014: Using cached config for AWS
+13:23:05,259 INFO AWS-d325: Waiting for AWS query to complete ...
+13:23:06,651 INFO AWS-d325: Received 70 entries, found results for 60 out of 60 invocations
+13:23:06,661 INFO Experiment.PerfCost-c2f3: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run2/perf-cost/cold_results_512.json
+13:23:07,362 INFO AWS.Resources-f455: Using cached resources for AWS
+13:23:07,365 INFO AWS.Config-0719: Using cached config for AWS
+13:23:07,596 INFO AWS-d325: Waiting for AWS query to complete ...
+13:23:08,978 INFO AWS-d325: Received 70 entries, found results for 60 out of 60 invocations

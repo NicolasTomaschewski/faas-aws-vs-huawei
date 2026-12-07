@@ -1,0 +1,2593 @@
+{
+  "_invocations": {
+    "sebs_c4dbd6f8_501_python_3_10_x64": {
+      "039feb4c-85fd-42e6-964e-b69044fa410b": {
+        "billing": {
+          "_billed_time": 423,
+          "_gb_seconds": 0.423,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574889.338072",
+          "cold_start_var": "",
+          "container_id": "b0ed2070",
+          "end": "1796574889.654563",
+          "is_cold": true,
+          "request_id": "039feb4c-85fd-42e6-964e-b69044fa410b",
+          "result": {
+            "measurement": {
+              "compute_time": 80551.0,
+              "graph_generating_time": 60824.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 331060,
+          "initialization": 90970,
+          "waiting": 0
+        },
+        "request_id": "039feb4c-85fd-42e6-964e-b69044fa410b",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 316491,
+          "client": 1055333,
+          "client_begin": "2026-12-06 13:34:48.340398",
+          "client_end": "2026-12-06 13:34:49.395731",
+          "http_first_byte_return": 1.054759,
+          "http_startup": 0.345782,
+          "initialization": 0
+        }
+      },
+      "077d1f64-cd2b-4be6-b813-645b635839bc": {
+        "billing": {
+          "_billed_time": 415,
+          "_gb_seconds": 0.415,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574889.414958",
+          "cold_start_var": "",
+          "container_id": "afd674d3",
+          "end": "1796574889.725757",
+          "is_cold": true,
+          "request_id": "077d1f64-cd2b-4be6-b813-645b635839bc",
+          "result": {
+            "measurement": {
+              "compute_time": 80627.0,
+              "graph_generating_time": 60637.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 328750,
+          "initialization": 86090,
+          "waiting": 0
+        },
+        "request_id": "077d1f64-cd2b-4be6-b813-645b635839bc",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 310799,
+          "client": 1124798,
+          "client_begin": "2026-12-06 13:34:48.341243",
+          "client_end": "2026-12-06 13:34:49.466041",
+          "http_first_byte_return": 1.124537,
+          "http_startup": 0.358587,
+          "initialization": 0
+        }
+      },
+      "07d86295-5926-4724-a123-546ddbeb7828": {
+        "billing": {
+          "_billed_time": 431,
+          "_gb_seconds": 0.431,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574862.051284",
+          "cold_start_var": "",
+          "container_id": "2c4f4614",
+          "end": "1796574862.372292",
+          "is_cold": true,
+          "request_id": "07d86295-5926-4724-a123-546ddbeb7828",
+          "result": {
+            "measurement": {
+              "compute_time": 80627.0,
+              "graph_generating_time": 59889.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 338330,
+          "initialization": 91890,
+          "waiting": 0
+        },
+        "request_id": "07d86295-5926-4724-a123-546ddbeb7828",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 321008,
+          "client": 1235469,
+          "client_begin": "2026-12-06 13:34:20.867531",
+          "client_end": "2026-12-06 13:34:22.103000",
+          "http_first_byte_return": 1.235265,
+          "http_startup": 0.376582,
+          "initialization": 0
+        }
+      },
+      "096e722a-49dd-47f0-b20b-8abcfb32a47b": {
+        "billing": {
+          "_billed_time": 408,
+          "_gb_seconds": 0.408,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574889.339001",
+          "cold_start_var": "",
+          "container_id": "54f7da9c",
+          "end": "1796574889.660963",
+          "is_cold": true,
+          "request_id": "096e722a-49dd-47f0-b20b-8abcfb32a47b",
+          "result": {
+            "measurement": {
+              "compute_time": 95677.0,
+              "graph_generating_time": 59548.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 324310,
+          "initialization": 83160,
+          "waiting": 0
+        },
+        "request_id": "096e722a-49dd-47f0-b20b-8abcfb32a47b",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 321962,
+          "client": 1054917,
+          "client_begin": "2026-12-06 13:34:48.338415",
+          "client_end": "2026-12-06 13:34:49.393332",
+          "http_first_byte_return": 1.054574,
+          "http_startup": 0.352498,
+          "initialization": 0
+        }
+      },
+      "0c43db7d-2312-4345-8d38-2e46cc8ce931": {
+        "billing": {
+          "_billed_time": 457,
+          "_gb_seconds": 0.457,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574930.463803",
+          "cold_start_var": "",
+          "container_id": "b6bba993",
+          "end": "1796574930.788552",
+          "is_cold": true,
+          "request_id": "0c43db7d-2312-4345-8d38-2e46cc8ce931",
+          "result": {
+            "measurement": {
+              "compute_time": 92698.0,
+              "graph_generating_time": 60217.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 326950,
+          "initialization": 129070,
+          "waiting": 0
+        },
+        "request_id": "0c43db7d-2312-4345-8d38-2e46cc8ce931",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 324749,
+          "client": 1090151,
+          "client_begin": "2026-12-06 13:35:29.431243",
+          "client_end": "2026-12-06 13:35:30.521394",
+          "http_first_byte_return": 1.089893,
+          "http_startup": 0.346426,
+          "initialization": 0
+        }
+      },
+      "0c7a831d-a919-4d68-917a-df8a37f01e65": {
+        "billing": {
+          "_billed_time": 414,
+          "_gb_seconds": 0.414,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574875.607636",
+          "cold_start_var": "",
+          "container_id": "495af526",
+          "end": "1796574875.918809",
+          "is_cold": true,
+          "request_id": "0c7a831d-a919-4d68-917a-df8a37f01e65",
+          "result": {
+            "measurement": {
+              "compute_time": 79647.0,
+              "graph_generating_time": 60594.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 326180,
+          "initialization": 87640,
+          "waiting": 0
+        },
+        "request_id": "0c7a831d-a919-4d68-917a-df8a37f01e65",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 311173,
+          "client": 1023381,
+          "client_begin": "2026-12-06 13:34:34.637473",
+          "client_end": "2026-12-06 13:34:35.660854",
+          "http_first_byte_return": 1.023211,
+          "http_startup": 0.325556,
+          "initialization": 0
+        }
+      },
+      "114f2dda-bada-4810-b690-c8b30c173b30": {
+        "billing": {
+          "_billed_time": 408,
+          "_gb_seconds": 0.408,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574861.879744",
+          "cold_start_var": "",
+          "container_id": "349dd1d7",
+          "end": "1796574862.201283",
+          "is_cold": true,
+          "request_id": "114f2dda-bada-4810-b690-c8b30c173b30",
+          "result": {
+            "measurement": {
+              "compute_time": 77523.0,
+              "graph_generating_time": 60171.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 323940,
+          "initialization": 83780,
+          "waiting": 0
+        },
+        "request_id": "114f2dda-bada-4810-b690-c8b30c173b30",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 321539,
+          "client": 1059906,
+          "client_begin": "2026-12-06 13:34:20.867940",
+          "client_end": "2026-12-06 13:34:21.927846",
+          "http_first_byte_return": 1.059492,
+          "http_startup": 0.374947,
+          "initialization": 0
+        }
+      },
+      "116cf690-db2b-4ae5-9b82-548f770ce52d": {
+        "billing": {
+          "_billed_time": 449,
+          "_gb_seconds": 0.449,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574889.312191",
+          "cold_start_var": "",
+          "container_id": "a8a97f3f",
+          "end": "1796574889.667093",
+          "is_cold": true,
+          "request_id": "116cf690-db2b-4ae5-9b82-548f770ce52d",
+          "result": {
+            "measurement": {
+              "compute_time": 94985.0,
+              "graph_generating_time": 64636.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 374690,
+          "initialization": 74050,
+          "waiting": 0
+        },
+        "request_id": "116cf690-db2b-4ae5-9b82-548f770ce52d",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 354902,
+          "client": 1078191,
+          "client_begin": "2026-12-06 13:34:48.339913",
+          "client_end": "2026-12-06 13:34:49.418104",
+          "http_first_byte_return": 1.077759,
+          "http_startup": 0.348623,
+          "initialization": 0
+        }
+      },
+      "11b83289-3f72-4f92-902c-f4930826d671": {
+        "billing": {
+          "_billed_time": 443,
+          "_gb_seconds": 0.443,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574889.342355",
+          "cold_start_var": "",
+          "container_id": "3ed1a38d",
+          "end": "1796574889.670428",
+          "is_cold": true,
+          "request_id": "11b83289-3f72-4f92-902c-f4930826d671",
+          "result": {
+            "measurement": {
+              "compute_time": 81054.0,
+              "graph_generating_time": 68316.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 347360,
+          "initialization": 95130,
+          "waiting": 0
+        },
+        "request_id": "11b83289-3f72-4f92-902c-f4930826d671",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 328073,
+          "client": 1066490,
+          "client_begin": "2026-12-06 13:34:48.339623",
+          "client_end": "2026-12-06 13:34:49.406113",
+          "http_first_byte_return": 1.066207,
+          "http_startup": 0.344723,
+          "initialization": 0
+        }
+      },
+      "1a900ef2-4b51-45d2-9f49-5f761a5f0e29": {
+        "billing": {
+          "_billed_time": 418,
+          "_gb_seconds": 0.418,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574903.058436",
+          "cold_start_var": "",
+          "container_id": "fd04a6ae",
+          "end": "1796574903.380114",
+          "is_cold": true,
+          "request_id": "1a900ef2-4b51-45d2-9f49-5f761a5f0e29",
+          "result": {
+            "measurement": {
+              "compute_time": 80480.0,
+              "graph_generating_time": 67453.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 324190,
+          "initialization": 92970,
+          "waiting": 0
+        },
+        "request_id": "1a900ef2-4b51-45d2-9f49-5f761a5f0e29",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 321678,
+          "client": 1071772,
+          "client_begin": "2026-12-06 13:35:02.049180",
+          "client_end": "2026-12-06 13:35:03.120952",
+          "http_first_byte_return": 1.071447,
+          "http_startup": 0.363614,
+          "initialization": 0
+        }
+      },
+      "1b1c72ce-0aec-475c-8163-df8829063839": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796574861.925631",
+          "cold_start_var": "",
+          "container_id": "d6f3558e",
+          "end": "1796574862.224958",
+          "is_cold": true,
+          "request_id": "1b1c72ce-0aec-475c-8163-df8829063839",
+          "result": {
+            "measurement": {
+              "compute_time": 78125.0,
+              "graph_generating_time": 59722.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "1b1c72ce-0aec-475c-8163-df8829063839",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 299327,
+          "client": 1100670,
+          "client_begin": "2026-12-06 13:34:20.866918",
+          "client_end": "2026-12-06 13:34:21.967588",
+          "http_first_byte_return": 1.10044,
+          "http_startup": 0.376682,
+          "initialization": 0
+        }
+      },
+      "1bc04a8c-627d-4e82-b9e1-eed467202123": {
+        "billing": {
+          "_billed_time": 409,
+          "_gb_seconds": 0.409,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574875.607096",
+          "cold_start_var": "",
+          "container_id": "91bee4cd",
+          "end": "1796574875.926630",
+          "is_cold": true,
+          "request_id": "1bc04a8c-627d-4e82-b9e1-eed467202123",
+          "result": {
+            "measurement": {
+              "compute_time": 91170.0,
+              "graph_generating_time": 52139.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 321660,
+          "initialization": 87160,
+          "waiting": 0
+        },
+        "request_id": "1bc04a8c-627d-4e82-b9e1-eed467202123",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 319534,
+          "client": 1019070,
+          "client_begin": "2026-12-06 13:34:34.637249",
+          "client_end": "2026-12-06 13:34:35.656319",
+          "http_first_byte_return": 1.018864,
+          "http_startup": 0.326736,
+          "initialization": 0
+        }
+      },
+      "1f2c4d0b-533a-485f-b0a9-273f1ba186cf": {
+        "billing": {
+          "_billed_time": 457,
+          "_gb_seconds": 0.457,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574903.042986",
+          "cold_start_var": "",
+          "container_id": "0ee30994",
+          "end": "1796574903.422618",
+          "is_cold": true,
+          "request_id": "1f2c4d0b-533a-485f-b0a9-273f1ba186cf",
+          "result": {
+            "measurement": {
+              "compute_time": 98220.0,
+              "graph_generating_time": 71611.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 381880,
+          "initialization": 74750,
+          "waiting": 0
+        },
+        "request_id": "1f2c4d0b-533a-485f-b0a9-273f1ba186cf",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 379632,
+          "client": 1109656,
+          "client_begin": "2026-12-06 13:35:02.046296",
+          "client_end": "2026-12-06 13:35:03.155952",
+          "http_first_byte_return": 1.109211,
+          "http_startup": 0.344549,
+          "initialization": 0
+        }
+      },
+      "1f9ec574-cb42-498f-a954-f5a8bf1fd856": {
+        "billing": {
+          "_billed_time": 426,
+          "_gb_seconds": 0.426,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574916.759866",
+          "cold_start_var": "",
+          "container_id": "e47038ee",
+          "end": "1796574917.077720",
+          "is_cold": true,
+          "request_id": "1f9ec574-cb42-498f-a954-f5a8bf1fd856",
+          "result": {
+            "measurement": {
+              "compute_time": 84005.0,
+              "graph_generating_time": 59761.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 334650,
+          "initialization": 90420,
+          "waiting": 0
+        },
+        "request_id": "1f9ec574-cb42-498f-a954-f5a8bf1fd856",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 317854,
+          "client": 1057741,
+          "client_begin": "2026-12-06 13:35:15.753112",
+          "client_end": "2026-12-06 13:35:16.810853",
+          "http_first_byte_return": 1.057214,
+          "http_startup": 0.3436,
+          "initialization": 0
+        }
+      },
+      "2953f409-4dee-458f-bcd5-e46e85984fac": {
+        "billing": {
+          "_billed_time": 449,
+          "_gb_seconds": 0.449,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574862.093164",
+          "cold_start_var": "",
+          "container_id": "a4c0e842",
+          "end": "1796574862.445028",
+          "is_cold": true,
+          "request_id": "2953f409-4dee-458f-bcd5-e46e85984fac",
+          "result": {
+            "measurement": {
+              "compute_time": 81820.0,
+              "graph_generating_time": 76273.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 371920,
+          "initialization": 76860,
+          "waiting": 0
+        },
+        "request_id": "2953f409-4dee-458f-bcd5-e46e85984fac",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 351864,
+          "client": 1343340,
+          "client_begin": "2026-12-06 13:34:20.867609",
+          "client_end": "2026-12-06 13:34:22.210949",
+          "http_first_byte_return": 1.343017,
+          "http_startup": 0.375351,
+          "initialization": 0
+        }
+      },
+      "2c634b8a-96d4-4131-af2e-cf8505f7c680": {
+        "billing": {
+          "_billed_time": 424,
+          "_gb_seconds": 0.424,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574875.691769",
+          "cold_start_var": "",
+          "container_id": "aa9cc3fd",
+          "end": "1796574876.026676",
+          "is_cold": true,
+          "request_id": "2c634b8a-96d4-4131-af2e-cf8505f7c680",
+          "result": {
+            "measurement": {
+              "compute_time": 81518.0,
+              "graph_generating_time": 74420.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 353930,
+          "initialization": 69950,
+          "waiting": 0
+        },
+        "request_id": "2c634b8a-96d4-4131-af2e-cf8505f7c680",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 334907,
+          "client": 1136189,
+          "client_begin": "2026-12-06 13:34:34.638024",
+          "client_end": "2026-12-06 13:34:35.774213",
+          "http_first_byte_return": 1.135987,
+          "http_startup": 0.338563,
+          "initialization": 0
+        }
+      },
+      "31faface-b770-4b03-816b-add4495d0ea0": {
+        "billing": {
+          "_billed_time": 402,
+          "_gb_seconds": 0.402,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574889.337847",
+          "cold_start_var": "",
+          "container_id": "d4a67c1f",
+          "end": "1796574889.648121",
+          "is_cold": true,
+          "request_id": "31faface-b770-4b03-816b-add4495d0ea0",
+          "result": {
+            "measurement": {
+              "compute_time": 88218.0,
+              "graph_generating_time": 60122.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 312560,
+          "initialization": 89350,
+          "waiting": 0
+        },
+        "request_id": "31faface-b770-4b03-816b-add4495d0ea0",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 310274,
+          "client": 1039998,
+          "client_begin": "2026-12-06 13:34:48.339225",
+          "client_end": "2026-12-06 13:34:49.379223",
+          "http_first_byte_return": 1.039571,
+          "http_startup": 0.349129,
+          "initialization": 0
+        }
+      },
+      "35f305d3-d9da-4111-9db1-76439a673641": {
+        "billing": {
+          "_billed_time": 449,
+          "_gb_seconds": 0.449,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574875.604424",
+          "cold_start_var": "",
+          "container_id": "eb2329eb",
+          "end": "1796574875.958083",
+          "is_cold": true,
+          "request_id": "35f305d3-d9da-4111-9db1-76439a673641",
+          "result": {
+            "measurement": {
+              "compute_time": 80860.0,
+              "graph_generating_time": 76347.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 373730,
+          "initialization": 75190,
+          "waiting": 0
+        },
+        "request_id": "35f305d3-d9da-4111-9db1-76439a673641",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 353659,
+          "client": 1067821,
+          "client_begin": "2026-12-06 13:34:34.637805",
+          "client_end": "2026-12-06 13:34:35.705626",
+          "http_first_byte_return": 1.067643,
+          "http_startup": 0.334042,
+          "initialization": 0
+        }
+      },
+      "37e3bcee-fab4-43f5-9ffb-3c1c82179e12": {
+        "billing": {
+          "_billed_time": 395,
+          "_gb_seconds": 0.395,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574889.312173",
+          "cold_start_var": "",
+          "container_id": "c4bb78d0",
+          "end": "1796574889.620543",
+          "is_cold": true,
+          "request_id": "37e3bcee-fab4-43f5-9ffb-3c1c82179e12",
+          "result": {
+            "measurement": {
+              "compute_time": 91282.0,
+              "graph_generating_time": 59355.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 310600,
+          "initialization": 84030,
+          "waiting": 0
+        },
+        "request_id": "37e3bcee-fab4-43f5-9ffb-3c1c82179e12",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 308370,
+          "client": 1015631,
+          "client_begin": "2026-12-06 13:34:48.338014",
+          "client_end": "2026-12-06 13:34:49.353645",
+          "http_first_byte_return": 1.015238,
+          "http_startup": 0.340739,
+          "initialization": 0
+        }
+      },
+      "44bf3fc7-66b5-4c11-9d8e-bef6565ebec3": {
+        "billing": {
+          "_billed_time": 405,
+          "_gb_seconds": 0.405,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574916.829938",
+          "cold_start_var": "",
+          "container_id": "7d153d99",
+          "end": "1796574917.146451",
+          "is_cold": true,
+          "request_id": "44bf3fc7-66b5-4c11-9d8e-bef6565ebec3",
+          "result": {
+            "measurement": {
+              "compute_time": 77050.0,
+              "graph_generating_time": 58876.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 318880,
+          "initialization": 85340,
+          "waiting": 0
+        },
+        "request_id": "44bf3fc7-66b5-4c11-9d8e-bef6565ebec3",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 316513,
+          "client": 1125254,
+          "client_begin": "2026-12-06 13:35:15.756586",
+          "client_end": "2026-12-06 13:35:16.881840",
+          "http_first_byte_return": 1.124876,
+          "http_startup": 0.343483,
+          "initialization": 0
+        }
+      },
+      "47f77283-8f7a-4a13-8f8d-c56ac6c5cef6": {
+        "billing": {
+          "_billed_time": 446,
+          "_gb_seconds": 0.446,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574916.775802",
+          "cold_start_var": "",
+          "container_id": "10ca7223",
+          "end": "1796574917.098010",
+          "is_cold": true,
+          "request_id": "47f77283-8f7a-4a13-8f8d-c56ac6c5cef6",
+          "result": {
+            "measurement": {
+              "compute_time": 80570.0,
+              "graph_generating_time": 61605.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 337230,
+          "initialization": 108670,
+          "waiting": 0
+        },
+        "request_id": "47f77283-8f7a-4a13-8f8d-c56ac6c5cef6",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 322208,
+          "client": 1088869,
+          "client_begin": "2026-12-06 13:35:15.752689",
+          "client_end": "2026-12-06 13:35:16.841558",
+          "http_first_byte_return": 1.088551,
+          "http_startup": 0.338727,
+          "initialization": 0
+        }
+      },
+      "4a3e9839-3edf-4d13-b24a-a23b93df786c": {
+        "billing": {
+          "_billed_time": 424,
+          "_gb_seconds": 0.424,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574930.434243",
+          "cold_start_var": "",
+          "container_id": "a8b31f4d",
+          "end": "1796574930.762020",
+          "is_cold": true,
+          "request_id": "4a3e9839-3edf-4d13-b24a-a23b93df786c",
+          "result": {
+            "measurement": {
+              "compute_time": 90247.0,
+              "graph_generating_time": 61435.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 330250,
+          "initialization": 92910,
+          "waiting": 0
+        },
+        "request_id": "4a3e9839-3edf-4d13-b24a-a23b93df786c",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 327777,
+          "client": 1066456,
+          "client_begin": "2026-12-06 13:35:29.431317",
+          "client_end": "2026-12-06 13:35:30.497773",
+          "http_first_byte_return": 1.06624,
+          "http_startup": 0.349611,
+          "initialization": 0
+        }
+      },
+      "56fef3ff-928f-4d7c-9f2e-8f096ce20a57": {
+        "billing": {
+          "_billed_time": 424,
+          "_gb_seconds": 0.424,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574875.623866",
+          "cold_start_var": "",
+          "container_id": "ff7fd8b8",
+          "end": "1796574875.950497",
+          "is_cold": true,
+          "request_id": "56fef3ff-928f-4d7c-9f2e-8f096ce20a57",
+          "result": {
+            "measurement": {
+              "compute_time": 93024.0,
+              "graph_generating_time": 59632.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 329140,
+          "initialization": 94550,
+          "waiting": 0
+        },
+        "request_id": "56fef3ff-928f-4d7c-9f2e-8f096ce20a57",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 326631,
+          "client": 1043242,
+          "client_begin": "2026-12-06 13:34:34.637576",
+          "client_end": "2026-12-06 13:34:35.680818",
+          "http_first_byte_return": 1.042929,
+          "http_startup": 0.334385,
+          "initialization": 0
+        }
+      },
+      "58848724-bf14-4b14-b3a4-5df5bec89581": {
+        "billing": {
+          "_billed_time": 443,
+          "_gb_seconds": 0.443,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574889.291123",
+          "cold_start_var": "",
+          "container_id": "279bfa07",
+          "end": "1796574889.641727",
+          "is_cold": true,
+          "request_id": "58848724-bf14-4b14-b3a4-5df5bec89581",
+          "result": {
+            "measurement": {
+              "compute_time": 82080.0,
+              "graph_generating_time": 75850.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 369050,
+          "initialization": 73890,
+          "waiting": 0
+        },
+        "request_id": "58848724-bf14-4b14-b3a4-5df5bec89581",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 350604,
+          "client": 1050632,
+          "client_begin": "2026-12-06 13:34:48.338937",
+          "client_end": "2026-12-06 13:34:49.389569",
+          "http_first_byte_return": 1.050231,
+          "http_startup": 0.33717,
+          "initialization": 0
+        }
+      },
+      "5cd3b550-4707-4c1a-b63a-5668fa791dc9": {
+        "billing": {
+          "_billed_time": 420,
+          "_gb_seconds": 0.42,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574916.760455",
+          "cold_start_var": "",
+          "container_id": "117ce61a",
+          "end": "1796574917.087117",
+          "is_cold": true,
+          "request_id": "5cd3b550-4707-4c1a-b63a-5668fa791dc9",
+          "result": {
+            "measurement": {
+              "compute_time": 90522.0,
+              "graph_generating_time": 60060.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 328980,
+          "initialization": 90450,
+          "waiting": 0
+        },
+        "request_id": "5cd3b550-4707-4c1a-b63a-5668fa791dc9",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 326662,
+          "client": 1065445,
+          "client_begin": "2026-12-06 13:35:15.755266",
+          "client_end": "2026-12-06 13:35:16.820711",
+          "http_first_byte_return": 1.065033,
+          "http_startup": 0.341391,
+          "initialization": 0
+        }
+      },
+      "6265f2ab-0b73-4013-b3da-b877f302765b": {
+        "billing": {
+          "_billed_time": 434,
+          "_gb_seconds": 0.434,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574916.747070",
+          "cold_start_var": "",
+          "container_id": "f821a487",
+          "end": "1796574917.073218",
+          "is_cold": true,
+          "request_id": "6265f2ab-0b73-4013-b3da-b877f302765b",
+          "result": {
+            "measurement": {
+              "compute_time": 81592.0,
+              "graph_generating_time": 60687.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 344060,
+          "initialization": 89660,
+          "waiting": 0
+        },
+        "request_id": "6265f2ab-0b73-4013-b3da-b877f302765b",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 326148,
+          "client": 1052010,
+          "client_begin": "2026-12-06 13:35:15.753494",
+          "client_end": "2026-12-06 13:35:16.805504",
+          "http_first_byte_return": 1.051547,
+          "http_startup": 0.333877,
+          "initialization": 0
+        }
+      },
+      "65f3bc09-7a89-4612-be47-61150946df7b": {
+        "billing": {
+          "_billed_time": 445,
+          "_gb_seconds": 0.445,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574861.905840",
+          "cold_start_var": "",
+          "container_id": "e565a3c0",
+          "end": "1796574862.254976",
+          "is_cold": true,
+          "request_id": "65f3bc09-7a89-4612-be47-61150946df7b",
+          "result": {
+            "measurement": {
+              "compute_time": 80985.0,
+              "graph_generating_time": 73696.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 366790,
+          "initialization": 77480,
+          "waiting": 0
+        },
+        "request_id": "65f3bc09-7a89-4612-be47-61150946df7b",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 349136,
+          "client": 1117989,
+          "client_begin": "2026-12-06 13:34:20.867034",
+          "client_end": "2026-12-06 13:34:21.985023",
+          "http_first_byte_return": 1.117798,
+          "http_startup": 0.376216,
+          "initialization": 0
+        }
+      },
+      "72ffd618-a60d-4378-8d42-09bb76f42a44": {
+        "billing": {
+          "_billed_time": 424,
+          "_gb_seconds": 0.424,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574889.348176",
+          "cold_start_var": "",
+          "container_id": "f81be581",
+          "end": "1796574889.660781",
+          "is_cold": true,
+          "request_id": "72ffd618-a60d-4378-8d42-09bb76f42a44",
+          "result": {
+            "measurement": {
+              "compute_time": 80219.0,
+              "graph_generating_time": 57922.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 330460,
+          "initialization": 92680,
+          "waiting": 0
+        },
+        "request_id": "72ffd618-a60d-4378-8d42-09bb76f42a44",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 312605,
+          "client": 1076715,
+          "client_begin": "2026-12-06 13:34:48.340121",
+          "client_end": "2026-12-06 13:34:49.416836",
+          "http_first_byte_return": 1.074149,
+          "http_startup": 0.357811,
+          "initialization": 0
+        }
+      },
+      "741e47ce-f56a-4b7e-b213-a764dac051ed": {
+        "billing": {
+          "_billed_time": 498,
+          "_gb_seconds": 0.498,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574903.105621",
+          "cold_start_var": "",
+          "container_id": "2116d54e",
+          "end": "1796574903.444099",
+          "is_cold": true,
+          "request_id": "741e47ce-f56a-4b7e-b213-a764dac051ed",
+          "result": {
+            "measurement": {
+              "compute_time": 93039.0,
+              "graph_generating_time": 60462.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 356140,
+          "initialization": 140880,
+          "waiting": 0
+        },
+        "request_id": "741e47ce-f56a-4b7e-b213-a764dac051ed",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 338478,
+          "client": 1133246,
+          "client_begin": "2026-12-06 13:35:02.046722",
+          "client_end": "2026-12-06 13:35:03.179968",
+          "http_first_byte_return": 1.132715,
+          "http_startup": 0.351269,
+          "initialization": 0
+        }
+      },
+      "746e4104-7b81-4de6-bc89-d91ef4b4b385": {
+        "billing": {
+          "_billed_time": 417,
+          "_gb_seconds": 0.417,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574903.039246",
+          "cold_start_var": "",
+          "container_id": "4b1ed289",
+          "end": "1796574903.364327",
+          "is_cold": true,
+          "request_id": "746e4104-7b81-4de6-bc89-d91ef4b4b385",
+          "result": {
+            "measurement": {
+              "compute_time": 94477.0,
+              "graph_generating_time": 59600.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 327330,
+          "initialization": 89610,
+          "waiting": 0
+        },
+        "request_id": "746e4104-7b81-4de6-bc89-d91ef4b4b385",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 325081,
+          "client": 1050907,
+          "client_begin": "2026-12-06 13:35:02.047142",
+          "client_end": "2026-12-06 13:35:03.098049",
+          "http_first_byte_return": 1.050582,
+          "http_startup": 0.342166,
+          "initialization": 0
+        }
+      },
+      "7549e977-b127-4d49-84c9-01157a066f20": {
+        "billing": {
+          "_billed_time": 412,
+          "_gb_seconds": 0.412,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574903.057273",
+          "cold_start_var": "",
+          "container_id": "b6716d3e",
+          "end": "1796574903.378730",
+          "is_cold": true,
+          "request_id": "7549e977-b127-4d49-84c9-01157a066f20",
+          "result": {
+            "measurement": {
+              "compute_time": 77436.0,
+              "graph_generating_time": 59897.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 323870,
+          "initialization": 87440,
+          "waiting": 0
+        },
+        "request_id": "7549e977-b127-4d49-84c9-01157a066f20",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 321457,
+          "client": 1063985,
+          "client_begin": "2026-12-06 13:35:02.048859",
+          "client_end": "2026-12-06 13:35:03.112844",
+          "http_first_byte_return": 1.062631,
+          "http_startup": 0.354114,
+          "initialization": 0
+        }
+      },
+      "7672bf00-c3c0-4dae-b33f-774796c7b034": {
+        "billing": {
+          "_billed_time": 446,
+          "_gb_seconds": 0.446,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574916.914751",
+          "cold_start_var": "",
+          "container_id": "5547b138",
+          "end": "1796574917.266339",
+          "is_cold": true,
+          "request_id": "7672bf00-c3c0-4dae-b33f-774796c7b034",
+          "result": {
+            "measurement": {
+              "compute_time": 95488.0,
+              "graph_generating_time": 64562.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 370920,
+          "initialization": 75000,
+          "waiting": 0
+        },
+        "request_id": "7672bf00-c3c0-4dae-b33f-774796c7b034",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 351588,
+          "client": 1262139,
+          "client_begin": "2026-12-06 13:35:15.755911",
+          "client_end": "2026-12-06 13:35:17.018050",
+          "http_first_byte_return": 1.261551,
+          "http_startup": 0.349971,
+          "initialization": 0
+        }
+      },
+      "79d8b163-b988-4c70-8b35-e125c10f457f": {
+        "billing": {
+          "_billed_time": 434,
+          "_gb_seconds": 0.434,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574903.051229",
+          "cold_start_var": "",
+          "container_id": "eeb51ffb",
+          "end": "1796574903.377224",
+          "is_cold": true,
+          "request_id": "79d8b163-b988-4c70-8b35-e125c10f457f",
+          "result": {
+            "measurement": {
+              "compute_time": 93229.0,
+              "graph_generating_time": 59164.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 342760,
+          "initialization": 90800,
+          "waiting": 0
+        },
+        "request_id": "79d8b163-b988-4c70-8b35-e125c10f457f",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 325995,
+          "client": 1064494,
+          "client_begin": "2026-12-06 13:35:02.047489",
+          "client_end": "2026-12-06 13:35:03.111983",
+          "http_first_byte_return": 1.06398,
+          "http_startup": 0.343474,
+          "initialization": 0
+        }
+      },
+      "83c75ce4-4373-4a04-b77b-1cb0d8b619f8": {
+        "billing": {
+          "_billed_time": 406,
+          "_gb_seconds": 0.406,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574930.446674",
+          "cold_start_var": "",
+          "container_id": "ec500ebe",
+          "end": "1796574930.747968",
+          "is_cold": true,
+          "request_id": "83c75ce4-4373-4a04-b77b-1cb0d8b619f8",
+          "result": {
+            "measurement": {
+              "compute_time": 76793.0,
+              "graph_generating_time": 59780.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 315640,
+          "initialization": 90210,
+          "waiting": 0
+        },
+        "request_id": "83c75ce4-4373-4a04-b77b-1cb0d8b619f8",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 301294,
+          "client": 1062410,
+          "client_begin": "2026-12-06 13:35:29.430950",
+          "client_end": "2026-12-06 13:35:30.493360",
+          "http_first_byte_return": 1.062144,
+          "http_startup": 0.349944,
+          "initialization": 0
+        }
+      },
+      "83de65e6-4ace-43af-823b-ee3153f88bef": {
+        "billing": {
+          "_billed_time": 426,
+          "_gb_seconds": 0.426,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574916.725515",
+          "cold_start_var": "",
+          "container_id": "787b7aac",
+          "end": "1796574917.057446",
+          "is_cold": true,
+          "request_id": "83de65e6-4ace-43af-823b-ee3153f88bef",
+          "result": {
+            "measurement": {
+              "compute_time": 76814.0,
+              "graph_generating_time": 63533.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 350800,
+          "initialization": 75110,
+          "waiting": 0
+        },
+        "request_id": "83de65e6-4ace-43af-823b-ee3153f88bef",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 331931,
+          "client": 1051242,
+          "client_begin": "2026-12-06 13:35:15.754076",
+          "client_end": "2026-12-06 13:35:16.805318",
+          "http_first_byte_return": 1.050906,
+          "http_startup": 0.3333,
+          "initialization": 0
+        }
+      },
+      "8e1b84e8-ee1d-48dc-9865-dae18ece915a": {
+        "billing": {
+          "_billed_time": 401,
+          "_gb_seconds": 0.401,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574861.873177",
+          "cold_start_var": "",
+          "container_id": "1c9fa8ca",
+          "end": "1796574862.173146",
+          "is_cold": true,
+          "request_id": "8e1b84e8-ee1d-48dc-9865-dae18ece915a",
+          "result": {
+            "measurement": {
+              "compute_time": 78216.0,
+              "graph_generating_time": 58712.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 317280,
+          "initialization": 82980,
+          "waiting": 0
+        },
+        "request_id": "8e1b84e8-ee1d-48dc-9865-dae18ece915a",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 299969,
+          "client": 1037552,
+          "client_begin": "2026-12-06 13:34:20.866563",
+          "client_end": "2026-12-06 13:34:21.904115",
+          "http_first_byte_return": 1.037287,
+          "http_startup": 0.331777,
+          "initialization": 0
+        }
+      },
+      "91c7dd12-eb43-40e0-9969-829da0469058": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796574875.595441",
+          "cold_start_var": "",
+          "container_id": "e54fe666",
+          "end": "1796574875.962344",
+          "is_cold": true,
+          "request_id": "91c7dd12-eb43-40e0-9969-829da0469058",
+          "result": {
+            "measurement": {
+              "compute_time": 97448.0,
+              "graph_generating_time": 74754.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "91c7dd12-eb43-40e0-9969-829da0469058",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 366903,
+          "client": 1053057,
+          "client_begin": "2026-12-06 13:34:34.638099",
+          "client_end": "2026-12-06 13:34:35.691156",
+          "http_first_byte_return": 1.052878,
+          "http_startup": 0.336301,
+          "initialization": 0
+        }
+      },
+      "9697bcfb-7db1-45ed-a294-e1048f8ddf0c": {
+        "billing": {
+          "_billed_time": 423,
+          "_gb_seconds": 0.423,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574903.051043",
+          "cold_start_var": "",
+          "container_id": "1d9832a0",
+          "end": "1796574903.379112",
+          "is_cold": true,
+          "request_id": "9697bcfb-7db1-45ed-a294-e1048f8ddf0c",
+          "result": {
+            "measurement": {
+              "compute_time": 92640.0,
+              "graph_generating_time": 61763.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 330380,
+          "initialization": 92530,
+          "waiting": 0
+        },
+        "request_id": "9697bcfb-7db1-45ed-a294-e1048f8ddf0c",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 328069,
+          "client": 1063661,
+          "client_begin": "2026-12-06 13:35:02.048606",
+          "client_end": "2026-12-06 13:35:03.112267",
+          "http_first_byte_return": 1.063301,
+          "http_startup": 0.354126,
+          "initialization": 0
+        }
+      },
+      "976508fd-b2d0-4224-a5d8-a19894d0da54": {
+        "billing": {
+          "_billed_time": 413,
+          "_gb_seconds": 0.413,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574875.617321",
+          "cold_start_var": "",
+          "container_id": "d6bcf9b8",
+          "end": "1796574875.924482",
+          "is_cold": true,
+          "request_id": "976508fd-b2d0-4224-a5d8-a19894d0da54",
+          "result": {
+            "measurement": {
+              "compute_time": 79287.0,
+              "graph_generating_time": 59774.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 325980,
+          "initialization": 86770,
+          "waiting": 0
+        },
+        "request_id": "976508fd-b2d0-4224-a5d8-a19894d0da54",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 307161,
+          "client": 1017067,
+          "client_begin": "2026-12-06 13:34:34.637912",
+          "client_end": "2026-12-06 13:34:35.654979",
+          "http_first_byte_return": 1.016889,
+          "http_startup": 0.338358,
+          "initialization": 0
+        }
+      },
+      "9b3efa73-744d-4a36-a7d3-9c629e33646f": {
+        "billing": {
+          "_billed_time": 426,
+          "_gb_seconds": 0.426,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574875.641088",
+          "cold_start_var": "",
+          "container_id": "817f7522",
+          "end": "1796574875.951680",
+          "is_cold": true,
+          "request_id": "9b3efa73-744d-4a36-a7d3-9c629e33646f",
+          "result": {
+            "measurement": {
+              "compute_time": 79920.0,
+              "graph_generating_time": 60416.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 327920,
+          "initialization": 97500,
+          "waiting": 0
+        },
+        "request_id": "9b3efa73-744d-4a36-a7d3-9c629e33646f",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 310592,
+          "client": 1042281,
+          "client_begin": "2026-12-06 13:34:34.638414",
+          "client_end": "2026-12-06 13:34:35.680695",
+          "http_first_byte_return": 1.042069,
+          "http_startup": 0.338279,
+          "initialization": 0
+        }
+      },
+      "9cbdc415-e0fb-4e40-869a-9ac07a8e94b5": {
+        "billing": {
+          "_billed_time": 442,
+          "_gb_seconds": 0.442,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574916.781072",
+          "cold_start_var": "",
+          "container_id": "3792a110",
+          "end": "1796574917.099650",
+          "is_cold": true,
+          "request_id": "9cbdc415-e0fb-4e40-869a-9ac07a8e94b5",
+          "result": {
+            "measurement": {
+              "compute_time": 76858.0,
+              "graph_generating_time": 62577.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 336740,
+          "initialization": 105060,
+          "waiting": 0
+        },
+        "request_id": "9cbdc415-e0fb-4e40-869a-9ac07a8e94b5",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 318578,
+          "client": 1093374,
+          "client_begin": "2026-12-06 13:35:15.754907",
+          "client_end": "2026-12-06 13:35:16.848281",
+          "http_first_byte_return": 1.093088,
+          "http_startup": 0.346636,
+          "initialization": 0
+        }
+      },
+      "9e45a3fe-d61b-4a2a-86fe-e5e494fb4729": {
+        "billing": {
+          "_billed_time": 406,
+          "_gb_seconds": 0.406,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574930.414347",
+          "cold_start_var": "",
+          "container_id": "69bc5ae1",
+          "end": "1796574930.728693",
+          "is_cold": true,
+          "request_id": "9e45a3fe-d61b-4a2a-86fe-e5e494fb4729",
+          "result": {
+            "measurement": {
+              "compute_time": 79675.0,
+              "graph_generating_time": 60365.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 316740,
+          "initialization": 88700,
+          "waiting": 0
+        },
+        "request_id": "9e45a3fe-d61b-4a2a-86fe-e5e494fb4729",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 314346,
+          "client": 1033314,
+          "client_begin": "2026-12-06 13:35:29.430470",
+          "client_end": "2026-12-06 13:35:30.463784",
+          "http_first_byte_return": 1.033064,
+          "http_startup": 0.33093,
+          "initialization": 0
+        }
+      },
+      "a0e9ab9c-5b60-40a9-8282-9d1d44a8e476": {
+        "billing": {
+          "_billed_time": 428,
+          "_gb_seconds": 0.428,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574903.056630",
+          "cold_start_var": "",
+          "container_id": "4ebff19e",
+          "end": "1796574903.382535",
+          "is_cold": true,
+          "request_id": "a0e9ab9c-5b60-40a9-8282-9d1d44a8e476",
+          "result": {
+            "measurement": {
+              "compute_time": 89940.0,
+              "graph_generating_time": 59675.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 328280,
+          "initialization": 99110,
+          "waiting": 0
+        },
+        "request_id": "a0e9ab9c-5b60-40a9-8282-9d1d44a8e476",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 325905,
+          "client": 1064699,
+          "client_begin": "2026-12-06 13:35:02.047891",
+          "client_end": "2026-12-06 13:35:03.112590",
+          "http_first_byte_return": 1.063829,
+          "http_startup": 0.342175,
+          "initialization": 0
+        }
+      },
+      "b1423dfa-e8ed-4076-ad9e-6802a2d1fd21": {
+        "billing": {
+          "_billed_time": 422,
+          "_gb_seconds": 0.422,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574861.883810",
+          "cold_start_var": "",
+          "container_id": "c3e34dc2",
+          "end": "1796574862.197032",
+          "is_cold": true,
+          "request_id": "b1423dfa-e8ed-4076-ad9e-6802a2d1fd21",
+          "result": {
+            "measurement": {
+              "compute_time": 79484.0,
+              "graph_generating_time": 60023.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 331820,
+          "initialization": 89930,
+          "waiting": 0
+        },
+        "request_id": "b1423dfa-e8ed-4076-ad9e-6802a2d1fd21",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 313222,
+          "client": 1061431,
+          "client_begin": "2026-12-06 13:34:20.866733",
+          "client_end": "2026-12-06 13:34:21.928164",
+          "http_first_byte_return": 1.06063,
+          "http_startup": 0.375971,
+          "initialization": 0
+        }
+      },
+      "b188323f-597e-4ead-87b2-a4b31953ac6f": {
+        "billing": {
+          "_billed_time": 385,
+          "_gb_seconds": 0.385,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574930.421095",
+          "cold_start_var": "",
+          "container_id": "cc6d1a91",
+          "end": "1796574930.722958",
+          "is_cold": true,
+          "request_id": "b188323f-597e-4ead-87b2-a4b31953ac6f",
+          "result": {
+            "measurement": {
+              "compute_time": 66244.0,
+              "graph_generating_time": 58741.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 303920,
+          "initialization": 80430,
+          "waiting": 0
+        },
+        "request_id": "b188323f-597e-4ead-87b2-a4b31953ac6f",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 301863,
+          "client": 1026455,
+          "client_begin": "2026-12-06 13:35:29.430734",
+          "client_end": "2026-12-06 13:35:30.457189",
+          "http_first_byte_return": 1.026151,
+          "http_startup": 0.349083,
+          "initialization": 0
+        }
+      },
+      "c47e5c43-278b-40fb-bfdc-5255a97c6b00": {
+        "billing": {
+          "_billed_time": 420,
+          "_gb_seconds": 0.42,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574861.903220",
+          "cold_start_var": "",
+          "container_id": "5aae5643",
+          "end": "1796574862.217632",
+          "is_cold": true,
+          "request_id": "c47e5c43-278b-40fb-bfdc-5255a97c6b00",
+          "result": {
+            "measurement": {
+              "compute_time": 90064.0,
+              "graph_generating_time": 60259.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 333920,
+          "initialization": 86000,
+          "waiting": 0
+        },
+        "request_id": "c47e5c43-278b-40fb-bfdc-5255a97c6b00",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 314412,
+          "client": 1080940,
+          "client_begin": "2026-12-06 13:34:20.867783",
+          "client_end": "2026-12-06 13:34:21.948723",
+          "http_first_byte_return": 1.080711,
+          "http_startup": 0.375024,
+          "initialization": 0
+        }
+      },
+      "c9f27b1b-2e33-4492-8ad4-5c8e366f24bb": {
+        "billing": {
+          "_billed_time": 456,
+          "_gb_seconds": 0.456,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574930.592095",
+          "cold_start_var": "",
+          "container_id": "e464fb2c",
+          "end": "1796574930.960316",
+          "is_cold": true,
+          "request_id": "c9f27b1b-2e33-4492-8ad4-5c8e366f24bb",
+          "result": {
+            "measurement": {
+              "compute_time": 97218.0,
+              "graph_generating_time": 74522.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 370930,
+          "initialization": 84120,
+          "waiting": 0
+        },
+        "request_id": "c9f27b1b-2e33-4492-8ad4-5c8e366f24bb",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 368221,
+          "client": 1267085,
+          "client_begin": "2026-12-06 13:35:29.430299",
+          "client_end": "2026-12-06 13:35:30.697384",
+          "http_first_byte_return": 1.266813,
+          "http_startup": 0.353084,
+          "initialization": 0
+        }
+      },
+      "cc57ae64-addc-4422-ab41-f9c10ccf10a0": {
+        "billing": {
+          "_billed_time": 436,
+          "_gb_seconds": 0.436,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574930.435576",
+          "cold_start_var": "",
+          "container_id": "a1114595",
+          "end": "1796574930.752910",
+          "is_cold": true,
+          "request_id": "cc57ae64-addc-4422-ab41-f9c10ccf10a0",
+          "result": {
+            "measurement": {
+              "compute_time": 80360.0,
+              "graph_generating_time": 61002.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 335000,
+          "initialization": 100830,
+          "waiting": 0
+        },
+        "request_id": "cc57ae64-addc-4422-ab41-f9c10ccf10a0",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 317334,
+          "client": 1056887,
+          "client_begin": "2026-12-06 13:35:29.430388",
+          "client_end": "2026-12-06 13:35:30.487275",
+          "http_first_byte_return": 1.056614,
+          "http_startup": 0.340072,
+          "initialization": 0
+        }
+      },
+      "cd2301a4-074a-413e-a221-2246822f57a9": {
+        "billing": {
+          "_billed_time": 434,
+          "_gb_seconds": 0.434,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574903.057960",
+          "cold_start_var": "",
+          "container_id": "4df7ebc3",
+          "end": "1796574903.396187",
+          "is_cold": true,
+          "request_id": "cd2301a4-074a-413e-a221-2246822f57a9",
+          "result": {
+            "measurement": {
+              "compute_time": 80239.0,
+              "graph_generating_time": 60189.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 340700,
+          "initialization": 92340,
+          "waiting": 0
+        },
+        "request_id": "cd2301a4-074a-413e-a221-2246822f57a9",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 338227,
+          "client": 1081325,
+          "client_begin": "2026-12-06 13:35:02.048250",
+          "client_end": "2026-12-06 13:35:03.129575",
+          "http_first_byte_return": 1.080908,
+          "http_startup": 0.354385,
+          "initialization": 0
+        }
+      },
+      "ce7f7e38-f9a7-44f6-a205-6aa52c31d113": {
+        "billing": {
+          "_billed_time": null,
+          "_gb_seconds": 0,
+          "_memory": null
+        },
+        "output": {
+          "begin": "1796574875.605584",
+          "cold_start_var": "",
+          "container_id": "a52c57ba",
+          "end": "1796574875.963509",
+          "is_cold": true,
+          "request_id": "ce7f7e38-f9a7-44f6-a205-6aa52c31d113",
+          "result": {
+            "measurement": {
+              "compute_time": 81336.0,
+              "graph_generating_time": 76296.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 0,
+          "initialization": 0,
+          "waiting": 0
+        },
+        "request_id": "ce7f7e38-f9a7-44f6-a205-6aa52c31d113",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": null
+        },
+        "times": {
+          "benchmark": 357925,
+          "client": 1067863,
+          "client_begin": "2026-12-06 13:34:34.637356",
+          "client_end": "2026-12-06 13:34:35.705219",
+          "http_first_byte_return": 1.067668,
+          "http_startup": 0.345443,
+          "initialization": 0
+        }
+      },
+      "d1dc29d4-8e0e-4674-bc12-c4d3bd8bfabb": {
+        "billing": {
+          "_billed_time": 434,
+          "_gb_seconds": 0.434,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574875.806209",
+          "cold_start_var": "",
+          "container_id": "bb21d745",
+          "end": "1796574876.125840",
+          "is_cold": true,
+          "request_id": "d1dc29d4-8e0e-4674-bc12-c4d3bd8bfabb",
+          "result": {
+            "measurement": {
+              "compute_time": 77326.0,
+              "graph_generating_time": 61794.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 338260,
+          "initialization": 95160,
+          "waiting": 0
+        },
+        "request_id": "d1dc29d4-8e0e-4674-bc12-c4d3bd8bfabb",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 319631,
+          "client": 1221137,
+          "client_begin": "2026-12-06 13:34:34.638553",
+          "client_end": "2026-12-06 13:34:35.859690",
+          "http_first_byte_return": 1.220918,
+          "http_startup": 0.348388,
+          "initialization": 0
+        }
+      },
+      "d4a0055e-7ce1-4bd8-a75b-a51be64789d7": {
+        "billing": {
+          "_billed_time": 426,
+          "_gb_seconds": 0.426,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574903.045114",
+          "cold_start_var": "",
+          "container_id": "13c8cbea",
+          "end": "1796574903.358027",
+          "is_cold": true,
+          "request_id": "d4a0055e-7ce1-4bd8-a75b-a51be64789d7",
+          "result": {
+            "measurement": {
+              "compute_time": 80260.0,
+              "graph_generating_time": 60429.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 330090,
+          "initialization": 95560,
+          "waiting": 0
+        },
+        "request_id": "d4a0055e-7ce1-4bd8-a75b-a51be64789d7",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 312913,
+          "client": 1042059,
+          "client_begin": "2026-12-06 13:35:02.049336",
+          "client_end": "2026-12-06 13:35:03.091395",
+          "http_first_byte_return": 1.041784,
+          "http_startup": 0.344514,
+          "initialization": 0
+        }
+      },
+      "d693a000-8e7f-4ade-b9f4-3bbebab03adc": {
+        "billing": {
+          "_billed_time": 380,
+          "_gb_seconds": 0.38,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574930.384276",
+          "cold_start_var": "",
+          "container_id": "21835901",
+          "end": "1796574930.692634",
+          "is_cold": true,
+          "request_id": "d693a000-8e7f-4ade-b9f4-3bbebab03adc",
+          "result": {
+            "measurement": {
+              "compute_time": 79900.0,
+              "graph_generating_time": 70788.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 310370,
+          "initialization": 68910,
+          "waiting": 0
+        },
+        "request_id": "d693a000-8e7f-4ade-b9f4-3bbebab03adc",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 308358,
+          "client": 998114,
+          "client_begin": "2026-12-06 13:35:29.430141",
+          "client_end": "2026-12-06 13:35:30.428255",
+          "http_first_byte_return": 0.997858,
+          "http_startup": 0.333226,
+          "initialization": 0
+        }
+      },
+      "d7b5b775-f197-42e1-b250-805281648840": {
+        "billing": {
+          "_billed_time": 439,
+          "_gb_seconds": 0.439,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574930.443721",
+          "cold_start_var": "",
+          "container_id": "fd4894c0",
+          "end": "1796574930.773424",
+          "is_cold": true,
+          "request_id": "d7b5b775-f197-42e1-b250-805281648840",
+          "result": {
+            "measurement": {
+              "compute_time": 81160.0,
+              "graph_generating_time": 61738.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 332160,
+          "initialization": 106800,
+          "waiting": 0
+        },
+        "request_id": "d7b5b775-f197-42e1-b250-805281648840",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 329703,
+          "client": 1077879,
+          "client_begin": "2026-12-06 13:35:29.430864",
+          "client_end": "2026-12-06 13:35:30.508743",
+          "http_first_byte_return": 1.077652,
+          "http_startup": 0.349131,
+          "initialization": 0
+        }
+      },
+      "db01b024-9f15-4a49-9795-c55d1771fa41": {
+        "billing": {
+          "_billed_time": 443,
+          "_gb_seconds": 0.443,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574889.378895",
+          "cold_start_var": "",
+          "container_id": "5c9d4c20",
+          "end": "1796574889.716686",
+          "is_cold": true,
+          "request_id": "db01b024-9f15-4a49-9795-c55d1771fa41",
+          "result": {
+            "measurement": {
+              "compute_time": 96139.0,
+              "graph_generating_time": 61185.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 340090,
+          "initialization": 102270,
+          "waiting": 0
+        },
+        "request_id": "db01b024-9f15-4a49-9795-c55d1771fa41",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 337791,
+          "client": 1105873,
+          "client_begin": "2026-12-06 13:34:48.340742",
+          "client_end": "2026-12-06 13:34:49.446615",
+          "http_first_byte_return": 1.105523,
+          "http_startup": 0.350207,
+          "initialization": 0
+        }
+      },
+      "de2486b3-63f4-4d7f-8b93-3cf091054426": {
+        "billing": {
+          "_billed_time": 410,
+          "_gb_seconds": 0.41,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574916.740984",
+          "cold_start_var": "",
+          "container_id": "bff62194",
+          "end": "1796574917.057675",
+          "is_cold": true,
+          "request_id": "de2486b3-63f4-4d7f-8b93-3cf091054426",
+          "result": {
+            "measurement": {
+              "compute_time": 92373.0,
+              "graph_generating_time": 60089.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 319050,
+          "initialization": 90460,
+          "waiting": 0
+        },
+        "request_id": "de2486b3-63f4-4d7f-8b93-3cf091054426",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 316691,
+          "client": 1037188,
+          "client_begin": "2026-12-06 13:35:15.752274",
+          "client_end": "2026-12-06 13:35:16.789462",
+          "http_first_byte_return": 1.03676,
+          "http_startup": 0.334962,
+          "initialization": 0
+        }
+      },
+      "df21bfaa-24e2-498e-85fc-470ccb5cbcab": {
+        "billing": {
+          "_billed_time": 426,
+          "_gb_seconds": 0.426,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574930.436616",
+          "cold_start_var": "",
+          "container_id": "4604dbc9",
+          "end": "1796574930.767205",
+          "is_cold": true,
+          "request_id": "df21bfaa-24e2-498e-85fc-470ccb5cbcab",
+          "result": {
+            "measurement": {
+              "compute_time": 95955.0,
+              "graph_generating_time": 60044.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 332920,
+          "initialization": 92180,
+          "waiting": 0
+        },
+        "request_id": "df21bfaa-24e2-498e-85fc-470ccb5cbcab",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 330589,
+          "client": 1073018,
+          "client_begin": "2026-12-06 13:35:29.431416",
+          "client_end": "2026-12-06 13:35:30.504434",
+          "http_first_byte_return": 1.072832,
+          "http_startup": 0.352185,
+          "initialization": 0
+        }
+      },
+      "e530285d-613c-41e2-9a34-3a1b2922f637": {
+        "billing": {
+          "_billed_time": 433,
+          "_gb_seconds": 0.433,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574916.760361",
+          "cold_start_var": "",
+          "container_id": "0f8f2a38",
+          "end": "1796574917.098475",
+          "is_cold": true,
+          "request_id": "e530285d-613c-41e2-9a34-3a1b2922f637",
+          "result": {
+            "measurement": {
+              "compute_time": 96745.0,
+              "graph_generating_time": 60610.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 340720,
+          "initialization": 91890,
+          "waiting": 0
+        },
+        "request_id": "e530285d-613c-41e2-9a34-3a1b2922f637",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 338114,
+          "client": 1075278,
+          "client_begin": "2026-12-06 13:35:15.756874",
+          "client_end": "2026-12-06 13:35:16.832152",
+          "http_first_byte_return": 1.075053,
+          "http_startup": 0.344739,
+          "initialization": 0
+        }
+      },
+      "e551c279-604f-4f85-bebb-165a3cdbd8f5": {
+        "billing": {
+          "_billed_time": 419,
+          "_gb_seconds": 0.419,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574861.948463",
+          "cold_start_var": "",
+          "container_id": "5f1c0682",
+          "end": "1796574862.261782",
+          "is_cold": true,
+          "request_id": "e551c279-604f-4f85-bebb-165a3cdbd8f5",
+          "result": {
+            "measurement": {
+              "compute_time": 79466.0,
+              "graph_generating_time": 60354.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 330780,
+          "initialization": 87800,
+          "waiting": 0
+        },
+        "request_id": "e551c279-604f-4f85-bebb-165a3cdbd8f5",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 313319,
+          "client": 1141371,
+          "client_begin": "2026-12-06 13:34:20.867145",
+          "client_end": "2026-12-06 13:34:22.008516",
+          "http_first_byte_return": 1.141154,
+          "http_startup": 0.375928,
+          "initialization": 0
+        }
+      },
+      "f9ec8d43-eb0d-49fa-ae5d-0fe12e62ca18": {
+        "billing": {
+          "_billed_time": 449,
+          "_gb_seconds": 0.449,
+          "_memory": 1024
+        },
+        "output": {
+          "begin": "1796574861.907405",
+          "cold_start_var": "",
+          "container_id": "3d643132",
+          "end": "1796574862.247914",
+          "is_cold": true,
+          "request_id": "f9ec8d43-eb0d-49fa-ae5d-0fe12e62ca18",
+          "result": {
+            "measurement": {
+              "compute_time": 77197.0,
+              "graph_generating_time": 62437.0
+            }
+          },
+          "results_time": 0
+        },
+        "provider_times": {
+          "execution": 344270,
+          "initialization": 104600,
+          "waiting": 0
+        },
+        "request_id": "f9ec8d43-eb0d-49fa-ae5d-0fe12e62ca18",
+        "stats": {
+          "cold_start": true,
+          "failure": false,
+          "memory_used": 49.0
+        },
+        "times": {
+          "benchmark": 340509,
+          "client": 1115083,
+          "client_begin": "2026-12-06 13:34:20.867254",
+          "client_end": "2026-12-06 13:34:21.982337",
+          "http_first_byte_return": 1.114871,
+          "http_startup": 0.375716,
+          "initialization": 0
+        }
+      }
+    }
+  },
+  "_metrics": {
+    "sebs_c4dbd6f8_501_python_3_10_x64": {}
+  },
+  "begin_time": 1796574839.726686,
+  "config": {
+    "deployment": {
+      "credentials": {
+        "account_id": "000000000000"
+      },
+      "name": "aws",
+      "region": "us-east-1",
+      "resources": {
+        "benchmarks": "sebs-benchmarks-c4dbd6f8",
+        "container_repository": null,
+        "docker": {
+          "registry": null,
+          "username": null
+        },
+        "function-url-auth-type": "NONE",
+        "function-urls": {
+          "sebs_c4dbd6f8_110_python_3_10_x64": {
+            "auth_type": "NONE",
+            "function_name": "sebs_c4dbd6f8_110_python_3_10_x64",
+            "url": "https://REMOVIDO.lambda-url.us-east-1.on.aws/"
+          },
+          "sebs_c4dbd6f8_210_python_3_10_x64": {
+            "auth_type": "NONE",
+            "function_name": "sebs_c4dbd6f8_210_python_3_10_x64",
+            "url": "https://REMOVIDO.lambda-url.us-east-1.on.aws/"
+          },
+          "sebs_c4dbd6f8_501_python_3_10_x64": {
+            "auth_type": "NONE",
+            "function_name": "sebs_c4dbd6f8_501_python_3_10_x64",
+            "url": "https://REMOVIDO.lambda-url.us-east-1.on.aws/"
+          }
+        },
+        "http-apis": {},
+        "lambda-role": "arn:aws:iam::000000000000:role/sebs-lambda-role",
+        "resources_id": "c4dbd6f8",
+        "use-function-url": true
+      }
+    },
+    "experiments": {
+      "architecture": "x64",
+      "download_results": false,
+      "experiments": {},
+      "flags": {},
+      "runtime": {
+        "language": "python",
+        "language-variant": "default",
+        "version": "3.10"
+      },
+      "system_variant": "package",
+      "update_code": false,
+      "update_storage": false
+    }
+  },
+  "end_time": 1796574935.700772,
+  "result_bucket": null,
+  "statistics": {
+    "cold_count": 60,
+    "failures": [],
+    "failures_count": 0,
+    "incorrect": [],
+    "incorrect_count": 0,
+    "samples_generated": 60
+  }
+}

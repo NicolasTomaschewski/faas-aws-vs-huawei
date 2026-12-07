@@ -1,0 +1,5 @@
+benchmark,metrica,efeito_memoria_x,efeito_provedor_x,fator_dominante
+110.dynamic-html,exec_time warm,1.2256712243188368,1.6944591650474004,provedor
+110.dynamic-html,cold start,6.699717957405967,10.183015494746686,provedor
+501.graph-pagerank,exec_time warm,2.546732193496423,2.843087490519901,provedor
+501.graph-pagerank,cold start,1.635012997365021,2.5890688931518913,provedor

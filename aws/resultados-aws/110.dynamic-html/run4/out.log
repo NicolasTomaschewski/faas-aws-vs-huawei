@@ -1,0 +1,24 @@
+14:32:07,98 INFO SeBS-3fb5: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run4
+14:32:08,279 INFO AWS.Resources-d772: Using cached resources for AWS
+14:32:08,280 INFO AWS.Config-86b6: Using cached config for AWS
+14:32:08,347 INFO AWS-23d2: Using existing resource name: c4dbd6f8.
+14:32:08,375 INFO Experiment.PerfCost-6421: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run4/perf-cost/warm_results_1024.json
+14:32:09,53 INFO AWS.Resources-726b: Using cached resources for AWS
+14:32:09,53 INFO AWS.Config-1832: Using cached config for AWS
+14:32:09,809 INFO AWS-23d2: Waiting for AWS query to complete ...
+14:32:11,186 INFO AWS-23d2: Received 67 entries, found results for 57 out of 60 invocations
+14:32:11,196 INFO Experiment.PerfCost-6421: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run4/perf-cost/cold_results_1024.json
+14:32:11,858 INFO AWS.Resources-b139: Using cached resources for AWS
+14:32:11,859 INFO AWS.Config-6f4b: Using cached config for AWS
+14:32:12,98 INFO AWS-23d2: Waiting for AWS query to complete ...
+14:32:13,475 INFO AWS-23d2: Received 69 entries, found results for 59 out of 60 invocations
+14:32:13,482 INFO Experiment.PerfCost-6421: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run4/perf-cost/warm_results_512.json
+14:32:14,168 INFO AWS.Resources-a7cc: Using cached resources for AWS
+14:32:14,168 INFO AWS.Config-03ca: Using cached config for AWS
+14:32:14,383 INFO AWS-23d2: Waiting for AWS query to complete ...
+14:32:15,803 INFO AWS-23d2: Received 70 entries, found results for 60 out of 60 invocations
+14:32:15,813 INFO Experiment.PerfCost-6421: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run4/perf-cost/cold_results_512.json
+14:32:16,484 INFO AWS.Resources-145e: Using cached resources for AWS
+14:32:16,486 INFO AWS.Config-c0c3: Using cached config for AWS
+14:32:16,709 INFO AWS-23d2: Waiting for AWS query to complete ...
+14:32:18,73 INFO AWS-23d2: Received 70 entries, found results for 60 out of 60 invocations

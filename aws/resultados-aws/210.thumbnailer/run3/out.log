@@ -1,0 +1,24 @@
+13:43:33,334 INFO SeBS-6828: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run3
+13:43:34,362 INFO AWS.Resources-c1bc: Using cached resources for AWS
+13:43:34,362 INFO AWS.Config-68cd: Using cached config for AWS
+13:43:34,426 INFO AWS-5c0c: Using existing resource name: c4dbd6f8.
+13:43:34,447 INFO Experiment.PerfCost-3cf0: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run3/perf-cost/warm_results_1024.json
+13:43:35,172 INFO AWS.Resources-9675: Using cached resources for AWS
+13:43:35,172 INFO AWS.Config-5bad: Using cached config for AWS
+13:43:35,927 INFO AWS-5c0c: Waiting for AWS query to complete ...
+13:43:37,304 INFO AWS-5c0c: Received 60 entries, found results for 50 out of 60 invocations
+13:43:37,322 INFO Experiment.PerfCost-3cf0: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run3/perf-cost/cold_results_1024.json
+13:43:38,35 INFO AWS.Resources-a7c5: Using cached resources for AWS
+13:43:38,36 INFO AWS.Config-e305: Using cached config for AWS
+13:43:38,249 INFO AWS-5c0c: Waiting for AWS query to complete ...
+13:43:39,640 INFO AWS-5c0c: Received 67 entries, found results for 57 out of 60 invocations
+13:43:39,651 INFO Experiment.PerfCost-3cf0: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run3/perf-cost/warm_results_512.json
+13:43:40,368 INFO AWS.Resources-42f7: Using cached resources for AWS
+13:43:40,368 INFO AWS.Config-03a1: Using cached config for AWS
+13:43:40,602 INFO AWS-5c0c: Waiting for AWS query to complete ...
+13:43:41,981 INFO AWS-5c0c: Received 70 entries, found results for 60 out of 60 invocations
+13:43:41,993 INFO Experiment.PerfCost-3cf0: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run3/perf-cost/cold_results_512.json
+13:43:42,694 INFO AWS.Resources-3865: Using cached resources for AWS
+13:43:42,695 INFO AWS.Config-0400: Using cached config for AWS
+13:43:42,987 INFO AWS-5c0c: Waiting for AWS query to complete ...
+13:43:44,360 INFO AWS-5c0c: Received 70 entries, found results for 60 out of 60 invocations

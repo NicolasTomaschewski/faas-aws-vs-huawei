@@ -1,0 +1,24 @@
+13:16:21,127 INFO SeBS-dc78: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run2
+13:16:22,176 INFO AWS.Resources-ce8f: Using cached resources for AWS
+13:16:22,176 INFO AWS.Config-0149: Using cached config for AWS
+13:16:22,237 INFO AWS-6fe1: Using existing resource name: c4dbd6f8.
+13:16:22,261 INFO Experiment.PerfCost-cc79: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run2/perf-cost/warm_results_1024.json
+13:16:23,9 INFO AWS.Resources-b3cb: Using cached resources for AWS
+13:16:23,9 INFO AWS.Config-fd6f: Using cached config for AWS
+13:16:23,790 INFO AWS-6fe1: Waiting for AWS query to complete ...
+13:16:25,184 INFO AWS-6fe1: Received 63 entries, found results for 53 out of 60 invocations
+13:16:25,195 INFO Experiment.PerfCost-cc79: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run2/perf-cost/cold_results_1024.json
+13:16:25,874 INFO AWS.Resources-92d2: Using cached resources for AWS
+13:16:25,874 INFO AWS.Config-c048: Using cached config for AWS
+13:16:26,110 INFO AWS-6fe1: Waiting for AWS query to complete ...
+13:16:27,498 INFO AWS-6fe1: Received 68 entries, found results for 58 out of 60 invocations
+13:16:27,503 INFO Experiment.PerfCost-cc79: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run2/perf-cost/warm_results_512.json
+13:16:28,202 INFO AWS.Resources-b7a3: Using cached resources for AWS
+13:16:28,202 INFO AWS.Config-d4d9: Using cached config for AWS
+13:16:28,434 INFO AWS-6fe1: Waiting for AWS query to complete ...
+13:16:29,825 INFO AWS-6fe1: Received 70 entries, found results for 60 out of 60 invocations
+13:16:29,831 INFO Experiment.PerfCost-cc79: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run2/perf-cost/cold_results_512.json
+13:16:30,551 INFO AWS.Resources-0bc2: Using cached resources for AWS
+13:16:30,551 INFO AWS.Config-3beb: Using cached config for AWS
+13:16:30,782 INFO AWS-6fe1: Waiting for AWS query to complete ...
+13:16:32,168 INFO AWS-6fe1: Received 70 entries, found results for 60 out of 60 invocations

@@ -1,0 +1,15 @@
+hipotese,benchmark,memory_mb,evidencia,veredito
+H1,110.dynamic-html,512,mediana AWS 2.8 ms x Huawei 2.0 ms; p_holm=3.1e-83,refutada
+H1,110.dynamic-html,1024,mediana AWS 2.8 ms x Huawei 1.4 ms; p_holm=4e-94,refutada
+H1,501.graph-pagerank,512,mediana AWS 256.7 ms x Huawei 846.5 ms; p_holm=3.9e-87,confirmada
+H1,501.graph-pagerank,1024,mediana AWS 120.0 ms x Huawei 286.6 ms; p_holm=3.8e-15,confirmada
+H2,110.dynamic-html,512->1024,aws: cold start 439 -> 320 ms (+27% de reducao),memoria reduz o cold start
+H2,210.thumbnailer,512->1024,aws: cold start 2093 -> 1104 ms (+47% de reducao),memoria reduz o cold start
+H2,501.graph-pagerank,512->1024,aws: cold start 647 -> 422 ms (+35% de reducao),memoria reduz o cold start
+H2,110.dynamic-html,512->1024,huawei: cold start 511 -> 6153 ms (-1103% de reducao),memoria nao reduz o cold start
+H2,210.thumbnailer,512->1024,huawei: cold start 1069 -> 1999 ms (-87% de reducao),memoria nao reduz o cold start
+H2,501.graph-pagerank,512->1024,huawei: cold start 1780 -> 1025 ms (+42% de reducao),memoria reduz o cold start
+H3,110.dynamic-html,cold,variacao por memoria 1.31x; por provedor 1.32x,refutada
+H3,110.dynamic-html,warm,variacao por memoria 1.08x; por provedor 1.14x,refutada
+H3,501.graph-pagerank,cold,variacao por memoria 1.13x; por provedor 4.81x,refutada
+H3,501.graph-pagerank,warm,variacao por memoria 1.11x; por provedor 3.88x,refutada

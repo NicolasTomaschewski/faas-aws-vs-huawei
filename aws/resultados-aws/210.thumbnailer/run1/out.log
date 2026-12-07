@@ -1,0 +1,24 @@
+12:52:41,550 INFO SeBS-1654: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run1
+12:52:42,595 INFO AWS.Resources-71d7: Using cached resources for AWS
+12:52:42,595 INFO AWS.Config-38cd: Using cached config for AWS
+12:52:42,654 INFO AWS-0618: Using existing resource name: c4dbd6f8.
+12:52:42,672 INFO Experiment.PerfCost-a4ab: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run1/perf-cost/warm_results_1024.json
+12:52:43,370 INFO AWS.Resources-049e: Using cached resources for AWS
+12:52:43,370 INFO AWS.Config-89c1: Using cached config for AWS
+12:52:44,172 INFO AWS-0618: Waiting for AWS query to complete ...
+12:52:45,567 INFO AWS-0618: Received 63 entries, found results for 53 out of 60 invocations
+12:52:45,579 INFO Experiment.PerfCost-a4ab: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run1/perf-cost/cold_results_1024.json
+12:52:46,268 INFO AWS.Resources-4e81: Using cached resources for AWS
+12:52:46,269 INFO AWS.Config-cb8e: Using cached config for AWS
+12:52:46,492 INFO AWS-0618: Waiting for AWS query to complete ...
+12:52:47,868 INFO AWS-0618: Received 67 entries, found results for 57 out of 60 invocations
+12:52:47,873 INFO Experiment.PerfCost-a4ab: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run1/perf-cost/warm_results_512.json
+12:52:48,569 INFO AWS.Resources-2bea: Using cached resources for AWS
+12:52:48,569 INFO AWS.Config-1f28: Using cached config for AWS
+12:52:48,793 INFO AWS-0618: Waiting for AWS query to complete ...
+12:52:50,161 INFO AWS-0618: Received 70 entries, found results for 60 out of 60 invocations
+12:52:50,166 INFO Experiment.PerfCost-a4ab: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run1/perf-cost/cold_results_512.json
+12:52:50,863 INFO AWS.Resources-c95b: Using cached resources for AWS
+12:52:50,866 INFO AWS.Config-13c0: Using cached config for AWS
+12:52:51,88 INFO AWS-0618: Waiting for AWS query to complete ...
+12:52:52,483 INFO AWS-0618: Received 70 entries, found results for 60 out of 60 invocations

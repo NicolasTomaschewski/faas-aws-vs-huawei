@@ -1,0 +1,24 @@
+13:30:36,570 INFO SeBS-9202: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run3
+13:30:37,655 INFO AWS.Resources-7d96: Using cached resources for AWS
+13:30:37,655 INFO AWS.Config-b1f5: Using cached config for AWS
+13:30:37,710 INFO AWS-d399: Using existing resource name: c4dbd6f8.
+13:30:37,727 INFO Experiment.PerfCost-9c31: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run3/perf-cost/warm_results_1024.json
+13:30:38,424 INFO AWS.Resources-b006: Using cached resources for AWS
+13:30:38,424 INFO AWS.Config-8f1a: Using cached config for AWS
+13:30:39,166 INFO AWS-d399: Waiting for AWS query to complete ...
+13:30:40,579 INFO AWS-d399: Received 62 entries, found results for 52 out of 60 invocations
+13:30:40,585 INFO Experiment.PerfCost-9c31: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run3/perf-cost/cold_results_1024.json
+13:30:41,279 INFO AWS.Resources-3459: Using cached resources for AWS
+13:30:41,279 INFO AWS.Config-98a6: Using cached config for AWS
+13:30:41,498 INFO AWS-d399: Waiting for AWS query to complete ...
+13:30:42,876 INFO AWS-d399: Received 66 entries, found results for 56 out of 60 invocations
+13:30:42,880 INFO Experiment.PerfCost-9c31: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run3/perf-cost/warm_results_512.json
+13:30:43,570 INFO AWS.Resources-7a4a: Using cached resources for AWS
+13:30:43,570 INFO AWS.Config-8e84: Using cached config for AWS
+13:30:43,802 INFO AWS-d399: Waiting for AWS query to complete ...
+13:30:45,168 INFO AWS-d399: Received 70 entries, found results for 60 out of 60 invocations
+13:30:45,173 INFO Experiment.PerfCost-9c31: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run3/perf-cost/cold_results_512.json
+13:30:45,913 INFO AWS.Resources-a8bb: Using cached resources for AWS
+13:30:45,916 INFO AWS.Config-96c1: Using cached config for AWS
+13:30:46,148 INFO AWS-d399: Waiting for AWS query to complete ...
+13:30:47,559 INFO AWS-d399: Received 70 entries, found results for 60 out of 60 invocations

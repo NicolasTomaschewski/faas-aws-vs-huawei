@@ -1,0 +1,24 @@
+13:36:52,39 INFO SeBS-e632: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run3
+13:36:53,92 INFO AWS.Resources-b468: Using cached resources for AWS
+13:36:53,92 INFO AWS.Config-01ab: Using cached config for AWS
+13:36:53,147 INFO AWS-589c: Using existing resource name: c4dbd6f8.
+13:36:53,166 INFO Experiment.PerfCost-ae96: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run3/perf-cost/warm_results_1024.json
+13:36:53,865 INFO AWS.Resources-a9b2: Using cached resources for AWS
+13:36:53,866 INFO AWS.Config-acdb: Using cached config for AWS
+13:36:54,694 INFO AWS-589c: Waiting for AWS query to complete ...
+13:36:56,127 INFO AWS-589c: Received 70 entries, found results for 60 out of 60 invocations
+13:36:56,139 INFO Experiment.PerfCost-ae96: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run3/perf-cost/cold_results_1024.json
+13:36:56,872 INFO AWS.Resources-308d: Using cached resources for AWS
+13:36:56,873 INFO AWS.Config-3a92: Using cached config for AWS
+13:36:57,101 INFO AWS-589c: Waiting for AWS query to complete ...
+13:36:58,521 INFO AWS-589c: Received 67 entries, found results for 57 out of 60 invocations
+13:36:58,530 INFO Experiment.PerfCost-ae96: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run3/perf-cost/warm_results_512.json
+13:37:00,260 INFO AWS.Resources-82a9: Using cached resources for AWS
+13:37:00,260 INFO AWS.Config-8954: Using cached config for AWS
+13:37:00,467 INFO AWS-589c: Waiting for AWS query to complete ...
+13:37:01,841 INFO AWS-589c: Received 70 entries, found results for 60 out of 60 invocations
+13:37:01,849 INFO Experiment.PerfCost-ae96: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run3/perf-cost/cold_results_512.json
+13:37:02,543 INFO AWS.Resources-dfb1: Using cached resources for AWS
+13:37:02,543 INFO AWS.Config-8953: Using cached config for AWS
+13:37:02,761 INFO AWS-589c: Waiting for AWS query to complete ...
+13:37:04,119 INFO AWS-589c: Received 70 entries, found results for 60 out of 60 invocations

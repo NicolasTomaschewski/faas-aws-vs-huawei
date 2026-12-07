@@ -1,0 +1,24 @@
+13:10:02,629 INFO SeBS-2c34: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run2
+13:10:03,740 INFO AWS.Resources-80b4: Using cached resources for AWS
+13:10:03,740 INFO AWS.Config-c173: Using cached config for AWS
+13:10:03,799 INFO AWS-1f52: Using existing resource name: c4dbd6f8.
+13:10:03,826 INFO Experiment.PerfCost-b293: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run2/perf-cost/warm_results_1024.json
+13:10:04,515 INFO AWS.Resources-aaa4: Using cached resources for AWS
+13:10:04,515 INFO AWS.Config-2df3: Using cached config for AWS
+13:10:05,285 INFO AWS-1f52: Waiting for AWS query to complete ...
+13:10:06,657 INFO AWS-1f52: Received 66 entries, found results for 56 out of 60 invocations
+13:10:06,665 INFO Experiment.PerfCost-b293: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run2/perf-cost/cold_results_1024.json
+13:10:07,382 INFO AWS.Resources-85f2: Using cached resources for AWS
+13:10:07,382 INFO AWS.Config-62e8: Using cached config for AWS
+13:10:07,612 INFO AWS-1f52: Waiting for AWS query to complete ...
+13:10:08,991 INFO AWS-1f52: Received 68 entries, found results for 58 out of 60 invocations
+13:10:08,997 INFO Experiment.PerfCost-b293: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run2/perf-cost/warm_results_512.json
+13:10:09,706 INFO AWS.Resources-a7c7: Using cached resources for AWS
+13:10:09,707 INFO AWS.Config-5c80: Using cached config for AWS
+13:10:09,923 INFO AWS-1f52: Waiting for AWS query to complete ...
+13:10:11,305 INFO AWS-1f52: Received 70 entries, found results for 60 out of 60 invocations
+13:10:11,309 INFO Experiment.PerfCost-b293: Processing data in /home/nicolas/projeto-faas/resultados-aws/110.dynamic-html/run2/perf-cost/cold_results_512.json
+13:10:11,999 INFO AWS.Resources-2d04: Using cached resources for AWS
+13:10:12,2 INFO AWS.Config-e83b: Using cached config for AWS
+13:10:12,221 INFO AWS-1f52: Waiting for AWS query to complete ...
+13:10:13,598 INFO AWS-1f52: Received 70 entries, found results for 60 out of 60 invocations

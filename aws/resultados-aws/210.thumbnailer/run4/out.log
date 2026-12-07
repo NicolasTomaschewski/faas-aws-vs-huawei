@@ -1,0 +1,24 @@
+14:44:59,402 INFO SeBS-0bde: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run4
+14:45:00,492 INFO AWS.Resources-2d08: Using cached resources for AWS
+14:45:00,492 INFO AWS.Config-5ef1: Using cached config for AWS
+14:45:00,548 INFO AWS-e43c: Using existing resource name: c4dbd6f8.
+14:45:00,566 INFO Experiment.PerfCost-5343: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run4/perf-cost/warm_results_1024.json
+14:45:02,306 INFO AWS.Resources-9c87: Using cached resources for AWS
+14:45:02,307 INFO AWS.Config-b97c: Using cached config for AWS
+14:45:03,73 INFO AWS-e43c: Waiting for AWS query to complete ...
+14:45:04,485 INFO AWS-e43c: Received 70 entries, found results for 60 out of 60 invocations
+14:45:04,492 INFO Experiment.PerfCost-5343: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run4/perf-cost/cold_results_1024.json
+14:45:05,164 INFO AWS.Resources-61e7: Using cached resources for AWS
+14:45:05,164 INFO AWS.Config-7dea: Using cached config for AWS
+14:45:05,377 INFO AWS-e43c: Waiting for AWS query to complete ...
+14:45:06,753 INFO AWS-e43c: Received 69 entries, found results for 59 out of 60 invocations
+14:45:06,760 INFO Experiment.PerfCost-5343: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run4/perf-cost/warm_results_512.json
+14:45:07,447 INFO AWS.Resources-cfaa: Using cached resources for AWS
+14:45:07,447 INFO AWS.Config-507b: Using cached config for AWS
+14:45:07,667 INFO AWS-e43c: Waiting for AWS query to complete ...
+14:45:09,35 INFO AWS-e43c: Received 70 entries, found results for 60 out of 60 invocations
+14:45:09,42 INFO Experiment.PerfCost-5343: Processing data in /home/nicolas/projeto-faas/resultados-aws/210.thumbnailer/run4/perf-cost/cold_results_512.json
+14:45:09,740 INFO AWS.Resources-62fa: Using cached resources for AWS
+14:45:09,744 INFO AWS.Config-ed08: Using cached config for AWS
+14:45:09,951 INFO AWS-e43c: Waiting for AWS query to complete ...
+14:45:11,417 INFO AWS-e43c: Received 70 entries, found results for 60 out of 60 invocations

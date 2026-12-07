@@ -1,0 +1,24 @@
+14:38:24,901 INFO SeBS-b445: Created experiment output at /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run4
+14:38:25,975 INFO AWS.Resources-705e: Using cached resources for AWS
+14:38:25,976 INFO AWS.Config-9b4b: Using cached config for AWS
+14:38:26,43 INFO AWS-60ee: Using existing resource name: c4dbd6f8.
+14:38:26,79 INFO Experiment.PerfCost-04ca: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run4/perf-cost/warm_results_1024.json
+14:38:26,774 INFO AWS.Resources-6bb7: Using cached resources for AWS
+14:38:26,774 INFO AWS.Config-14b4: Using cached config for AWS
+14:38:27,579 INFO AWS-60ee: Waiting for AWS query to complete ...
+14:38:29,1 INFO AWS-60ee: Received 70 entries, found results for 60 out of 60 invocations
+14:38:29,14 INFO Experiment.PerfCost-04ca: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run4/perf-cost/cold_results_1024.json
+14:38:29,672 INFO AWS.Resources-e641: Using cached resources for AWS
+14:38:29,672 INFO AWS.Config-a99a: Using cached config for AWS
+14:38:29,923 INFO AWS-60ee: Waiting for AWS query to complete ...
+14:38:31,331 INFO AWS-60ee: Received 70 entries, found results for 60 out of 60 invocations
+14:38:31,337 INFO Experiment.PerfCost-04ca: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run4/perf-cost/warm_results_512.json
+14:38:31,994 INFO AWS.Resources-e28a: Using cached resources for AWS
+14:38:31,994 INFO AWS.Config-8207: Using cached config for AWS
+14:38:32,209 INFO AWS-60ee: Waiting for AWS query to complete ...
+14:38:33,614 INFO AWS-60ee: Received 70 entries, found results for 60 out of 60 invocations
+14:38:33,621 INFO Experiment.PerfCost-04ca: Processing data in /home/nicolas/projeto-faas/resultados-aws/501.graph-pagerank/run4/perf-cost/cold_results_512.json
+14:38:34,358 INFO AWS.Resources-3b14: Using cached resources for AWS
+14:38:34,361 INFO AWS.Config-54a6: Using cached config for AWS
+14:38:34,584 INFO AWS-60ee: Waiting for AWS query to complete ...
+14:38:35,993 INFO AWS-60ee: Received 70 entries, found results for 60 out of 60 invocations
