@@ -321,6 +321,27 @@ Bench. & Mem. & Med. & p95 & CV & Med. & p95 & CV \\
 \subsection{\bench{Thumbnailer} dentro de cada provedor}
 Como as imagens de entrada diferem, o \bench{thumbnailer} s\'o mostra o efeito da mem\'oria dentro de cada provedor. Na AWS, passar de 512 para 1024\,MB reduziu a execu\c{c}\~ao \textit{warm} de 292,8 para 190,3\,ms ($-$35\%) e o \textit{cold start} de 2.093 para 1.104\,ms ($-$47\%), a maior redu\c{c}\~ao entre os benchmarks. Mesmo assim, o custo \textit{warm} subiu de US\$~2,68 para US\$~3,17 por milh\~ao, porque o tempo caiu menos que o dobro. Na Huawei, a execu\c{c}\~ao \textit{warm} praticamente n\~ao mudou (66,2 e 61,7\,ms), o custo \textit{warm} quase dobrou (US\$~1,00 para US\$~1,92, cobran\c{c}a por 1\,ms), e o \textit{cold start} com 1024\,MB teve IC largo demais para uma conclus\~ao. A fun\c{c}\~ao depende de rede e de armazenamento, o que limita o ganho de CPU extra.
 
+\begin{table*}[t]
+\centering
+\caption{Amea\c{c}as \`a validade e tratamento}
+\label{tab:ameacas}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Amea\c{c}a & Efeito & Tratamento \\
+\midrule
+Regi\~oes diferentes (us-east-1 \vezes{} S\~ao Paulo) & A lat\^encia ponta a ponta mistura rede e plataforma & Lat\^encia apenas descritiva; \textit{cold start} calculado como diferen\c{c}a \textit{cold} $-$ \textit{warm} \\
+C\'odigo de medi\c{c}\~ao diferente no \textit{cold} & O tempo \textit{cold} da AWS inclui a importa\c{c}\~ao da fun\c{c}\~ao & Tempo de execu\c{c}\~ao comparado s\'o no \textit{warm} \\
+Entradas diferentes no \bench{thumbnailer} & As imagens processadas n\~ao s\~ao as mesmas & \bench{thumbnailer} fora da compara\c{c}\~ao entre provedores \\
+Amostras \textit{cold} desiguais (60 \vezes{} 11 por execu\c{c}\~ao) & Medianas da Huawei menos est\'aveis & IC 95\% reportado; 6.153\,ms tratado como anomalia \\
+Caminhos de invoca\c{c}\~ao diferentes (Function URL \vezes{} API) & \textit{Overhead} de entrada diferente & Absorvido no termo \textit{warm} do \textit{cold start} \\
+Coleta em um \'unico dia, concorr\^encia fixa em 10 & Sem varia\c{c}\~ao temporal nem teste de escalabilidade & Declarado como limita\c{c}\~ao \\
+Cobran\c{c}a da fase INIT pela AWS desde 2025 & Custo \textit{cold} da AWS pode estar subestimado & Declarado; fatura n\~ao conferida \\
+Granularidade de cobran\c{c}a da Huawei incerta & Custo de fun\c{c}\~oes curtas muda de 4 a 7 vezes & Dois cen\'arios calculados (1 e 100\,ms) \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
 \subsection{Confiabilidade e lat\^encia ponta a ponta}
 A AWS n\~ao teve nenhum erro em 3.600 invoca\c{c}\~oes. A Huawei teve 2 erros e 92 invoca\c{c}\~oes do tipo errado em 1.980 (4,7\% descartadas); o pior caso foi o \bench{pagerank} \textit{warm} com 1024\,MB, com 15,6\% descartadas.
 
@@ -353,26 +374,6 @@ N\~ao h\'a um provedor melhor em tudo: a escolha depende do perfil da carga. Par
 %=====================================================================
 As maiores amea\c{c}as s\~ao as diferen\c{c}as de ambiente entre os provedores. Elas foram tratadas restringindo as compara\c{c}\~oes, sem coletar novos dados (Tabela~\ref{tab:ameacas}).
 
-\begin{table*}[t]
-\centering
-\caption{Amea\c{c}as \`a validade e tratamento}
-\label{tab:ameacas}
-\renewcommand{\arraystretch}{1.1}
-\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
-\toprule
-Amea\c{c}a & Efeito & Tratamento \\
-\midrule
-Regi\~oes diferentes (us-east-1 \vezes{} S\~ao Paulo) & A lat\^encia ponta a ponta mistura rede e plataforma & Lat\^encia apenas descritiva; \textit{cold start} calculado como diferen\c{c}a \textit{cold} $-$ \textit{warm} \\
-C\'odigo de medi\c{c}\~ao diferente no \textit{cold} & O tempo \textit{cold} da AWS inclui a importa\c{c}\~ao da fun\c{c}\~ao & Tempo de execu\c{c}\~ao comparado s\'o no \textit{warm} \\
-Entradas diferentes no \bench{thumbnailer} & As imagens processadas n\~ao s\~ao as mesmas & \bench{thumbnailer} fora da compara\c{c}\~ao entre provedores \\
-Amostras \textit{cold} desiguais (60 \vezes{} 11 por execu\c{c}\~ao) & Medianas da Huawei menos est\'aveis & IC 95\% reportado; 6.153\,ms tratado como anomalia \\
-Caminhos de invoca\c{c}\~ao diferentes (Function URL \vezes{} API) & \textit{Overhead} de entrada diferente & Absorvido no termo \textit{warm} do \textit{cold start} \\
-Coleta em um \'unico dia, concorr\^encia fixa em 10 & Sem varia\c{c}\~ao temporal nem teste de escalabilidade & Declarado como limita\c{c}\~ao \\
-Cobran\c{c}a da fase INIT pela AWS desde 2025 & Custo \textit{cold} da AWS pode estar subestimado & Declarado; fatura n\~ao conferida \\
-Granularidade de cobran\c{c}a da Huawei incerta & Custo de fun\c{c}\~oes curtas muda de 4 a 7 vezes & Dois cen\'arios calculados (1 e 100\,ms) \\
-\bottomrule
-\end{tabularx}
-\end{table*}
 
 %=====================================================================
 \section{Conclus\~ao}
